@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90cd73e3c045bc42ab130c04902a7d3, type: 3}
+  m_Name: Wildmutt
+  m_EditorClassIdentifier: Assembly-CSharp::TransformationPrototype.Forms.FormData
+  FormName: Wildmutt
+  FormColor: {r: 1, g: 0.42, b: 0.05, a: 1}
+  MaxHealth: 115
+  MoveSpeedMultiplier: 1.35
+  EnergyDrainPerSecond: 4
+  BodyVisualPrefab: {fileID: 256028278010760949, guid: 27af7eab6b0d9a647a0551c754f6fc3e, type: 3}
+  HandVfxPrefab: {fileID: 7096943185375729149, guid: 3aad0d28697e66440baff7652551728d, type: 3}
+  AbilityPrefab: {fileID: 207135062388296245, guid: fa544f0268af5a348a8e60062a4bd7cd, type: 3}
+  TransformSound: {fileID: 0}

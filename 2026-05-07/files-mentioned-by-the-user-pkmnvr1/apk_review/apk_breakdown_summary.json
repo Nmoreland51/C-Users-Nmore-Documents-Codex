@@ -1,0 +1,2568 @@
+{
+  "file": "C:\\Users\\Nmore\\Downloads\\pkmnvr1-5.apk",
+  "size_bytes": 1004598873,
+  "entry_count": 40640,
+  "uncompressed_bytes": 5510839472,
+  "compressed_bytes": 996960066,
+  "top_level": [
+    {
+      "name": "assets",
+      "count": 40557,
+      "uncompressed_bytes": 5333559729
+    },
+    {
+      "name": "res",
+      "count": 39,
+      "uncompressed_bytes": 401842
+    },
+    {
+      "name": "lib",
+      "count": 38,
+      "uncompressed_bytes": 165302776
+    },
+    {
+      "name": "META-INF",
+      "count": 3,
+      "uncompressed_bytes": 9760597
+    },
+    {
+      "name": "AndroidManifest.xml",
+      "count": 1,
+      "uncompressed_bytes": 8024
+    },
+    {
+      "name": "classes.dex",
+      "count": 1,
+      "uncompressed_bytes": 1728868
+    },
+    {
+      "name": "resources.arsc",
+      "count": 1,
+      "uncompressed_bytes": 77636
+    }
+  ],
+  "extensions": [
+    {
+      "extension": "<no_ext>",
+      "count": 38976,
+      "uncompressed_bytes": 4702859211
+    },
+    {
+      "extension": ".resource",
+      "count": 1000,
+      "uncompressed_bytes": 115226912
+    },
+    {
+      "extension": ".assets",
+      "count": 65,
+      "uncompressed_bytes": 4636880
+    },
+    {
+      "extension": ".so",
+      "count": 38,
+      "uncompressed_bytes": 165302776
+    },
+    {
+      "extension": ".split0",
+      "count": 29,
+      "uncompressed_bytes": 30408704
+    },
+    {
+      "extension": ".split1",
+      "count": 29,
+      "uncompressed_bytes": 21925904
+    },
+    {
+      "extension": ".png",
+      "count": 26,
+      "uncompressed_bytes": 391870
+    },
+    {
+      "extension": ".split2",
+      "count": 16,
+      "uncompressed_bytes": 8155156
+    },
+    {
+      "extension": ".xml",
+      "count": 15,
+      "uncompressed_bytes": 43813
+    },
+    {
+      "extension": ".config",
+      "count": 7,
+      "uncompressed_bytes": 146493
+    },
+    {
+      "extension": ".dat",
+      "count": 4,
+      "uncompressed_bytes": 8927582
+    },
+    {
+      "extension": ".split10",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split11",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split12",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split13",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split14",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split15",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split16",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split17",
+      "count": 3,
+      "uncompressed_bytes": 2640396
+    },
+    {
+      "extension": ".split3",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split4",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split5",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split6",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split7",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split8",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".split9",
+      "count": 3,
+      "uncompressed_bytes": 3145728
+    },
+    {
+      "extension": ".browser",
+      "count": 3,
+      "uncompressed_bytes": 4815
+    },
+    {
+      "extension": ".aspx",
+      "count": 3,
+      "uncompressed_bytes": 181725
+    },
+    {
+      "extension": ".map",
+      "count": 3,
+      "uncompressed_bytes": 7866
+    },
+    {
+      "extension": ".split18",
+      "count": 2,
+      "uncompressed_bytes": 2097152
+    },
+    {
+      "extension": ".split19",
+      "count": 2,
+      "uncompressed_bytes": 2097152
+    },
+    {
+      "extension": ".split20",
+      "count": 2,
+      "uncompressed_bytes": 2097152
+    },
+    {
+      "extension": ".split21",
+      "count": 2,
+      "uncompressed_bytes": 2097152
+    },
+    {
+      "extension": ".split22",
+      "count": 2,
+      "uncompressed_bytes": 2097152
+    },
+    {
+      "extension": ".split23",
+      "count": 2,
+      "uncompressed_bytes": 1685964
+    },
+    {
+      "extension": ".dex",
+      "count": 1,
+      "uncompressed_bytes": 1728868
+    },
+    {
+      "extension": ".arsc",
+      "count": 1,
+      "uncompressed_bytes": 77636
+    },
+    {
+      "extension": ".ini",
+      "count": 1,
+      "uncompressed_bytes": 311984
+    },
+    {
+      "extension": ".split100",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split101",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split102",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split103",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split104",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split105",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split106",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split107",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split108",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split109",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split110",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split111",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split112",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split113",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split114",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split115",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split116",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split117",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split118",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split119",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split120",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split121",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split122",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split123",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split124",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split125",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split126",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split127",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split128",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split129",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split130",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split131",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split132",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split133",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split134",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split135",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split136",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split137",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split138",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split139",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split140",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split141",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split142",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split143",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split144",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split145",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split146",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split147",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split148",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split149",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split150",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split151",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split152",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split153",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split154",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split155",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split156",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split157",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split158",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split159",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split160",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split161",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split162",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split163",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split164",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split165",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split166",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split167",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split168",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split169",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split170",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split171",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split172",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split173",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split174",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split175",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split176",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split177",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split178",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split179",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split180",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split181",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split182",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split183",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split184",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split185",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split186",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split187",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split188",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split189",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split190",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split191",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split192",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split193",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split194",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split195",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split196",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split197",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split198",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split199",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split200",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split201",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split202",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split203",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split204",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split205",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split206",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split207",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split208",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split209",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split210",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split211",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split212",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split213",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split214",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split215",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split216",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split217",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split218",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split219",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split220",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split221",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split222",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split223",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split224",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split225",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split226",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split227",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split228",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split229",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split230",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split231",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split232",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split233",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split234",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split235",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split236",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split237",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split238",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split239",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split24",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split240",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split241",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split242",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split243",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split244",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split245",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split246",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split247",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split248",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split249",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split25",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split250",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split251",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split252",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split253",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split254",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split255",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split256",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split257",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split258",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split259",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split26",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split260",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split261",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split262",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split263",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split264",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split265",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split266",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split267",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split268",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split269",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split27",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split270",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split271",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split272",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split273",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split274",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split275",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split276",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split277",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split278",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split279",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split28",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split280",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split281",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split282",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split283",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split284",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split285",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split286",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split287",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split288",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split289",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split29",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split290",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split291",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split292",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split293",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split294",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split295",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split296",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split297",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split298",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split299",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split30",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split300",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split301",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split302",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split303",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split304",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split305",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split306",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split307",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split308",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split309",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split31",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split310",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split311",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split312",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split313",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split314",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split315",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split316",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split317",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split318",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split319",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split32",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split320",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split321",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split322",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split323",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split324",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split325",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split326",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split327",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split328",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split329",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split33",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split330",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split331",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split332",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split333",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split334",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split335",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split336",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split337",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split338",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split339",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split34",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split340",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split341",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split342",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split343",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split344",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split345",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split346",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split347",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split348",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split349",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split35",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split350",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split351",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split352",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split353",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split354",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split355",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split356",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split357",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split358",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split359",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split36",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split360",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split361",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split362",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split363",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split364",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split365",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split366",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split367",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split368",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split369",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split37",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split370",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split371",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split372",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split373",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split374",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split375",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split376",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split377",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split378",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split379",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split38",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split380",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split381",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split382",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split383",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split384",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split385",
+      "count": 1,
+      "uncompressed_bytes": 907120
+    },
+    {
+      "extension": ".split39",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split40",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split41",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split42",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split43",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split44",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split45",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split46",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split47",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split48",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split49",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split50",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split51",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split52",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split53",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split54",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split55",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split56",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split57",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split58",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split59",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split60",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split61",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split62",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split63",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split64",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split65",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split66",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split67",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split68",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split69",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split70",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split71",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split72",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split73",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split74",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split75",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split76",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split77",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split78",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split79",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split80",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split81",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split82",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split83",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split84",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split85",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split86",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split87",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split88",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split89",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split90",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split91",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split92",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split93",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split94",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split95",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split96",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split97",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split98",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".split99",
+      "count": 1,
+      "uncompressed_bytes": 1048576
+    },
+    {
+      "extension": ".sqlite",
+      "count": 1,
+      "uncompressed_bytes": 2445312
+    },
+    {
+      "extension": ".sf",
+      "count": 1,
+      "uncompressed_bytes": 4879698
+    },
+    {
+      "extension": ".rsa",
+      "count": 1,
+      "uncompressed_bytes": 1328
+    },
+    {
+      "extension": ".mf",
+      "count": 1,
+      "uncompressed_bytes": 4879571
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "lib/x86/libil2cpp.so",
+      "uncompressed_bytes": 39467680,
+      "compressed_bytes": 11665999
+    },
+    {
+      "path": "lib/armeabi-v7a/libil2cpp.so",
+      "uncompressed_bytes": 38423680,
+      "compressed_bytes": 11445474
+    },
+    {
+      "path": "lib/x86/libunity.so",
+      "uncompressed_bytes": 19684372,
+      "compressed_bytes": 7888127
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers",
+      "uncompressed_bytes": 18351864,
+      "compressed_bytes": 3396596
+    },
+    {
+      "path": "assets/bin/Data/ae36be0e1de0b964b89f1c385e07176b",
+      "uncompressed_bytes": 16781420,
+      "compressed_bytes": 3651406
+    },
+    {
+      "path": "lib/armeabi-v7a/libunity.so",
+      "uncompressed_bytes": 12332876,
+      "compressed_bytes": 6630933
+    },
+    {
+      "path": "lib/armeabi-v7a/libAudioPluginOculusSpatializerr.so",
+      "uncompressed_bytes": 11342368,
+      "compressed_bytes": 6268424
+    },
+    {
+      "path": "assets/bin/Data/2591532f44ee49c44b9efd86fbe26426",
+      "uncompressed_bytes": 11191296,
+      "compressed_bytes": 1362532
+    },
+    {
+      "path": "assets/bin/Data/2237e14ef033de9419326c58a46f0d57",
+      "uncompressed_bytes": 11190620,
+      "compressed_bytes": 679478
+    },
+    {
+      "path": "lib/armeabi-v7a/libAudioPluginOculusSpatializer.so",
+      "uncompressed_bytes": 10945900,
+      "compressed_bytes": 6120638
+    },
+    {
+      "path": "lib/armeabi-v7a/libOVRLipSync.so",
+      "uncompressed_bytes": 8862112,
+      "compressed_bytes": 6632162
+    },
+    {
+      "path": "assets/bin/Data/Managed/Metadata/global-metadata.dat",
+      "uncompressed_bytes": 8461824,
+      "compressed_bytes": 2503544
+    },
+    {
+      "path": "assets/bin/Data/68667c8c73bcc604586370eaf1fcfa0b",
+      "uncompressed_bytes": 8392820,
+      "compressed_bytes": 791666
+    },
+    {
+      "path": "assets/bin/Data/89d66b7ad96837f42b7c67c9c73e8739",
+      "uncompressed_bytes": 8392820,
+      "compressed_bytes": 791662
+    },
+    {
+      "path": "assets/bin/Data/5b67527bba9b3714ba24811a2ad03e5a",
+      "uncompressed_bytes": 8392816,
+      "compressed_bytes": 375959
+    },
+    {
+      "path": "assets/bin/Data/0c8ec889bf0c34050913cc5da24ede87.resource",
+      "uncompressed_bytes": 7740160,
+      "compressed_bytes": 7740160
+    },
+    {
+      "path": "assets/bin/Data/27333b83304b443f4b912fd431f43a2e.resource",
+      "uncompressed_bytes": 6537024,
+      "compressed_bytes": 6537024
+    },
+    {
+      "path": "assets/bin/Data/a64ff324fe43fa64799c054a0d758c9c",
+      "uncompressed_bytes": 5596624,
+      "compressed_bytes": 505860
+    },
+    {
+      "path": "assets/bin/Data/b0e388507dec3a74db7451e73b0decca",
+      "uncompressed_bytes": 5596624,
+      "compressed_bytes": 662573
+    },
+    {
+      "path": "assets/bin/Data/fb4624bb1993b684f91ee909b013244d",
+      "uncompressed_bytes": 5596624,
+      "compressed_bytes": 770416
+    },
+    {
+      "path": "assets/bin/Data/0342dec4f050f0a42ad5cf04ddd012f0",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 55132
+    },
+    {
+      "path": "assets/bin/Data/03ce63c5da949a84496dd1fddff96d80",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 142047
+    },
+    {
+      "path": "assets/bin/Data/0556c6eab4633ae449f9c2357a6d81fa",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 216074
+    },
+    {
+      "path": "assets/bin/Data/066c3ee3989e41349b7be287a0eb7fb1",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 345370
+    },
+    {
+      "path": "assets/bin/Data/06752cb4d9950fa4cbbb020a5ded14d3",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 232926
+    },
+    {
+      "path": "assets/bin/Data/06c95ba62771ec64cbb165aed9805910",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 161166
+    },
+    {
+      "path": "assets/bin/Data/074b6b2d3a8d9e74aac3914cd7bc0b22",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 55571
+    },
+    {
+      "path": "assets/bin/Data/0864809033e61bd4fa08d5303f6c0736",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 23209
+    },
+    {
+      "path": "assets/bin/Data/0cd6e50a9bddac1418f8b44d17920575",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 136139
+    },
+    {
+      "path": "assets/bin/Data/0d073101f5da1fa4cb4895e7e8bdb675",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 231096
+    },
+    {
+      "path": "assets/bin/Data/0e623efc33ed27f4881ae030f0996429",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 148462
+    },
+    {
+      "path": "assets/bin/Data/0e63b7ebea1f80a41839e57d72fcd7e0",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 12019
+    },
+    {
+      "path": "assets/bin/Data/0fe1239e3e0d03b43b74d7bd52479a80",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 79465
+    },
+    {
+      "path": "assets/bin/Data/10f0d5c3da3803a4687452d9e063aa31",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 103633
+    },
+    {
+      "path": "assets/bin/Data/111ec3a517481d949a8b9a6160d5989e",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 148108
+    },
+    {
+      "path": "assets/bin/Data/13bf0ab5bd566854b960d436745714ce",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 82474
+    },
+    {
+      "path": "assets/bin/Data/13f49b37d22f69544b5832342a09b008",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 107258
+    },
+    {
+      "path": "assets/bin/Data/13fd8ed981d9df445af32f1c9a892775",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 192494
+    },
+    {
+      "path": "assets/bin/Data/140000c289317b843aeb2fc01845a9be",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 133473
+    },
+    {
+      "path": "assets/bin/Data/1417cf94cfa1d9d4fbe5d58a54f800ee",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 652398
+    },
+    {
+      "path": "assets/bin/Data/1435062eb314e4248851bf9d16546a96",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 175411
+    },
+    {
+      "path": "assets/bin/Data/158cc796d9697bc4d95d924bba16cc2e",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 42700
+    },
+    {
+      "path": "assets/bin/Data/15ce02fb30cc04f44bd8be3b0ce880cb",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 349519
+    },
+    {
+      "path": "assets/bin/Data/170bc02c5ce7b9546bbb80cf8681f799",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 86594
+    },
+    {
+      "path": "assets/bin/Data/1784e585751c54549a3172200b11d884",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 149575
+    },
+    {
+      "path": "assets/bin/Data/179e33f82ed4d0e43a4dc249452c14c7",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 87614
+    },
+    {
+      "path": "assets/bin/Data/1b1390296a9b1c345998b690023711b6",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 57172
+    },
+    {
+      "path": "assets/bin/Data/1b35b300dd4d52b43bc9338e03e47c1c",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 142980
+    },
+    {
+      "path": "assets/bin/Data/1ba1cec26ed5c8648b9bf0adfa0e5b70",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 209529
+    },
+    {
+      "path": "assets/bin/Data/226ec335c2956004bbb73d9445c66b17",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 222558
+    },
+    {
+      "path": "assets/bin/Data/22e077a064be9264aa48ee6525585262",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 156807
+    },
+    {
+      "path": "assets/bin/Data/233257a11921ccc4ebfb2b90b821e87d",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 171865
+    },
+    {
+      "path": "assets/bin/Data/239585eb48ad9f047a490afaacacc591",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 183969
+    },
+    {
+      "path": "assets/bin/Data/23e2d94730ca075459641e11f92b9c6b",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 95872
+    },
+    {
+      "path": "assets/bin/Data/2591d785fa1703d4fb8e93dc52129cb4",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 52332
+    },
+    {
+      "path": "assets/bin/Data/26939d6a757041d4e8827cc9dfaf7160",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 68179
+    },
+    {
+      "path": "assets/bin/Data/27bbbb939fbc9d6448e470ff3d582fae",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 181075
+    },
+    {
+      "path": "assets/bin/Data/27e0161e721a9904690f777565361e16",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 123182
+    },
+    {
+      "path": "assets/bin/Data/27f4c3969c34c1140b093cb6b28b6f49",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 117764
+    },
+    {
+      "path": "assets/bin/Data/2b4de00829dc3ed43b37e9244ee60aaf",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 189094
+    },
+    {
+      "path": "assets/bin/Data/2de183c0751d0f9498982c151889b612",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 163854
+    },
+    {
+      "path": "assets/bin/Data/2f037a82cc7e08d4aaa63729030e0a56",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 245989
+    },
+    {
+      "path": "assets/bin/Data/2f6c3ef407249a545bc665e6b425adf8",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 145499
+    },
+    {
+      "path": "assets/bin/Data/2fa5782323dda524f8dce668e87c05f0",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 165215
+    },
+    {
+      "path": "assets/bin/Data/316b23aedc7466c4ba7ac9aa81e309a1",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 139053
+    },
+    {
+      "path": "assets/bin/Data/317eeff2277c47a41a7cc170dd10735a",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 269875
+    },
+    {
+      "path": "assets/bin/Data/31f988aa22728004aaee6bb25f5b015d",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 99926
+    },
+    {
+      "path": "assets/bin/Data/321c8d338cd7f0b48b069328d3aa0541",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 138031
+    },
+    {
+      "path": "assets/bin/Data/36a72a503ec8adb40bbd7a811d395658",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 119127
+    },
+    {
+      "path": "assets/bin/Data/395d16ddafa4d084a81ddbd9fbc97f13",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 40124
+    },
+    {
+      "path": "assets/bin/Data/3965cf24abd8fb44face7ce51d4dca30",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 88849
+    },
+    {
+      "path": "assets/bin/Data/3a327363021fa44428a105e736b57bd6",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 269804
+    },
+    {
+      "path": "assets/bin/Data/3b7353d55105103489ee09315a29ec03",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 124830
+    },
+    {
+      "path": "assets/bin/Data/3c769b6cd215a9744bda322bd36bbfc1",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 31204
+    },
+    {
+      "path": "assets/bin/Data/3e765b376ce92f945a407b6d1820e3da",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 47587
+    },
+    {
+      "path": "assets/bin/Data/3ee75ac5815195d459a2dcf6db24ef37",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 27587
+    },
+    {
+      "path": "assets/bin/Data/410f5d8308b79ce4ea35d19ba00e3d83",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 27323
+    },
+    {
+      "path": "assets/bin/Data/439977325d7bc6444a08c44fd5fd9d3a",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 68349
+    },
+    {
+      "path": "assets/bin/Data/44624e841c05366448b06f9cb5ef52b3",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 207850
+    },
+    {
+      "path": "assets/bin/Data/44b37b6fbaa08404398aa68b38191d67",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 36732
+    },
+    {
+      "path": "assets/bin/Data/46ad3b35fcdf98d45b69c358e1b44f55",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 254358
+    },
+    {
+      "path": "assets/bin/Data/470cc1e8e8bbc09428052a7231ce4d5f",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 297244
+    },
+    {
+      "path": "assets/bin/Data/48932739bcaa8224ea5174119a8d9ae6",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 29848
+    },
+    {
+      "path": "assets/bin/Data/49cb968e83df3904f9c4d28c2a687293",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 71431
+    },
+    {
+      "path": "assets/bin/Data/49d559e8e7204b34dbbac946fd7cfa69",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 533853
+    },
+    {
+      "path": "assets/bin/Data/49efc31573f6a40428fbda859df07adf",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 119678
+    },
+    {
+      "path": "assets/bin/Data/4c7a702edd511cb4ab12f334744d2d4f",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 372505
+    },
+    {
+      "path": "assets/bin/Data/4d8194b4357d4a041bff38052b2f3937",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 31291
+    },
+    {
+      "path": "assets/bin/Data/4e054497a397baa4caab533a1d01c245",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 76323
+    },
+    {
+      "path": "assets/bin/Data/4e20a1a155a4a8848a29fc180b689827",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 220965
+    },
+    {
+      "path": "assets/bin/Data/503ea2f41fb85024095a4c5cfa86f980",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 5610
+    },
+    {
+      "path": "assets/bin/Data/505c2de7797ef2845976778b850cc312",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 32247
+    },
+    {
+      "path": "assets/bin/Data/5217a25dfba6ad8429a4ea77a5a7f47d",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 186527
+    },
+    {
+      "path": "assets/bin/Data/52ab3fde6c2d75c4bbc958a8d871b167",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 180552
+    },
+    {
+      "path": "assets/bin/Data/52f723dd36f457344a94190f4f49d83e",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 87693
+    },
+    {
+      "path": "assets/bin/Data/5351abe2b0b76fb4e847ed57a3b69db8",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 149534
+    },
+    {
+      "path": "assets/bin/Data/53a1577a9bc80af4b9da0bb263bcfb09",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 118790
+    },
+    {
+      "path": "assets/bin/Data/53c80dfd33d59134c99d2dca2ce43aec",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 306346
+    },
+    {
+      "path": "assets/bin/Data/5434dedb68585274fbebe799cabbbd47",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 183804
+    },
+    {
+      "path": "assets/bin/Data/5510f6eb437fafb448d699ee0b0da394",
+      "uncompressed_bytes": 5596620,
+      "compressed_bytes": 87795
+    }
+  ]
+}

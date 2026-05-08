@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90cd73e3c045bc42ab130c04902a7d3, type: 3}
+  m_Name: GreyMatter
+  m_EditorClassIdentifier: Assembly-CSharp::TransformationPrototype.Forms.FormData
+  FormName: Grey Matter
+  FormColor: {r: 0.55, g: 0.72, b: 0.5, a: 1}
+  MaxHealth: 70
+  MoveSpeedMultiplier: 0.8
+  EnergyDrainPerSecond: 2
+  BodyVisualPrefab: {fileID: 4734171533937981713, guid: 82f626f943e58e644865f5da3e749fb5, type: 3}
+  HandVfxPrefab: {fileID: 7096943185375729149, guid: 3aad0d28697e66440baff7652551728d, type: 3}
+  AbilityPrefab: {fileID: 8402289965950063578, guid: 70aa68e40c39a2642b04fcde24dec4b8, type: 3}
+  TransformSound: {fileID: 0}

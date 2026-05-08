@@ -1,0 +1,16 @@
+{
+  "package_name": "com.pokemon.vr",
+  "version_code": "1",
+  "version_name": "1.5",
+  "main_activity": "com.unity3d.player.UnityPlayerActivity",
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.MICROPHONE",
+    "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.BROADCAST_STICKY",
+    "android.permission.BLUETOOTH"
+  ],
+  "manifest": "<bound method Manifest.json of <apkutils2.manifest.Manifest object at 0x000002958160C260>>"
+}

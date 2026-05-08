@@ -1,0 +1,64 @@
+[
+  {
+    "id": "target",
+    "employer": "Target",
+    "role": "GM/Fulfillment/Inbound 7200 Dodge",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply",
+    "finalUrl": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply",
+    "title": "GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage , Food Service, Starbucks) (T2125)",
+    "status": "blocked - account/sign-in/create profile gate / application form visible",
+    "buttons": [
+      {
+        "i": 0,
+        "tag": "A",
+        "text": "Skip to main content",
+        "href": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply"
+      },
+      {
+        "i": 3,
+        "tag": "BUTTON",
+        "text": "Sign In",
+        "href": ""
+      },
+      {
+        "i": 6,
+        "tag": "A",
+        "text": "Autofill with Resume",
+        "href": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply/autofillWithResume"
+      },
+      {
+        "i": 7,
+        "tag": "A",
+        "text": "Apply Manually",
+        "href": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply/applyManually"
+      },
+      {
+        "i": 8,
+        "tag": "A",
+        "text": "Use My Last Application",
+        "href": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply/useMyLastApplication"
+      }
+    ],
+    "excerpt": "Skip to main content English Sign In Search for Jobs Start Your Application GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage , Food Service, Starbucks) (T2125) Autofill with Resume Apply Manually Use My Last Application © 2026 Workday, Inc. All rights reserved.",
+    "screenshot": "C:\\Users\\Nmore\\Documents\\Codex\\2026-04-30\\hewwo\\safeapply_target_gate.png"
+  },
+  {
+    "id": "lowes_receiver",
+    "employer": "Lowe's",
+    "role": "Seasonal Receiver Stocker Days",
+    "url": "https://talent.lowes.com/us/en/job/JR-02405779/Seasonal-Receiver-Stocker-Days",
+    "finalUrl": "https://talent.lowes.com/us/en/job/JR-02405779/Seasonal-Receiver-Stocker-Days",
+    "title": "Seasonal Receiver Stocker Days in Omaha, NE (Central Omaha) 1159 | Store Operations at Lowe's",
+    "status": "opened / application form visible / sensitive-legal section visible",
+    "buttons": [
+      {
+        "i": 4,
+        "tag": "A",
+        "text": "Search & Apply",
+        "href": "https://talent.lowes.com/us/en/search-results"
+      }
+    ],
+    "excerpt": "Lowe’s recruiters communicate only through official @lowes.com email addresses. Lowe's encourages candidates to be cautious of unsolicited messages from personal emails, social platforms, or messaging apps. Skip to main content - Seasonal Receiver Stocker Days 7525 Dodge Street Location Omaha, NE (Central Omaha) 1159 Category Store Operations Job Id JR-02405779 Job Type Full time Department Hourly Training Apply Now Back To Search Results Key Responsibilities Provides SMART customer service at all times through the daily execution of Lowe's customer service policies, procedures and programs Seeks out customers to understand his/her needs and assists in locating, demonstrating, selecting, carrying, and/or loading merchandise Listens to and responds knowledgeably and promptly to customer and associate questions by taking them to areas of the store and walking them through projects when necessary Demonstrates sincere appreciation to customers Communicates information to customers regarding all stock, special order merchandise, feature benefits, application, and warranty information related to Lowe’s programs Writes customer contracts and invoices for equipment rental and tool repairs (Tool Rental Department) Cross-functionally trains in other areas of the store to help deliver the best customer service Detects common signs of shoplifting, theft, and other security risks, and promptly communicates them to management and/or Asset Protection Ensures compliance with housekeeping standards and programs (e.g., Zone Recovery) to maintain cleanliness and organization of store and working areas Maintains a safe and secure work environment, which may include conducting daily safety reviews, noting hazards, keeping aisles clear, and securing doors and gates Adheres to all safety requirements relevant to one’s regular job duties: top stock safety, reinstalling safety cables, use of aisle blockers, a tether line on power equipment, spotters, and safety devices Operates store equipm",
+    "screenshot": "C:\\Users\\Nmore\\Documents\\Codex\\2026-04-30\\hewwo\\safeapply_lowes_receiver_gate.png"
+  }
+]

@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SignalBreakerBeta.unity
+    guid: a6d76c71d70a8944cb5b1bf5461c4ce8
+  m_configObjects:
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 6311d74f43c4ad54d951518fc2ca21ed, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: dc49e7479104aa14d84486e4928fdd1b, type: 2}
+  m_UseUCBPForAssetBundles: 0

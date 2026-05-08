@@ -1,0 +1,695 @@
+[
+  {
+    "tag": "A",
+    "type": "",
+    "text": "Skip to main content.",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Cancel",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "",
+    "text": "",
+    "name": "",
+    "id": "oda-work-summary-text-area|input"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Discard",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Add Summary",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "sitemap",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Back to Job Details",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "IMPORT YOUR PROFILE",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "CONTACT INFORMATION",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "ADDRESS",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "APPLICATION QUESTIONS",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "TAX CREDITS",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "WORK AND EDUCATION HISTORY",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "SUPPORTING DOCUMENTS AND URLS",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "DISABILITY INFORMATION",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "VETERAN STATUS",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "GENDER & ETHNICITY",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "E-SIGNATURE",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "IMPORT PROFILE AGAIN",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "Moreland",
+    "name": "lastName",
+    "id": "lastName-16"
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "Nathaniel",
+    "name": "firstName",
+    "id": "firstName-17"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Doctor",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Miss",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Mr.",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Mrs.",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Ms.",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "",
+    "name": "middleNames",
+    "id": "middleNames-19"
+  },
+  {
+    "tag": "INPUT",
+    "type": "email",
+    "text": "nmoreland51@gmail.com",
+    "name": "email",
+    "id": "email-20"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Edit email address",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "+1",
+    "name": "phoneNumber",
+    "id": "country-codes-dropdownphoneNumber"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Remove value for the Country code field.",
+    "name": "",
+    "id": "country-codes-dropdownphoneNumber-reset-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for Country code.",
+    "name": "",
+    "id": "country-codes-dropdownphoneNumber-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "tel",
+    "text": "(402) 850-4532",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "United States",
+    "name": "country",
+    "id": "country-22"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Remove value for the Country field.",
+    "name": "",
+    "id": "country-22-reset-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for Country.",
+    "name": "",
+    "id": "country-22-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "1310 North 48th Avenue",
+    "name": "addressLine1",
+    "id": "addressLine1-23"
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "",
+    "name": "addressLine2",
+    "id": "addressLine2-24"
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "",
+    "name": "addressLine3",
+    "id": "addressLine3-25"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "68132",
+    "name": "postalCode",
+    "id": "postalCode-26"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Remove value for the ZIP Code field.",
+    "name": "",
+    "id": "postalCode-26-reset-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for ZIP Code.",
+    "name": "",
+    "id": "postalCode-26-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "Omaha",
+    "name": "city",
+    "id": "city-27"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Remove value for the City field.",
+    "name": "",
+    "id": "city-27-reset-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for City.",
+    "name": "",
+    "id": "city-27-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "NE",
+    "name": "region2",
+    "id": "region2-28"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Remove value for the State field.",
+    "name": "",
+    "id": "region2-28-reset-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for State.",
+    "name": "",
+    "id": "region2-28-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "",
+    "name": "addlAddressAttribute4",
+    "id": "addlAddressAttribute4-29"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "Douglas",
+    "name": "region1",
+    "id": "region1-30"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Remove value for the County field.",
+    "name": "",
+    "id": "region1-30-reset-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for County.",
+    "name": "",
+    "id": "region1-30-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "300007694212384",
+    "name": "300000756460958-13",
+    "id": "300000756460958-13-300007694212384"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "300007694212385",
+    "name": "300000756460958-13",
+    "id": "300000756460958-13-300007694212385"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "300000756460956",
+    "name": "300000756460955-14",
+    "id": "300000756460955-14-300000756460956"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "300000756460957",
+    "name": "300000756460955-14",
+    "id": "300000756460955-14-300000756460957"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Company Website",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Job Board (e.g., Indeed, LinkedIn, etc.)",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Social Media (e.g., Facebook, Twitter, Instagram)",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Employee Referral",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Career Fair or Event",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Recruitment Agency",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Email or Newsletter",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "University/College",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Other",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "TAKE TAX CREDIT ASSESSMENT",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "ADD EXPERIENCE",
+    "name": "",
+    "id": "timeline-add-experience-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "ADD EDUCATION",
+    "name": "",
+    "id": "timeline-add-education-button"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Nathaniel_Moreland_Stocking_Labor_Resume.docx",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "REMOVE",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "INPUT",
+    "type": "file",
+    "text": "",
+    "name": "attachment-upload",
+    "id": "attachment-upload-5"
+  },
+  {
+    "tag": "INPUT",
+    "type": "url",
+    "text": "Supporting Documents and URLs Link 1",
+    "name": "siteLink-1",
+    "id": "siteLink-1-31"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Add Another Link",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "www.dol.gov/ofccp",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "",
+    "name": "page-total-master0",
+    "id": "page-total-master0"
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "",
+    "name": "page-total",
+    "id": "page-total"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "ORA_PER_YES_US",
+    "name": "US-STANDARD-ORA_DISABILITY_STATUS-STANDARD-8",
+    "id": "US-STANDARD-ORA_DISABILITY_STATUS-STANDARD-8-ORA_PER_YES_US"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "ORA_PER_NO_US",
+    "name": "US-STANDARD-ORA_DISABILITY_STATUS-STANDARD-8",
+    "id": "US-STANDARD-ORA_DISABILITY_STATUS-STANDARD-8-ORA_PER_NO_US"
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "text": "ORA_PER_NO_ANSWER_US",
+    "name": "US-STANDARD-ORA_DISABILITY_STATUS-STANDARD-8",
+    "id": "US-STANDARD-ORA_DISABILITY_STATUS-STANDARD-8-ORA_PER_NO_ANSWER_US"
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "",
+    "name": "page-total-master0",
+    "id": "page-total-master0"
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "text": "",
+    "name": "page-total",
+    "id": "page-total"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "",
+    "name": "US-STANDARD-ORA_VETERAN_STATUS-STANDARD",
+    "id": "US-STANDARD-ORA_VETERAN_STATUS-STANDARD-9"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for Veteran Status.",
+    "name": "",
+    "id": "US-STANDARD-ORA_VETERAN_STATUS-STANDARD-9-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "4",
+    "name": "",
+    "id": "dq-option-4"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "7",
+    "name": "",
+    "id": "dq-option-7"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "5",
+    "name": "",
+    "id": "dq-option-5"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "3",
+    "name": "",
+    "id": "dq-option-3"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "6",
+    "name": "",
+    "id": "dq-option-6"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "1",
+    "name": "",
+    "id": "dq-option-1"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "text": "",
+    "name": "US-STANDARD-ORA_GENDER-STANDARD",
+    "id": "US-STANDARD-ORA_GENDER-STANDARD-12"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "Open the drop-down list for Gender.",
+    "name": "",
+    "id": "US-STANDARD-ORA_GENDER-STANDARD-12-toggle-button"
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "text": "on",
+    "name": "",
+    "id": "job-alerts-checkbox"
+  },
+  {
+    "tag": "INPUT",
+    "type": "",
+    "text": "",
+    "name": "fullName",
+    "id": "fullName-6"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "text": "SUBMIT",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "End Session",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Continue Working",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Close",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Use My Profile",
+    "name": "",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "type": "",
+    "text": "Import Profile from Indeed",
+    "name": "",
+    "id": ""
+  }
+]

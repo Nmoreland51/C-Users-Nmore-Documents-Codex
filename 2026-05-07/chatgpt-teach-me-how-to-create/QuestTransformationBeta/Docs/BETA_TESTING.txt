@@ -1,0 +1,43 @@
+SIGNAL BREAKER DESKTOP VR-SIMULATION TESTING
+
+Goal:
+Complete the short beta mission in Unity Play Mode using keyboard/mouse inputs that simulate the future VR controls.
+
+Open:
+C:\Users\Nmore\Documents\Codex\2026-05-07\chatgpt-teach-me-how-to-create\QuestTransformationBeta
+
+Unity menu:
+Transformation Prototype > Create Beta Mission Scene
+
+Scene:
+Assets/Scenes/SignalBreakerBeta.unity
+
+Controls:
+WASD = move
+Mouse = look
+Hold M = simulate raising/viewing the transformation device
+P while holding M = cycle/select form
+F while holding M = confirm transformation
+F while NOT holding M = use active form ability
+Heatblast + F = splash fireball
+XLR8 + F = dash
+Four Arms + F = shockwave punch
+Left click = optional ability input, not required
+
+Mission flow:
+1. Select Heatblast.
+2. Destroy the flying drones.
+3. Select XLR8.
+4. Dash or move through the green gates.
+5. Select Four Arms.
+6. Punch the shield barrier.
+7. Clear the final enemy waves.
+8. The victory portal appears.
+
+Expected result:
+The HUD says "Signal broken. Beta complete."
+
+Roadmap:
+Phase 1 = desktop VR-simulation test harness
+Phase 2 = models, scenes, gameplay, and UI polish
+Phase 3 = VR conversion with Quest/OpenXR hand tracking

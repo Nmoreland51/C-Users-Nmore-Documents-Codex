@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90cd73e3c045bc42ab130c04902a7d3, type: 3}
+  m_Name: FourArms
+  m_EditorClassIdentifier: Assembly-CSharp::TransformationPrototype.Forms.FormData
+  FormName: Four Arms
+  FormColor: {r: 0.95, g: 0.12, b: 0.08, a: 1}
+  MaxHealth: 185
+  MoveSpeedMultiplier: 0.85
+  EnergyDrainPerSecond: 4
+  BodyVisualPrefab: {fileID: 2169593894394495365, guid: 4235c7a9c357af3449abf39096515dfe, type: 3}
+  HandVfxPrefab: {fileID: 7096943185375729149, guid: 3aad0d28697e66440baff7652551728d, type: 3}
+  AbilityPrefab: {fileID: 7021120383003682168, guid: 13181efd0060bc448b5bc99fd4eeb488, type: 3}
+  TransformSound: {fileID: 0}

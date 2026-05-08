@@ -1,0 +1,863 @@
+category,model_name,rows,types,top_parts
+pokemon_monster,Exeggutor,89,GameObject:35; Material:19; Texture2D:19; Mesh:16,PM_Monster_Exeggutor | PM_Monster_Exeggutor_Mouth | PM_Monster_Exeggutor_Eye3 | PM_Monster_Exeggutor_Eye1 | PM_Monster_Exeggutor_Eye2 | PM_Monster_Exeggutor_tree_Mouth | PM_Monster_Exeggutor_Mega1_tree_Eye3 | PM_Monster_Exeggutor_tree_Eye2
+pokemon_monster,Gardevoir,59,Material:16; Texture2D:16; GameObject:15; Mesh:12,PM_Monster_Gardevoir_Body | PM_Monster_Gardevoir_Mega1_Mouth | PM_Monster_Gardevoir_Mega1_Valentine_Body | PM_Monster_Gardevoir_Valentine_Mouth | PM_Monster_Gardevoir_Valentine_Eye | PM_Monster_Gardevoir_Mega1_Valentine_Mouth | PM_Monster_Gardevoir_Valentine_Body | PM_Monster_Gardevoir_Mega1_Eye
+pokemon_monster,Mewtwo,57,Texture2D:18; Material:18; GameObject:12; Mesh:9,PM_Monster_Mewtwo_Mega1_Line_2_Body | PM_Monster_Mewtwo_Mega1_Line_2_Eye | PM_Monster_Mewtwo_Line_2_Body | PM_Monster_Mewtwo_Mega1_Eye | PM_Monster_Mewtwo_Body | PM_Monster_Mewtwo_Line_2_Eye | PM_Monster_Mewtwo_Eye | PM_Monster_Mewtwo_Line_2_Body_flash
+pokemon_monster,Milotic,52,Material:15; Texture2D:13; GameObject:13; Mesh:11,PM_Monster_Milotic_Mouth | PM_Monster_Milotic_Mega1_queen_Eye | PM_Monster_Milotic_queen_Eye | PM_Monster_Milotic_Mega1_queen_Body | PM_Monster_Milotic_Body | PM_Monster_Milotic_queen_Mouth | PM_Monster_Milotic_queen_Body | PM_Monster_Milotic_Mega1_queen_Mouth
+pokemon_monster,Rayquaza,49,Material:15; Texture2D:15; GameObject:11; Mesh:8,PM_Monster_Rayquaza_Mega1_Lantern_Body | PM_Monster_Rayquaza_Lantern_Body | PM_Monster_Rayquaza_Lantern_Eye | PM_Monster_Rayquaza_Eye | PM_Monster_Rayquaza_Mega1_Lantern_Eye | PM_Monster_Rayquaza_Mega1_Eye | PM_Monster_Rayquaza | PM_Monster_Rayquaza_Body
+pokemon_monster,Greninja,48,Material:16; Texture2D:13; GameObject:11; Mesh:8,PM_Monster_Greninja_Eye | PM_Monster_Greninja_Mega1_new_Eye | PM_Monster_Greninja_new_Body | PM_Monster_Greninja_new_Eye | PM_Monster_Greninja_new | PM_Monster_Greninja_Mega1_new | PM_Monster_Greninja | PM_Monster_Greninja_Mega1_new_Body
+pokemon_monster,Lugia,37,Texture2D:11; Material:11; GameObject:9; Mesh:6,PM_Monster_Lugia_white_Body | PM_Monster_Lugia_white_Eye | PM_Monster_Lugia_Eye | PM_Monster_Lugia_Mega1_white_Eye | PM_Monster_Lugia_Mega1_white_Body | PM_Monster_Lugia | PM_Monster_Lugia_Mega1_white_Body_flash | PM_Monster_Lugia_white_Body_flash
+pokemon_monster,Zygarde,36,Texture2D:12; Material:12; GameObject:7; Mesh:5,PM_Monster_Zygarde_Body | PM_Monster_Zygarde_Mega1_Eye | PM_Monster_Zygarde_Cub | PM_Monster_Zygarde_Eye_flash | PM_Monster_Zygarde_Mega1 | PM_Monster_Zygarde_Mega1_Body | PM_Monster_Zygarde_Cub_Body | PM_Monster_Zygarde_Mega1_Eye_flash
+pokemon_monster,Ampharos,33,Texture2D:10; Material:10; GameObject:7; Mesh:6,PM_Monster_Ampharos_Mega1_Eye | PM_Monster_Ampharos_Mega1_Mouth | PM_Monster_Ampharos_Mouth | PM_Monster_Ampharos_Eye | PM_Monster_Ampharos | PM_Monster_Ampharos_Body | PM_Monster_Ampharos_Mega1_Mouth_flash | PM_Monster_Ampharos_Mega1_Body
+pokemon_monster,Pikachu,33,GameObject:20; Material:5; Texture2D:5; Mesh:3,PM_Monster_Pikachu | PM_Monster_Pikachu_Mouth | PM_Monster_Pikachu_Eye | PM_Monster_Pikachu_Mega1_Body_flash | PM_Monster_Pikachu_Body_flash | PM_Monster_Pikachu_Body
+pokemon_monster,Scizor,33,Texture2D:10; Material:10; GameObject:7; Mesh:6,PM_Monster_Scizor_Mega1_Mouth | PM_Monster_Scizor_Mega1_Body | PM_Monster_Scizor_Mega1_Eye | PM_Monster_Scizor_Mouth | PM_Monster_Scizor_Eye | PM_Monster_Scizor | PM_Monster_Scizor_Body_flash | PM_Monster_Scizor_Mega1_Eye_flash
+pokemon_monster,Slowbro,33,Material:10; Texture2D:10; GameObject:7; Mesh:6,PM_Monster_Slowbro_Eye_1 | PM_Monster_Slowbro_Eye_2 | PM_Monster_Slowbro_Mega1_Eye_A | PM_Monster_Slowbro_Mega1_Eye_B | PM_Monster_Slowbro_Body | PM_Monster_Slowbro_Mega1_Body_flash | PM_Monster_Slowbro_Body_2 | PM_Monster_Slowbro_Mega1_Body
+pokemon_monster,Charizard,31,Texture2D:9; Material:9; GameObject:7; Mesh:6,PM_Monster_Charizard_Mega1_Line_1_Eye | PM_Monster_Charizard_Eye | PM_Monster_Charizard_Mega1_Eye | PM_Monster_Charizard | PM_Monster_Charizard_Mega1_Line_1 | PM_Monster_Charizard_Body | PM_Monster_Charizard_Mega1_Line_1_Body | PM_Monster_Charizard_Mega1
+pokemon_monster,Latias,30,Material:8; Texture2D:8; GameObject:8; Mesh:6,PM_Monster_Latias_Eye | PM_Monster_Latias_Mega1_Mouth | PM_Monster_Latias_Mega1_Eye | PM_Monster_Latias_Mouth | PM_Monster_Latias | PM_Monster_Latias_Mega1 | PM_Monster_Latias_Mega1_Body_flash | PM_Monster_Latias_Mega1_Body
+pokemon_monster,Latios,30,Texture2D:8; GameObject:8; Material:8; Mesh:6,PM_Monster_Latios_Mouth | PM_Monster_Latios_Mega1_Eye | PM_Monster_Latios_Mega1_Mouth | PM_Monster_Latios_Eye | PM_Monster_Latios_Mega1 | PM_Monster_Latios | PM_Monster_Latios_Body | PM_Monster_Latios_Mega1_Body
+pokemon_monster,Lunala,30,Material:8; GameObject:8; Texture2D:8; Mesh:6,PM_Monster_Lunala_miracle_Body | PM_Monster_Lunala_miracle_Eye | PM_Monster_Lunala_Mouth | PM_Monster_Lunala_Eye | PM_Monster_Lunala | PM_Monster_Lunala_miracle_Mouth | PM_Monster_Lunala_miracle_Body_flash | PM_Monster_Lunala_Body_flash
+pokemon_monster,Togekiss,30,Texture2D:8; GameObject:8; Material:8; Mesh:6,PM_Monster_Togekiss_Mega1_Mouth | PM_Monster_Togekiss_Mega1_Body | PM_Monster_Togekiss_Mouth | PM_Monster_Togekiss_Eye | PM_Monster_Togekiss_Mega1_Eye | PM_Monster_Togekiss | PM_Monster_Togekiss_Mega1_Body_flash | PM_Monster_Togekiss_Body
+pokemon_monster,Absol,29,Texture2D:8; Material:8; GameObject:7; Mesh:6,PM_Monster_Absol_Mouth | PM_Monster_Absol_Mega1_Mouth | PM_Monster_Absol_Eye | PM_Monster_Absol_Mega1_Eye | PM_Monster_Absol | PM_Monster_Absol_Body_flash | PM_Monster_Absol_Body | PM_Monster_Absol_Mega1_Body_flash
+pokemon_monster,Exeggcute,29,GameObject:8; Material:7; Mesh:7; Texture2D:7,PM_Monster_Exeggcute_Eye2 | PM_Monster_Exeggcute_Mouth1 | PM_Monster_Exeggcute_Mouth2 | PM_Monster_Exeggcute_Eye3 | PM_Monster_Exeggcute_Eye1 | PM_Monster_Exeggcute_Body | PM_Monster_Exeggcute_Body_flash | PM_Monster_Exeggcute_Mouth3
+pokemon_monster,Hoopa,29,Texture2D:10; Material:10; GameObject:6; Mesh:3,PM_Monster_Hoopa_Mouth | PM_Monster_Hoopa_Eye | PM_Monster_Hoopa | PM_Monster_Hoopa_Mega1_Eye | PM_Monster_Hoopa_Mega1_Body_flash | PM_Monster_Hoopa_Mega1_fool_Body_flash | PM_Monster_Hoopa_Body_flash | PM_Monster_Hoopa_Body
+pokemon_monster,RaiChu,28,GameObject:8; Texture2D:7; Material:7; Mesh:6,PM_Monster_RaiChu_Mouth | PM_Monster_RaiChu_Mega1_Eye | PM_Monster_RaiChu_Mega1_Body | PM_Monster_RaiChu_Eye | PM_Monster_RaiChu_Mouth_0 | PM_Monster_RaiChu | PM_Monster_RaiChu_Body_flash | PM_Monster_RaiChu_Body
+pokemon_monster,Heracross,27,Texture2D:8; Material:8; GameObject:6; Mesh:5,PM_Monster_Heracross_Mega1_Eye | PM_Monster_Heracross_Mouth | PM_Monster_Heracross_Eye | PM_Monster_Heracross | PM_Monster_Heracross_Body_flash | PM_Monster_Heracross_Body | PM_Monster_Heracross_Mega1 | PM_Monster_Heracross_Mega1_Eye_flash
+pokemon_monster,Pidgeot,27,GameObject:11; Material:6; Texture2D:6; Mesh:4,PM_Monster_Pidgeot | PM_Monster_Pidgeot_Eye | PM_Monster_Pidgeot_Mega1_Eye | PM_Monster_Pidgeot_Mega1_Body | PM_Monster_Pidgeot_Body_flash | PM_Monster_Pidgeot_Mega1 | PM_Monster_Pidgeot_Mega1_Body_flash | PM_Monster_Pidgeot_Body
+pokemon_monster,Steelix,27,Material:9; Texture2D:9; GameObject:5; Mesh:4,PM_Monster_Steelix_Mega1_Eye | PM_Monster_Steelix_Eye | PM_Monster_Steelix | PM_Monster_Steelix_Mega1 | PM_Monster_Steelix_Body_02 | PM_Monster_Steelix_Body_01 | PM_Monster_Steelix_Mega1_Body | PM_Monster_Steelix_Mega1_Eye_flash
+pokemon_monster,Venusaur,27,Texture2D:8; Material:8; GameObject:6; Mesh:5,PM_Monster_Venusaur_Body01 | PM_Monster_Venusaur_Eye | PM_Monster_Venusaur_Body02 | PM_Monster_Venusaur_Mega1_Eye | PM_Monster_Venusaur_Body02_flash | PM_Monster_Venusaur_Mega1_Body_flash | PM_Monster_Venusaur_Mega1_Body | PM_Monster_Venusaur_Body01_flash
+pokemon_monster,Blaziken,25,GameObject:7; Texture2D:6; Material:6; Mesh:6,PM_Monster_Blaziken_Eye | PM_Monster_Blaziken_Mega1_Eye | PM_Monster_Blaziken_Body | PM_Monster_Blaziken_Mega1_Body | PM_Monster_Blaziken_Body_flash | PM_Monster_Blaziken_Mega1_Body_flash | PM_Monster_Blaziken_Mega1_Lpiao | PM_Monster_Blaziken_Mega1_Rpiao
+pokemon_monster,Garchomp,25,Material:8; Texture2D:8; GameObject:5; Mesh:4,PM_Monster_Garchomp_Mega1_Eye | PM_Monster_Garchomp_Eye | PM_Monster_Garchomp | PM_Monster_Garchomp_Body_flash | PM_Monster_Garchomp_Mega1_youth_Body_flash | PM_Monster_Garchomp_Mega1 | PM_Monster_Garchomp_Mega1_Body_flash | PM_Monster_Garchomp_Body
+pokemon_monster,Gengar,25,Texture2D:8; Material:8; GameObject:5; Mesh:4,PM_Monster_Gengar_Eye | PM_Monster_Gengar_Mega1_Eye | PM_Monster_Gengar | PM_Monster_Gengar_Mega1 | PM_Monster_Gengar_Body_flash | PM_Monster_Gengar_Mega1_Body | PM_Monster_Gengar_Body | PM_Monster_Gengar_tomb_Body_flash
+pokemon_monster,Groudon,25,Material:8; Texture2D:8; GameObject:5; Mesh:4,PM_Monster_Groudon_Eye | PM_Monster_Groudon_Mega1_Eye | PM_Monster_Groudon | PM_Monster_Groudon_Body | PM_Monster_Groudon_Body_flash | PM_Monster_Groudon_Body_1 | PM_Monster_Groudon_Mega1_Body_flash | PM_Monster_Groudon_Mega1_Body
+pokemon_monster,Ho-Oh,25,Texture2D:9; Material:8; Mesh:5; GameObject:3,PM_Monster_Ho-Oh_Eye | PM_Monster_Ho-Oh_tail | PM_Monster_Ho-Oh_Body_1 | PM_Monster_Ho-Oh | PM_Monster_Ho-Oh_Mega1_Body_1_flash | PM_Monster_Ho-Oh_Body | PM_Monster_Ho-Oh_Body_1_flash | PM_Monster_Ho-Oh_Body_flash
+pokemon_monster,Kyogre,25,Material:8; Texture2D:8; GameObject:5; Mesh:4,PM_Monster_Kyogre_Mega1_Eye | PM_Monster_Kyogre_Eye | PM_Monster_Kyogre | PM_Monster_Kyogre_Mega1_Body_flash | PM_Monster_Kyogre_Mega1 | PM_Monster_Kyogre_Body01 | PM_Monster_Kyogre_Body02 | PM_Monster_Kyogre_Mega1_Body
+pokemon_monster,Onix,25,GameObject:9; Material:7; Texture2D:7; Mesh:2,PM_Monster_Onix | PM_Monster_Onix_Eye | PM_Monster_Onix_Body_3_flash | PM_Monster_Onix_Body_1_flash | PM_Monster_Onix_Body_3 | PM_Monster_Onix_Body_2_flash | PM_Monster_Onix_Body_2 | PM_Monster_Onix_Body_1
+pokemon_monster,Pinsir,25,Texture2D:8; Material:8; GameObject:5; Mesh:4,PM_Monster_Pinsir_Eye | PM_Monster_Pinsir_Mega1_Eye | PM_Monster_Pinsir | PM_Monster_Pinsir_Body | PM_Monster_Pinsir_Mega1_Body_A_flash | PM_Monster_Pinsir_Body_flash | PM_Monster_Pinsir_Mega1_Body_A | PM_Monster_Pinsir_Mega1_Eye_flash
+pokemon_monster,Regirock,25,Material:8; Texture2D:8; GameObject:5; Mesh:4,PM_Monster_Regirock_Body_3 | PM_Monster_Regirock_Body_2 | PM_Monster_Regirock_Body_1 | PM_Monster_Regirock_Body_4 | PM_Monster_Regirock_Body_2_flash | PM_Monster_Regirock_Body_4_flash | PM_Monster_Regirock_Body_3_flash | PM_Monster_Regirock_Body_1_flash
+pokemon_monster,Solgaleo,24,Texture2D:7; Material:7; GameObject:6; Mesh:4,PM_Monster_Solgaleo_Eye | PM_Monster_Solgaleo_Sun_Eye | PM_Monster_Solgaleo_Sun_Body | PM_Monster_Solgaleo | PM_Monster_Solgaleo_Body_flash | PM_Monster_Solgaleo_Mega1_Body_flash | PM_Monster_Solgaleo_Sun_Body_flash | PM_Monster_Solgaleo_Body
+pokemon_monster,Cloyster,23,Material:7; Texture2D:7; GameObject:5; Mesh:4,PM_Monster_Cloyster_Mouth | PM_Monster_Cloyster_Body_2 | PM_Monster_Cloyster_Eye | PM_Monster_Cloyster_Body_1 | PM_Monster_Cloyster_Body_2_flash | PM_Monster_Cloyster_Body_1_flash | PM_Monster_Cloyster_Mega1_Body_flash | PM_Monster_Cloyster
+pokemon_monster,Kangaskhan,23,Material:7; Texture2D:7; GameObject:5; Mesh:4,PM_Monster_Kangaskhan_Eye1 | PM_Monster_Kangaskhan_Eye2 | PM_Monster_Kangaskhan_Mouth | PM_Monster_Kangaskhan | PM_Monster_Kangaskhan_Body_flash | PM_Monster_Kangaskhan_Body | PM_Monster_Kangaskhan_Mother_Body_flash | PM_Monster_Kangaskhan_Mega1_Mother_Body_flash
+pokemon_monster,Oddish,23,GameObject:12; Material:4; Texture2D:4; Mesh:3,PM_Monster_Oddish | PM_Monster_Oddish_Eye | PM_Monster_Oddish_Mouth | PM_Monster_Oddish_Body_flash | PM_Monster_Oddish_Body
+pokemon_monster,Tyranitar,23,Material:7; Texture2D:7; GameObject:5; Mesh:4,PM_Monster_Tyranitar_Mega1_Eye | PM_Monster_Tyranitar_Eye | PM_Monster_Tyranitar | PM_Monster_Tyranitar_Mega1_Eye_flash | PM_Monster_Tyranitar_Mega1_Body | PM_Monster_Tyranitar_Mega1_Body_flash | PM_Monster_Tyranitar_Body | PM_Monster_Tyranitar_Mega1
+pokemon_monster,Nidoran,22,Texture2D:6; GameObject:6; Material:6; Mesh:4,PM_Monster_Nidoran_M_Body | PM_Monster_Nidoran_F_Body | PM_Monster_Nidoran_F_Eye | PM_Monster_Nidoran_M_Eye | PM_Monster_Nidoran_F_Body_flash | PM_Monster_Nidoran_M_Body_flash | PM_Monster_Nidoran_F | PM_Monster_Nidoran_M
+pokemon_monster,Palkia,22,Material:6; GameObject:6; Texture2D:6; Mesh:4,PM_Monster_Palkia_Mega1_Body | PM_Monster_Palkia_Eye | PM_Monster_Palkia_Maga1_Eye | PM_Monster_Palkia | PM_Monster_Palkia_Mega1_Body_flash | PM_Monster_Palkia_Body | PM_Monster_Palkia_Body_flash | PM_Monster_Palkia_Maga1
+pokemon_monster,Aerodactyl,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Aerodactyl_Body | PM_Monster_Aerodactyl_Mega1_Eye | PM_Monster_Aerodactyl_Eye | PM_Monster_Aerodactyl_Body_flash | PM_Monster_Aerodactyl_Mega1_Body_flash | PM_Monster_Aerodactyl_Mega1 | PM_Monster_Aerodactyl_Mega1_Body | PM_Monster_Aerodactyl
+pokemon_monster,Aggron,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_Aggron_Mega1_Eye | PM_Monster_Aggron_Eye | PM_Monster_Aggron | PM_Monster_Aggron_Mega1 | PM_Monster_Aggron_Body | PM_Monster_Aggron_Body_flash | PM_Monster_Aggron_Mega1_Body_flash | PM_Monster_Aggron_Mega1_Body
+pokemon_monster,Alakazam,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Alakazam_Eye | PM_Monster_Alakazam | PM_Monster_Alakazam_Mega1_Eye | PM_Monster_Alakazam_Mega1_Body_flash | PM_Monster_Alakazam_Body_flash | PM_Monster_Alakazam_Mega1_Body | PM_Monster_Alakazam_Body | PM_Monster_Alakazam_0
+pokemon_monster,Blastoise,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_Blastoise_Eye | PM_Monster_Blastoise_Mega1_Body | PM_Monster_Blastoise_Body | PM_Monster_Blastoise_Mega1_Eye | PM_Monster_Blastoise_Mega1_Body_flash | PM_Monster_Blastoise_Body_flash | PM_Monster_Blastoise
+pokemon_monster,Clefable,21,GameObject:7; Mesh:6; Texture2D:4; Material:4,PM_Monster_Clefable_Eye | PM_Monster_Clefable_Mouth | PM_Monster_Clefable | PM_Monster_Clefable_Body_flash | PM_Monster_Clefable_Body | PM_Monster_Clefable_Eye_0 | PM_Monster_Clefable_Mouth_0 | PM_Monster_Clefable_0
+pokemon_monster,Corsola,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Corsola_Eye | PM_Monster_Corsola_Body_2 | PM_Monster_Corsola_Mouth | PM_Monster_Corsola_Body_1 | PM_Monster_Corsola_Body_1_flash | PM_Monster_Corsola_Body_2_flash | PM_Monster_Corsola
+pokemon_monster,Diancie,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Diancie_Body01 | PM_Monster_Diancie_Mouth | PM_Monster_Diancie_Body02 | PM_Monster_Diancie_Eye | PM_Monster_Diancie_Eye_flash | PM_Monster_Diancie_Body01_flash | PM_Monster_Diancie
+pokemon_monster,Flygon,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Flygon_Eye_1 | PM_Monster_Flygon_Mouth | PM_Monster_Flygon_Eye | PM_Monster_Flygon | PM_Monster_Flygon_Body_flash | PM_Monster_Flygon_Body | PM_Monster_Flygon_Mega1_Body_flash
+pokemon_monster,Forretress,21,Texture2D:8; Material:8; GameObject:3; Mesh:2,PM_Monster_Forretress_Eye | PM_Monster_Forretress | PM_Monster_Forretress_Body_03 | PM_Monster_Forretress_Body_01 | PM_Monster_Forretress_Body_02 | PM_Monster_Forretress_Body_01_flash | PM_Monster_Forretress_Body_02_flash | PM_Monster_Forretress_Body_03_flash
+pokemon_monster,Gyarados,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Gyarados_Eye | PM_Monster_Gyarados_Mega1_Eye | PM_Monster_Gyarados | PM_Monster_Gyarados_Body | PM_Monster_Gyarados_Mega1_Body_flash | PM_Monster_Gyarados_Mega1_Body | PM_Monster_Gyarados_Body_flash | PM_Monster_Gyarados_Mega1
+pokemon_monster,Houndoom,21,Material:7; Texture2D:7; GameObject:4; Mesh:3,PM_Monster_Houndoom_Eye | PM_Monster_Houndoom | PM_Monster_Houndoom_Body_flash | PM_Monster_Houndoom_Mega1_Eye | PM_Monster_Houndoom_Mega1_Eye_flash | PM_Monster_Houndoom_Mega1_Body | PM_Monster_Houndoom_Body | PM_Monster_Houndoom_Mega1_Body_flash
+pokemon_monster,Kyurem,21,Texture2D:8; Material:8; GameObject:3; Mesh:2,PM_Monster_Kyurem_Eye | PM_Monster_Kyurem_Body | PM_Monster_Kyurem_Mega2_Line_3_Body_flash | PM_Monster_Kyurem_Body_flash | PM_Monster_Kyurem_Mega1_Line_2_Body_flash | PM_Monster_Kyurem_Mega1_Body_flash | PM_Monster_Kyurem_Mega1_Line_3_Body_flash | PM_Monster_Kyurem_Mega2_Line_2_Body_flash
+pokemon_monster,Lucario,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_Lucario_Mega1_Eye | PM_Monster_Lucario_Eye | PM_Monster_Lucario | PM_Monster_Lucario_Body | PM_Monster_Lucario_Mega1_Body_flash | PM_Monster_Lucario_Body_flash | PM_Monster_Lucario_Mega1 | PM_Monster_Lucario_Mega1_Body
+pokemon_monster,Mawile,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Mawile_Eye | PM_Monster_Mawile_Mega1_Eye | PM_Monster_Mawile | PM_Monster_Mawile_Mega1 | PM_Monster_Mawile_Mega1_Body | PM_Monster_Mawile_Body | PM_Monster_Mawile_Mega1_Body_flash | PM_Monster_Mawile_Body_flash
+pokemon_monster,Metagross,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_Metagross_Body | PM_Monster_Metagross_Eye | PM_Monster_Metagross_Mega1_Body | PM_Monster_Metagross_Mega1_Eye | PM_Monster_Metagross_Body_flash | PM_Monster_Metagross_Mega1_Body_flash | PM_Monster_Metagross
+pokemon_monster,Moltres,21,GameObject:6; Mesh:5; Material:5; Texture2D:5,PM_Monster_Moltres_Wing | PM_Monster_Moltres_Eye | PM_Monster_Moltres | PM_Monster_Moltres_01 | PM_Monster_Moltres_Mega1_Body_flash | PM_Monster_Moltres_Body_flash | PM_Monster_Moltres_Body | PM_Monster_Moltres_02
+pokemon_monster,Sableye,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_Sableye_Mouth | PM_Monster_Sableye_Body | PM_Monster_Sableye_Mega1_Mouth | PM_Monster_Sableye_Mega1_Body_flash | PM_Monster_Sableye_Mega1 | PM_Monster_Sableye_Body_flash | PM_Monster_Sableye_Mega1_Body | PM_Monster_Sableye
+pokemon_monster,Salamence,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Salamence_Eye | PM_Monster_Salamence_Body | PM_Monster_Salamence_Eye_0 | PM_Monster_Salamence_Body_flash | PM_Monster_Salamence_Mega1_Body_flash | PM_Monster_Salamence_Mega1_Body | PM_Monster_Salamence_Mega1 | PM_Monster_Salamence
+pokemon_monster,Sceptile,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_Sceptile_Mega1_Eye | PM_Monster_Sceptile_Eye | PM_Monster_Sceptile | PM_Monster_Sceptile_Mega1 | PM_Monster_Sceptile_Body_flash | PM_Monster_Sceptile_Body | PM_Monster_Sceptile_Mega1_Body | PM_Monster_Sceptile_Mega1_Body_flash
+pokemon_monster,shield,21,Material:6; Texture2D:6; GameObject:5; Mesh:4,PM_Monster_shield_Body | PM_Monster_shield_Eye | PM_Monster_shield_Mega1_Eye | PM_Monster_shield_Mega1_Body | PM_Monster_shield_Body_flash | PM_Monster_shield_Mega1_Body_flash | PM_Monster_shield_Mega1
+pokemon_monster,Swampert,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Swampert_Mega1_Eye | PM_Monster_Swampert_Eye | PM_Monster_Swampert_Body | PM_Monster_Swampert_Body_flash | PM_Monster_Swampert_Mega1_Body_flash | PM_Monster_Swampert_Mega1_Body | PM_Monster_Swampert_Mega1 | PM_Monster_Swampert
+pokemon_monster,sword,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_sword_Eye | PM_Monster_sword_Mega1_Eye | PM_Monster_sword_Body | PM_Monster_sword_Mega1_Body | PM_Monster_sword_Body_flash | PM_Monster_sword_Mega1_Body_flash | PM_Monster_sword_Mega1
+pokemon_monster,Thundurus,21,Material:7; Texture2D:7; GameObject:5; Mesh:2,PM_Monster_Thundurus_Eye | PM_Monster_Thundurus_Mega1_Eye | PM_Monster_Thundurus | PM_Monster_Thundurus_Eye_flash | PM_Monster_Thundurus_Body | PM_Monster_Thundurus_Mega1_Body | PM_Monster_Thundurus_Body_flash | PM_Monster_Thundurus_Mega1_Body_flash
+pokemon_monster,Tornadus,21,Material:7; Texture2D:7; GameObject:5; Mesh:2,PM_Monster_Tornadus_Eye | PM_Monster_Tornadus_Mega1_Eye | PM_Monster_Tornadus_Mega1_Body | PM_Monster_Tornadus | PM_Monster_Tornadus_Eye_flash | PM_Monster_Tornadus_Body | PM_Monster_Tornadus_Mega1_Body_Flash | PM_Monster_Tornadus_Body_flash
+pokemon_monster,Vulpix,21,Texture2D:6; Material:6; GameObject:5; Mesh:4,PM_Monster_Vulpix_Mouth | PM_Monster_Vulpix_02 | PM_Monster_Vulpix_Eye | PM_Monster_Vulpix | PM_Monster_Vulpix_02_flash | PM_Monster_Vulpix_01_flash | PM_Monster_Vulpix_01
+pokemon_monster,Glalie,20,Material:6; GameObject:5; Texture2D:5; Mesh:4,PM_Monster_Glalie_Eye | PM_Monster_Glalie_Body | PM_Monster_Glalie_Mega1_Eye | PM_Monster_Glalie_Body_flash | PM_Monster_Glalie_Mega1 | PM_Monster_Glalie_Mega1_Body | PM_Monster_Glalie
+pokemon_monster,Barbaracle,19,Texture2D:6; Material:6; GameObject:4; Mesh:3,PM_Monster_Barbaracle_Body | PM_Monster_Barbaracle_Eye | PM_Monster_Barbaracle_Mouth | PM_Monster_Barbaracle_Eye_flash | PM_Monster_Barbaracle_Body_flash | PM_Monster_Barbaracle_Mouth_flash | PM_Monster_Barbaracle
+pokemon_monster,Binacle,19,Texture2D:6; Material:6; GameObject:4; Mesh:3,PM_Monster_Binacle_Body | PM_Monster_Binacle_Mouth | PM_Monster_Binacle_Eye | PM_Monster_Binacle_Mouth_flash | PM_Monster_Binacle_Eye_flash | PM_Monster_Binacle_Body_flash | PM_Monster_Binacle
+pokemon_monster,Butterfree,19,GameObject:9; Material:4; Texture2D:4; Mesh:2,PM_Monster_Butterfree | PM_Monster_Butterfree_Eye | PM_Monster_Butterfree_Body | PM_Monster_Butterfree_Eye_flash | PM_Monster_Butterfree_Body_flash
+pokemon_monster,Genesect,19,Texture2D:6; Material:6; GameObject:4; Mesh:3,PM_Monster_Genesect_Eye | PM_Monster_Genesect_Body_B | PM_Monster_Genesect | PM_Monster_Genesect_Body_flash | PM_Monster_Genesect_Body | PM_Monster_Genesect_Mega1_Body_flash | PM_Monster_Genesect_Mega1_Body_B_flash
+pokemon_monster,Goodra,19,Material:6; Texture2D:6; GameObject:4; Mesh:3,PM_Monster_Goodra_Eye | PM_Monster_Goodra_Mouth | PM_Monster_Goodra | PM_Monster_Goodra_Eye_flash | PM_Monster_Goodra_Mega1_Body_flash | PM_Monster_Goodra_Body | PM_Monster_Goodra_Body_flash
+pokemon_monster,Inkay,19,Material:5; Texture2D:5; GameObject:5; Mesh:4,PM_Monster_Inkay_Mouth | PM_Monster_Inkay_Body | PM_Monster_Inkay_Eye | PM_Monster_Inkay_Wing | PM_Monster_Inkay_Body_flash | PM_Monster_Inkay
+pokemon_monster,Landorus,19,Texture2D:6; Material:6; GameObject:5; Mesh:2,PM_Monster_Landorus_Eye | PM_Monster_Landorus_Mega1_Eye | PM_Monster_Landorus | PM_Monster_Landorus_Mega1_Body_flash | PM_Monster_Landorus_Body | PM_Monster_Landorus_Body_flash | PM_Monster_Landorus_Mega1_Body | PM_Monster_Landorus_Mega1
+pokemon_monster,Lillipup,19,Material:6; Texture2D:6; GameObject:4; Mesh:3,PM_Monster_Lillipup_Mouth | PM_Monster_Lillipup_Body | PM_Monster_Lillipup_Eye | PM_Monster_Lillipup_Body_flash | PM_Monster_Lillipup_Mouth_flash | PM_Monster_Lillipup_Eye_flash | PM_Monster_Lillipup
+pokemon_monster,Malamar,19,Material:6; Texture2D:6; GameObject:4; Mesh:3,PM_Monster_Malamar_Wing | PM_Monster_Malamar_Eye | PM_Monster_Malamar_Body | PM_Monster_Malamar_Eye_flash | PM_Monster_Malamar_Body_flash | PM_Monster_Malamar_Wing_flash | PM_Monster_Malamar
+pokemon_monster,Vanillish,19,Material:6; Texture2D:6; GameObject:4; Mesh:3,PM_Monster_Vanillish_Eye | PM_Monster_Vanillish_Mouth | PM_Monster_Vanillish | PM_Monster_Vanillish_Mouth_flash | PM_Monster_Vanillish_Body | PM_Monster_Vanillish_Eye_flash | PM_Monster_Vanillish_Body_flash
+pokemon_monster,Vanillite,19,Texture2D:6; Material:6; GameObject:4; Mesh:3,PM_Monster_Vanillite_Mouth | PM_Monster_Vanillite_Eye | PM_Monster_Vanillite | PM_Monster_Vanillite_Mouth_flash | PM_Monster_Vanillite_Body_flash | PM_Monster_Vanillite_Body | PM_Monster_Vanillite_Eye_flash
+pokemon_monster,Vanilluxe,19,Texture2D:6; Material:6; GameObject:4; Mesh:3,PM_Monster_Vanilluxe_Eye | PM_Monster_Vanilluxe_Mouth | PM_Monster_Vanilluxe | PM_Monster_Vanilluxe_Body | PM_Monster_Vanilluxe_Mouth_flash | PM_Monster_Vanilluxe_Body_flash | PM_Monster_Vanilluxe_Eye_flash
+pokemon_monster,Amaura,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Amaura_Eye | PM_Monster_Amaura_Mouth | PM_Monster_Amaura_Body | PM_Monster_Amaura_Eye_flash | PM_Monster_Amaura_Body_flash | PM_Monster_Amaura
+pokemon_monster,Aurorus,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Aurorus_Eye | PM_Monster_Aurorus_Body | PM_Monster_Aurorus_Mouth | PM_Monster_Aurorus_Eye_flash | PM_Monster_Aurorus_Body_flash | PM_Monster_Aurorus
+pokemon_monster,Blissey,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Blissey_Eye | PM_Monster_Blissey_Mouth | PM_Monster_Blissey | PM_Monster_Blissey_Body_flash | PM_Monster_Blissey_Body | PM_Monster_Blissey_Mega1_Body_flash
+pokemon_monster,Bunnelby,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Bunnelby_Mouth | PM_Monster_Bunnelby_Body | PM_Monster_Bunnelby_Eye | PM_Monster_Bunnelby_Body_flash | PM_Monster_Bunnelby_Eye_flash | PM_Monster_Bunnelby
+pokemon_monster,Celebi,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Celebi_Eye | PM_Monster_Celebi_Mouth | PM_Monster_Celebi | PM_Monster_Celebi_Body_flash | PM_Monster_Celebi_Body | PM_Monster_Celebi_Mega1_Body_flash
+pokemon_monster,Combatpikachu,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Combatpikachu_Mouth | PM_Monster_Combatpikachu_Eye | PM_Monster_Combatpikachu | PM_Monster_Combatpikachu_Body | PM_Monster_Combatpikachu_Body_flash | PM_Monster_Combatpikachu_Mega1_Body_flash
+pokemon_monster,Cresselia,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Cresselia_Body | PM_Monster_Cresselia_Eye | PM_Monster_Cresselia_Mouth | PM_Monster_Cresselia_Mega1_Body_Flash | PM_Monster_Cresselia_Body_flash | PM_Monster_Cresselia
+pokemon_monster,Cubone,17,GameObject:9; Material:3; Texture2D:3; Mesh:2,PM_Monster_Cubone | PM_Monster_Cubone_Eye | PM_Monster_Cubone_Body | PM_Monster_Cubone_Body_flash
+pokemon_monster,Darmanitan,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Darmanitan_Wing | PM_Monster_Darmanitan_Eye | PM_Monster_Darmanitan_Body | PM_Monster_Darmanitan_Body_flash | PM_Monster_Darmanitan_Wing_flash | PM_Monster_Darmanitan
+pokemon_monster,Deoxys,17,Material:5; GameObject:5; Texture2D:5; Mesh:2,PM_Monster_Deoxys_Eye | PM_Monster_Deoxys | PM_Monster_Deoxys_Mega1_Body_flash | PM_Monster_Deoxys_Mega1_Body | PM_Monster_Deoxys_BOdy_flash | PM_Monster_Deoxys_BOdy | PM_Monster_Deoxys_Body | PM_Monster_Deoxys_Mega1
+pokemon_monster,Duosion,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Duosion_Body | PM_Monster_Duosion_Wing | PM_Monster_Duosion_Eye | PM_Monster_Duosion_Wing_flash | PM_Monster_Duosion_Body_flash | PM_Monster_Duosion
+pokemon_monster,Fennekin,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Fennekin_Body | PM_Monster_Fennekin_Eye | PM_Monster_Fennekin_Mouth | PM_Monster_Fennekin_Eye_flash | PM_Monster_Fennekin_Body_flash | PM_Monster_Fennekin
+pokemon_monster,Flareon,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Flareon_Mouth | PM_Monster_Flareon_Eye | PM_Monster_Flareon | PM_Monster_Flareon_Mega1_Body_flash | PM_Monster_Flareon_Body | PM_Monster_Flareon_Body_flash
+pokemon_monster,Florges,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Florges_Mouth | PM_Monster_Florges_Body | PM_Monster_Florges_Eye | PM_Monster_Florges_Body_flash | PM_Monster_Florges_Eye_flash | PM_Monster_Florges
+pokemon_monster,Glaceon,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Glaceon_Mouth | PM_Monster_Glaceon_Eye | PM_Monster_Glaceon | PM_Monster_Glaceon_Body | PM_Monster_Glaceon_Body_flash | PM_Monster_Glaceon_Mega1_flash
+pokemon_monster,Gogoat,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Gogoat_Mouth | PM_Monster_Gogoat_Body | PM_Monster_Gogoat_Eye | PM_Monster_Gogoat_Body_flash | PM_Monster_Gogoat_Eye_flash | PM_Monster_Gogoat
+pokemon_monster,Jumpluff,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Jumpluff_Mouth | PM_Monster_Jumpluff_Eye | PM_Monster_Jumpluff | PM_Monster_Jumpluff_Body | PM_Monster_Jumpluff_mega1_Body_flash | PM_Monster_Jumpluff_Body_flash
+pokemon_monster,Litwick,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Litwick_Eye | PM_Monster_Litwick_Body | PM_Monster_Litwick_Mouth | PM_Monster_Litwick_Body_flash | PM_Monster_Litwick_Eye_flash | PM_Monster_Litwick
+pokemon_monster,Machamp,17,Texture2D:6; Material:6; GameObject:3; Mesh:2,PM_Monster_Machamp_Eye | PM_Monster_Machamp | PM_Monster_Machamp_Body | PM_Monster_Machamp_labor_Body_Flash | PM_Monster_Machamp_Mega1_Body_flash | PM_Monster_Machamp_Mega1_labor_Body_flash | PM_Monster_Machamp_Body_flash
+pokemon_monster,Machoke,17,GameObject:9; Texture2D:3; Material:3; Mesh:2,PM_Monster_Machoke | PM_Monster_Machoke_Eye | PM_Monster_Machoke_Body | PM_Monster_Machoke_Body_flash
+pokemon_monster,Manaphy,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Manaphy_Eye | PM_Monster_Manaphy_Mouth | PM_Monster_Manaphy | PM_Monster_Manaphy_Body | PM_Monster_Manaphy_Mega1_Body_flash | PM_Monster_Manaphy_Body_flash
+pokemon_monster,Marowak,17,Texture2D:5; Material:5; GameObject:5; Mesh:2,PM_Monster_Marowak_Eye | PM_Monster_Marowak_Mega1_Body | PM_Monster_Marowak | PM_Monster_Marowak_Mega1_Body_flash | PM_Monster_Marowak_Body_flash | PM_Monster_Marowak_Body | PM_Monster_Marowak_Mega1_Eye
+pokemon_monster,Meloetta,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Meloetta_Mouth | PM_Monster_Meloetta_Eye | PM_Monster_Meloetta | PM_Monster_Meloetta_Eye_flash | PM_Monster_Meloetta_Body_flash | PM_Monster_Meloetta_Body
+pokemon_monster,Meowstic,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Meowstic_Mouth | PM_Monster_Meowstic_Body | PM_Monster_Meowstic_Eye | PM_Monster_Meowstic_Eye_flash | PM_Monster_Meowstic_Body_flash | PM_Monster_Meowstic
+pokemon_monster,Mienfoo,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Mienfoo_Eye | PM_Monster_Mienfoo_Body | PM_Monster_Mienfoo_Mouth | PM_Monster_Mienfoo_Eye_flash | PM_Monster_Mienfoo_Body_flash | PM_Monster_Mienfoo
+pokemon_monster,Mienshao,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Mienshao_Body | PM_Monster_Mienshao_Eye | PM_Monster_Mienshao_Mouth | PM_Monster_Mienshao_Body_flash | PM_Monster_Mienshao_Eye_flash | PM_Monster_Mienshao
+pokemon_monster,Minccino,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Minccino_Body | PM_Monster_Minccino_Eye | PM_Monster_Minccino_Mouth | PM_Monster_Minccino_Body_flash | PM_Monster_Minccino_Eye_flash | PM_Monster_Minccino
+pokemon_monster,Nidoking,17,GameObject:9; Material:3; Texture2D:3; Mesh:2,PM_Monster_Nidoking_Eye | PM_Monster_Nidoking | PM_Monster_Nidoking_Body | PM_Monster_Nidoking_Body_flash
+pokemon_monster,Pancham,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Pancham_Eye | PM_Monster_Pancham_Mouth | PM_Monster_Pancham_Body | PM_Monster_Pancham_Body_flash | PM_Monster_Pancham_Eye_flash | PM_Monster_Pancham
+pokemon_monster,Primarina,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Primarina_Mouth | PM_Monster_Primarina_Eye | PM_Monster_Primarina | PM_Monster_Primarina_Mega1_Body_flash | PM_Monster_Primarina_Body | PM_Monster_Primarina_Body_flash
+pokemon_monster,Rapidash,17,GameObject:9; Texture2D:3; Material:3; Mesh:2,PM_Monster_Rapidash | PM_Monster_Rapidash_Eye | PM_Monster_Rapidash_Body_flash | PM_Monster_Rapidash_Body
+pokemon_monster,Reuniclus,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Reuniclus_Eye | PM_Monster_Reuniclus_Wing | PM_Monster_Reuniclus_Body | PM_Monster_Reuniclus_Body_flash | PM_Monster_Reuniclus_Wing_flash | PM_Monster_Reuniclus
+pokemon_monster,Servine,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Servine_Eye | PM_Monster_Servine_Body | PM_Monster_Servine_Mouth | PM_Monster_Servine_Body_flash | PM_Monster_Servine_Eye_flash | PM_Monster_Servine
+pokemon_monster,Shaymin,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Shaymin_Mouth | PM_Monster_Shaymin_Eye | PM_Monster_Shaymin_Body | PM_Monster_Shaymin_Mega1_Body_flash | PM_Monster_Shaymin_Body_flash | PM_Monster_Shaymin
+pokemon_monster,Sliggoo,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Sliggoo_Mouth | PM_Monster_Sliggoo_Eye | PM_Monster_Sliggoo | PM_Monster_Sliggoo_Body_flash | PM_Monster_Sliggoo_Eye_flash | PM_Monster_Sliggoo_Body
+pokemon_monster,Snorlax,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Snorlax_Eye | PM_Monster_Snorlax_Body | PM_Monster_Snorlax_Mouth | PM_Monster_Snorlax_Body_flash | PM_Monster_Snorlax_Mega1_Body_flash | PM_Monster_Snorlax
+pokemon_monster,Swadloon,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Swadloon_Eye | PM_Monster_Swadloon_Body | PM_Monster_Swadloon_Mouth | PM_Monster_Swadloon_Body_flash | PM_Monster_Swadloon_Eye_flash | PM_Monster_Swadloon
+pokemon_monster,Sylveon,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Sylveon_Mouth | PM_Monster_Sylveon_Eye | PM_Monster_Sylveon__Body | PM_Monster_Sylveon__Body_flash | PM_Monster_Sylveon_Eye_flash | PM_Monster_Sylveon
+pokemon_monster,Terrakion,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Terrakion_Eye | PM_Monster_Terrakion_Mouth | PM_Monster_Terrakion_Body | PM_Monster_Terrakion_Body_flash | PM_Monster_Terrakion_Eye_flash | PM_Monster_Terrakion
+pokemon_monster,Togepi,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Togepi_Eye | PM_Monster_Togepi_Mouth | PM_Monster_Togepi | PM_Monster_Togepi_Body | PM_Monster_Togepi_mega1_Body_flash | PM_Monster_Togepi_Body_flash
+pokemon_monster,Typhlosion,17,Material:6; Texture2D:6; GameObject:3; Mesh:2,PM_Monster_Typhlosion_Eye | PM_Monster_Typhlosion | PM_Monster_Typhlosion_Body_flash | PM_Monster_Typhlosion_Body | PM_Monster_Typhlosion_Mega1_Body_flash | PM_Monster_Typhlosion_Body01_flash | PM_Monster_Typhlosion_Body01
+pokemon_monster,Vaporeon,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Vaporeon_Eye | PM_Monster_Vaporeon_Mouth | PM_Monster_Vaporeon | PM_Monster_Vaporeon_Body | PM_Monster_Vaporeon_Mega1_Body_flash | PM_Monster_Vaporeon_Body_flash
+pokemon_monster,Virizion,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Virizion_Eye | PM_Monster_Virizion_Mouth | PM_Monster_Virizion | PM_Monster_Virizion_Eye_flash | PM_Monster_Virizion_Body | PM_Monster_Virizion_Body_flash
+pokemon_monster,Whimsicott,17,Texture2D:5; Material:5; GameObject:4; Mesh:3,PM_Monster_Whimsicott_Mouth | PM_Monster_Whimsicott_Body | PM_Monster_Whimsicott_Eye | PM_Monster_Whimsicott_Eye_flash | PM_Monster_Whimsicott_Body_flash | PM_Monster_Whimsicott
+pokemon_monster,Zorua,17,Material:5; Texture2D:5; GameObject:4; Mesh:3,PM_Monster_Zorua_Eye | PM_Monster_Zorua_Mouth | PM_Monster_Zorua | PM_Monster_Zorua_Eye_flash | PM_Monster_Zorua_Body | PM_Monster_Zorua_Body_flash
+pokemon_monster,Cleffa,16,GameObject:5; Material:4; Texture2D:4; Mesh:3,PM_Monster_Cleffa_Eye | PM_Monster_Cleffa_Mouth | PM_Monster_Cleffa_Body | PM_Monster_Cleffa_Body_flash | PM_Monster_Cleffa | PM_Monster_Cleffa_Mouth 1
+pokemon_monster,Lapras,16,GameObject:6; Texture2D:4; Material:4; Mesh:2,PM_Monster_Lapras | PM_Monster_Lapras_Eye | PM_Monster_Lapras_Body_1 | PM_Monster_Lapras_Body_1_flash | PM_Monster_Lapras_Body_2
+pokemon_monster,Aipom,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Aipom_Eye | PM_Monster_Aipom_Mouth | PM_Monster_Aipom | PM_Monster_Aipom_Body_flash | PM_Monster_Aipom_Body
+pokemon_monster,Ambipom,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Ambipom_Eye | PM_Monster_Ambipom_Mouth | PM_Monster_Ambipom | PM_Monster_Ambipom_Body | PM_Monster_Ambipom_Body_flash
+pokemon_monster,Arbok,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Arbok_Eye | PM_Monster_Arbok | PM_Monster_Arbok_Body_01_flash | PM_Monster_Arbok_Body_01 | PM_Monster_Arbok_Body_02_flash | PM_Monster_Arbok_Body_02
+pokemon_monster,Aron,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Aron_Eye | PM_Monster_Aron_Mouth | PM_Monster_Aron | PM_Monster_Aron_Body_flash | PM_Monster_Aron_Body
+pokemon_monster,Audino,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Audino_Mouth | PM_Monster_Audino_Body | PM_Monster_Audino_Eye | PM_Monster_Audino_Body_flash | PM_Monster_Audino
+pokemon_monster,Azelf,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Azelf_Eye | PM_Monster_Azelf_Mouth | PM_Monster_Azelf | PM_Monster_Azelf_Body_flash | PM_Monster_Azelf_Body
+pokemon_monster,Azumarill,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Azumarill_Mouth | PM_Monster_Azumarill_Eye | PM_Monster_Azumarill | PM_Monster_Azumarill_Body_flash | PM_Monster_Azumarill_Body
+pokemon_monster,Azurill,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Azurill_Eye | PM_Monster_Azurill_Mouth | PM_Monster_Azurill | PM_Monster_Azurill_Body | PM_Monster_Azurill_Body_flash
+pokemon_monster,Barboach,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Barboach_Eye | PM_Monster_Barboach_Mouth | PM_Monster_Barboach | PM_Monster_Barboach_Body | PM_Monster_Barboach_Body_flash
+pokemon_monster,Bayleef,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Bayleef_Eye | PM_Monster_Bayleef | PM_Monster_Bayleef_Body_2 | PM_Monster_Bayleef_Body_1 | PM_Monster_Bayleef_Body_1_flash | PM_Monster_Bayleef_Body_2_flash
+pokemon_monster,Bellossom,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Bellossom_Eye | PM_Monster_Bellossom_Body | PM_Monster_Bellossom_Mouth | PM_Monster_Bellossom_Body_flash | PM_Monster_Bellossom
+pokemon_monster,Bonsly,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Bonsly_Mouth | PM_Monster_Bonsly_Body | PM_Monster_Bonsly_Eye | PM_Monster_Bonsly_Body_flash | PM_Monster_Bonsly
+pokemon_monster,Braixen,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Braixen_Body | PM_Monster_Braixen_Eye | PM_Monster_Braixen_Mouth | PM_Monster_Braixen_Body_flash | PM_Monster_Braixen
+pokemon_monster,Brionne,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Brionne_Eye | PM_Monster_Brionne_Mouth | PM_Monster_Brionne | PM_Monster_Brionne_Body_flash | PM_Monster_Brionne_Body
+pokemon_monster,Budew,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Budew_Eye | PM_Monster_Budew_Mouth | PM_Monster_Budew_Body | PM_Monster_Budew_Body_flash | PM_Monster_Budew
+pokemon_monster,Buizel,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Buizel_Mouth | PM_Monster_Buizel_Body | PM_Monster_Buizel_Eye | PM_Monster_Buizel_Body_flash | PM_Monster_Buizel
+pokemon_monster,Buneary,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Buneary_Mouth | PM_Monster_Buneary_Eye | PM_Monster_Buneary | PM_Monster_Buneary_Body_flash | PM_Monster_Buneary_Body
+pokemon_monster,Castform,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Castform_Mouth | PM_Monster_Castform_Eye | PM_Monster_Castform | PM_Monster_Castform_Body_flash | PM_Monster_Castform_Body
+pokemon_monster,Chansey,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Chansey_Eye | PM_Monster_Chansey_Mouth | PM_Monster_Chansey | PM_Monster_Chansey_Body | PM_Monster_Chansey_Body_flash
+pokemon_monster,Cherubi,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Cherubi_Mouth | PM_Monster_Cherubi_Body | PM_Monster_Cherubi_Eye | PM_Monster_Cherubi_Body_flash | PM_Monster_Cherubi
+pokemon_monster,Chespin,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Chespin_Mouth | PM_Monster_Chespin_Body | PM_Monster_Chespin_Eye | PM_Monster_Chespin_Body_flash | PM_Monster_Chespin
+pokemon_monster,Chikorita,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Chikorita_Eye | PM_Monster_Chikorita_Mouth | PM_Monster_Chikorita | PM_Monster_Chikorita_Body | PM_Monster_Chikorita_Body_flash
+pokemon_monster,Chimchar,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Chimchar_Eye | PM_Monster_Chimchar_Mouth | PM_Monster_Chimchar | PM_Monster_Chimchar_Body | PM_Monster_Chimchar_Body_flash
+pokemon_monster,Cinccino,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Cinccino_Eye | PM_Monster_Cinccino_Mouth | PM_Monster_Cinccino_Body | PM_Monster_Cinccino_Body_flash | PM_Monster_Cinccino
+pokemon_monster,Cobalion,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Cobalion_Body | PM_Monster_Cobalion_Eye | PM_Monster_Cobalion_Mouth | PM_Monster_Cobalion_Body_flash | PM_Monster_Cobalion
+pokemon_monster,Combee,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Combee_Body | PM_Monster_Combee_Eye | PM_Monster_Combee_Mouth | PM_Monster_Combee_Body_flash | PM_Monster_Combee
+pokemon_monster,Conkeldurr,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Conkeldurr_Eye | PM_Monster_Conkeldurr_Mouth | PM_Monster_Conkeldurr | PM_Monster_Conkeldurr_Body | PM_Monster_Conkeldurr_Body_flash
+pokemon_monster,Cubchoo,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Cubchoo_Eye | PM_Monster_Cubchoo_Body | PM_Monster_Cubchoo_Mouth | PM_Monster_Cubchoo_Body_flash | PM_Monster_Cubchoo
+pokemon_monster,Darumaka,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Darumaka_Body | PM_Monster_Darumaka_Eye | PM_Monster_Darumaka_Mouth | PM_Monster_Darumaka_Body_flash | PM_Monster_Darumaka
+pokemon_monster,Decidueye,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Decidueye_Eye | PM_Monster_Decidueye | PM_Monster_Decidueye_Mega1_Eye_flash | PM_Monster_Decidueye_Body_flash | PM_Monster_Decidueye_Body | PM_Monster_Decidueye_Mega1_Body_flash
+pokemon_monster,Dedenne,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Dedenne_Mouth | PM_Monster_Dedenne_Eye | PM_Monster_Dedenne_Body | PM_Monster_Dedenne_Body_flash | PM_Monster_Dedenne
+pokemon_monster,Deerling,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Deerling_Mouth | PM_Monster_Deerling_Eye | PM_Monster_Deerling | PM_Monster_Deerling_Body | PM_Monster_Deerling_Body_flash
+pokemon_monster,Delcatty,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Delcatty_Eye | PM_Monster_Delcatty_Mouth | PM_Monster_Delcatty | PM_Monster_Delcatty_Body | PM_Monster_Delcatty_Body_flash
+pokemon_monster,Delibird,15,Texture2D:5; Material:5; GameObject:3; Mesh:2,PM_Monster_Delibird_Eye | PM_Monster_Delibird | PM_Monster_Delibird_Body_1_flash | PM_Monster_Delibird_Body_2 | PM_Monster_Delibird_Body_2_flash | PM_Monster_Delibird_Body_1
+pokemon_monster,Dewott,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Dewott_Eye | PM_Monster_Dewott_Mouth | PM_Monster_Dewott | PM_Monster_Dewott_Body_flash | PM_Monster_Dewott_Body
+pokemon_monster,Diggersby,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Diggersby_Eye | PM_Monster_Diggersby_Mouth | PM_Monster_Diggersby_Body | PM_Monster_Diggersby_Body_flash | PM_Monster_Diggersby
+pokemon_monster,Ditto,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Ditto_Mouth | PM_Monster_Ditto_Eye | PM_Monster_Ditto | PM_Monster_Ditto_Body_flash | PM_Monster_Ditto_Body
+pokemon_monster,Dodrio,15,GameObject:5; Mesh:4; Texture2D:3; Material:3,PM_Monster_Dodrio | PM_Monster_Dodrio_Body | PM_Monster_Dodrio_Eye03 | PM_Monster_Dodrio_Eye | PM_Monster_Dodrio_Body_flash | PM_Monster_Dodrio_Eye02 | PM_Monster_Dodrio_Eye01
+pokemon_monster,Dragonair,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Dragonair_Eye | PM_Monster_Dragonair_Mouth | PM_Monster_Dragonair | PM_Monster_Dragonair_Body_flash | PM_Monster_Dragonair_Body
+pokemon_monster,Dratini,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Dratini_Eye | PM_Monster_Dratini_Mouth | PM_Monster_Dratini | PM_Monster_Dratini_Body | PM_Monster_Dratini_Body_flash
+pokemon_monster,Drifblim,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Drifblim_Eye | PM_Monster_Drifblim_Mouth | PM_Monster_Drifblim | PM_Monster_Drifblim_Body | PM_Monster_Drifblim_Body_flash
+pokemon_monster,Drifloon,15,GameObject:4; Texture2D:4; Material:4; Mesh:3,PM_Monster_Drifloon_Mouth | PM_Monster_Drifloon_Eye | PM_Monster_Drifloon | PM_Monster_Drifloon_Body | PM_Monster_Drifloon_Body_flash
+pokemon_monster,Dwebble,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Dwebble_Eye | PM_Monster_Dwebble_Body | PM_Monster_Dwebble_Mouth | PM_Monster_Dwebble_Body_flash | PM_Monster_Dwebble
+pokemon_monster,Eevee,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Eevee_Mouth | PM_Monster_Eevee_Eye | PM_Monster_Eevee | PM_Monster_Eevee_Body | PM_Monster_Eevee_Body_flash
+pokemon_monster,Electrike,15,GameObject:5; Mesh:4; Material:3; Texture2D:3,PM_Monster_Electrike_Eye | PM_Monster_Electrike | PM_Monster_Electrike_Body_flash | PM_Monster_Electrike_Body | PM_Monster_Electrike_Eye_0 | PM_Monster_Electrike_0
+pokemon_monster,Electrode,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Electrode_Eye | PM_Monster_Electrode_Mouth | PM_Monster_Electrode_Body | PM_Monster_Electrode_Body_flash | PM_Monster_Electrode
+pokemon_monster,Elekid,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Elekid_Mouth | PM_Monster_Elekid_Eye | PM_Monster_Elekid | PM_Monster_Elekid_Body_flash | PM_Monster_Elekid_Body
+pokemon_monster,Emolga,15,GameObject:4; Texture2D:4; Material:4; Mesh:3,PM_Monster_Emolga_Body | PM_Monster_Emolga_Eye | PM_Monster_Emolga_Mouth | PM_Monster_Emolga_Body_flash | PM_Monster_Emolga
+pokemon_monster,Espeon,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Espeon_Mouth | PM_Monster_Espeon_Eye | PM_Monster_Espeon | PM_Monster_Espeon_Body | PM_Monster_Espeon_Body_flash
+pokemon_monster,Espurr,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Espurr_Mouth | PM_Monster_Espurr_Eye | PM_Monster_Espurr_Body | PM_Monster_Espurr_Body_flash | PM_Monster_Espurr
+pokemon_monster,Finneon,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Finneon_Eye | PM_Monster_Finneon_Mouth | PM_Monster_Finneon | PM_Monster_Finneon_Body_flash | PM_Monster_Finneon_Body
+pokemon_monster,Flaaffy,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Flaaffy_Eye | PM_Monster_Flaaffy_Mouth | PM_Monster_Flaaffy | PM_Monster_Flaaffy_Body | PM_Monster_Flaaffy_Body_flash
+pokemon_monster,Floette,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Floette_Mouth | PM_Monster_Floette_Body | PM_Monster_Floette_Eye | PM_Monster_Floette_Body_flash | PM_Monster_Floette
+pokemon_monster,Frillish,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Frillish_Eye | PM_Monster_Frillish_Mouth | PM_Monster_Frillish | PM_Monster_Frillish_Body_flash | PM_Monster_Frillish_Body
+pokemon_monster,Froakie,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Froakie_Eye | PM_Monster_Froakie_Body | PM_Monster_Froakie_Body_flash | PM_Monster_Froakie_Mouth | PM_Monster_Froakie_Eye_0 | PM_Monster_Froakie | PM_Monster_Froakie_Eye 1
+pokemon_monster,Froslass,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Froslass_Eye | PM_Monster_Froslass_Mouth | PM_Monster_Froslass | PM_Monster_Froslass_Body | PM_Monster_Froslass_Body_flash
+pokemon_monster,Furfrou,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Furfrou_Mouth | PM_Monster_Furfrou_Body | PM_Monster_Furfrou_Eye | PM_Monster_Furfrou_Body_flash | PM_Monster_Furfrou
+pokemon_monster,Furret,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Furret_Mouth | PM_Monster_Furret_Eye | PM_Monster_Furret | PM_Monster_Furret_Body | PM_Monster_Furret_Body_flash
+pokemon_monster,Gallade,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Gallade_Mouth | PM_Monster_Gallade_Eye | PM_Monster_Gallade | PM_Monster_Gallade_Body | PM_Monster_Gallade_Body_flash
+pokemon_monster,Giratina,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Giratina_Eye | PM_Monster_Giratina | PM_Monster_Giratina_Mega1_Body_flash | PM_Monster_Giratina_Body | PM_Monster_Giratina_Body_flash | PM_Monster_Giratina_Eye_flash
+pokemon_monster,Glameow,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Glameow_Eye | PM_Monster_Glameow_Mouth | PM_Monster_Glameow_Body | PM_Monster_Glameow_Body_flash | PM_Monster_Glameow
+pokemon_monster,Gourgeist,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Gourgeist_Mouth | PM_Monster_Gourgeist_Body | PM_Monster_Gourgeist_Eye | PM_Monster_Gourgeist_Body_flash | PM_Monster_Gourgeist
+pokemon_monster,Grimer,15,GameObject:5; Mesh:4; Material:3; Texture2D:3,PM_Monster_Grimer_Eye | PM_Monster_Grimer | PM_Monster_Grimer_Body_flash | PM_Monster_Grimer_Body | PM_Monster_Grimer_Eye_0 | PM_Monster_Grimer_0
+pokemon_monster,Grotle,15,Texture2D:5; Material:5; GameObject:3; Mesh:2,PM_Monster_Grotle_Body_1 | PM_Monster_Grotle_Eye | PM_Monster_Grotle_Body_2 | PM_Monster_Grotle_Body_1_flash | PM_Monster_Grotle_Body_2_flash | PM_Monster_Grotle
+pokemon_monster,Grumpig,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Grumpig_Eye | PM_Monster_Grumpig_Mouth | PM_Monster_Grumpig | PM_Monster_Grumpig_Body_flash | PM_Monster_Grumpig_Body
+pokemon_monster,Gurdurr,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Gurdurr_Mouth | PM_Monster_Gurdurr_Eye | PM_Monster_Gurdurr | PM_Monster_Gurdurr_Body | PM_Monster_Gurdurr_Body_flash
+pokemon_monster,Happiny,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Happiny_Eye | PM_Monster_Happiny_Mouth | PM_Monster_Happiny | PM_Monster_Happiny_Body_flash | PM_Monster_Happiny_Body
+pokemon_monster,Hawlucha,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Hawlucha_Eye | PM_Monster_Hawlucha_Body | PM_Monster_Hawlucha_Mouth | PM_Monster_Hawlucha_Body_flash | PM_Monster_Hawlucha
+pokemon_monster,Helioptile,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Helioptile_Eye | PM_Monster_Helioptile_Mouth | PM_Monster_Helioptile_Body | PM_Monster_Helioptile_Body_flash | PM_Monster_Helioptile
+pokemon_monster,Hitmontop,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Hitmontop_Mouth | PM_Monster_Hitmontop_Eye | PM_Monster_Hitmontop | PM_Monster_Hitmontop_Body | PM_Monster_Hitmontop_Body_flash
+pokemon_monster,Hoppip,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Hoppip_Eye | PM_Monster_Hoppip_Mouth | PM_Monster_Hoppip | PM_Monster_Hoppip_Body | PM_Monster_Hoppip_Body_flash
+pokemon_monster,Igglybuff,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Igglybuff_Eye | PM_Monster_Igglybuff_Mouth | PM_Monster_Igglybuff | PM_Monster_Igglybuff_Body | PM_Monster_Igglybuff_Body_flash
+pokemon_monster,Illumise,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Illumise_Eye | PM_Monster_Illumise_Mouth | PM_Monster_Illumise | PM_Monster_Illumise_Body_flash | PM_Monster_Illumise_Body
+pokemon_monster,Ivysaur,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Ivysaur_Eye | PM_Monster_Ivysaur | PM_Monster_Ivysaur_Body01 | PM_Monster_Ivysaur_Body02 | PM_Monster_Ivysaur_Body02_flash | PM_Monster_Ivysaur_Body01_flash
+pokemon_monster,Jigglypuff,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Jigglypuff_Eye | PM_Monster_Jigglypuff_Mouth | PM_Monster_Jigglypuff | PM_Monster_Jigglypuff_Body | PM_Monster_Jigglypuff_Body_flash
+pokemon_monster,Jirachi,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Jirachi_Mouth | PM_Monster_Jirachi_Eye | PM_Monster_Jirachi | PM_Monster_Jirachi_Body_flash | PM_Monster_Jirachi_Body
+pokemon_monster,Karrablast,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Karrablast_Mouth | PM_Monster_Karrablast_Eye | PM_Monster_Karrablast_Body | PM_Monster_Karrablast_Body_flash | PM_Monster_Karrablast
+pokemon_monster,Kingler,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Kingler_Eye | PM_Monster_Kingler | PM_Monster_Kingler_Body_1_flash | PM_Monster_Kingler_Body_2 | PM_Monster_Kingler_Body_2_flash | PM_Monster_Kingler_Body_1
+pokemon_monster,Kirlia,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Kirlia_Mouth | PM_Monster_Kirlia_Eye | PM_Monster_Kirlia | PM_Monster_Kirlia_Body | PM_Monster_Kirlia_Body_flash
+pokemon_monster,Klefki,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Klefki_Mouth | PM_Monster_Klefki_Eye | PM_Monster_Klefki | PM_Monster_Klefki_Body | PM_Monster_Klefki_Body_flash
+pokemon_monster,Koffing,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Koffing_Mouth | PM_Monster_Koffing_Eye | PM_Monster_Koffing | PM_Monster_Koffing_Body_flash | PM_Monster_Koffing_Body
+pokemon_monster,Lanturn,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Lanturn_Mouth | PM_Monster_Lanturn_Eye | PM_Monster_Lanturn | PM_Monster_Lanturn_Body | PM_Monster_Lanturn_Body_flash
+pokemon_monster,Larvitar,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Larvitar_Mouth | PM_Monster_Larvitar_Eye | PM_Monster_Larvitar_Body | PM_Monster_Larvitar_Body_flash | PM_Monster_Larvitar
+pokemon_monster,Leafeon,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Leafeon_Mouth | PM_Monster_Leafeon_Eye | PM_Monster_Leafeon | PM_Monster_Leafeon_Body | PM_Monster_Leafeon_Body_flash
+pokemon_monster,Litleo,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Litleo_Body | PM_Monster_Litleo_Mouth | PM_Monster_Litleo_Eye | PM_Monster_Litleo_Body_flash | PM_Monster_Litleo
+pokemon_monster,Litten,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Litten_Mouth | PM_Monster_Litten_Eye | PM_Monster_Litten | PM_Monster_Litten_Body_flash | PM_Monster_Litten_Body
+pokemon_monster,Lopunny,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Lopunny_Eye | PM_Monster_Lopunny_Mouth | PM_Monster_Lopunny | PM_Monster_Lopunny_Body_flash | PM_Monster_Lopunny_Body
+pokemon_monster,Lotad,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Lotad_Mouth | PM_Monster_Lotad_Eye | PM_Monster_Lotad | PM_Monster_Lotad_Body | PM_Monster_Lotad_Body_flash
+pokemon_monster,Lumineon,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Lumineon_Mouth | PM_Monster_Lumineon_Eye | PM_Monster_Lumineon | PM_Monster_Lumineon_Body | PM_Monster_Lumineon_Body_flash
+pokemon_monster,Luxio,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Luxio_Eye | PM_Monster_Luxio_Mouth | PM_Monster_Luxio_Body | PM_Monster_Luxio_Body_flash | PM_Monster_Luxio
+pokemon_monster,Magcargo,15,Texture2D:5; Material:5; GameObject:3; Mesh:2,PM_Monster_Magcargo_Eye | PM_Monster_Magcargo | PM_Monster_Magcargo_Body_1 | PM_Monster_Magcargo_Body_1_flash | PM_Monster_Magcargo_Body_2_flash | PM_Monster_Magcargo_Body_2
+pokemon_monster,Makuhita,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Makuhita_Mouth | PM_Monster_Makuhita_Eye | PM_Monster_Makuhita | PM_Monster_Makuhita_Body_flash | PM_Monster_Makuhita_Body
+pokemon_monster,Mamoswine,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Mamoswine_Eye | PM_Monster_Mamoswine_Mouth | PM_Monster_Mamoswine | PM_Monster_Mamoswine_Body | PM_Monster_Mamoswine_Body_flash
+pokemon_monster,Mantine,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Mantine_Eye | PM_Monster_Mantine_Mouth | PM_Monster_Mantine | PM_Monster_Mantine_Body_flash | PM_Monster_Mantine_Body
+pokemon_monster,Mantyke,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Mantyke_Eye | PM_Monster_Mantyke_Mouth | PM_Monster_Mantyke | PM_Monster_Mantyke_Body_flash | PM_Monster_Mantyke_Body
+pokemon_monster,Mareep,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Mareep_Mouth | PM_Monster_Mareep_Eye | PM_Monster_Mareep | PM_Monster_Mareep_Body | PM_Monster_Mareep_Body_flash
+pokemon_monster,Marill,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Marill_Mouth | PM_Monster_Marill_Eye | PM_Monster_Marill | PM_Monster_Marill_Body_flash | PM_Monster_Marill_Body
+pokemon_monster,Meditite,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Meditite_Eye | PM_Monster_Meditite_Mouth | PM_Monster_Meditite | PM_Monster_Meditite_Body | PM_Monster_Meditite_Body_flash
+pokemon_monster,Mesprit,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Mesprit_Mouth | PM_Monster_Mesprit_Eye | PM_Monster_Mesprit | PM_Monster_Mesprit_Body | PM_Monster_Mesprit_Body_flash
+pokemon_monster,Mew,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Mew_Eye | PM_Monster_Mew_Mouth | PM_Monster_Mew | PM_Monster_Mew_Body | PM_Monster_Mew_Body_flash
+pokemon_monster,MimeJr,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_MimeJr_Mouth | PM_Monster_MimeJr_Eye | PM_Monster_MimeJr | PM_Monster_MimeJr_Body_flash | PM_Monster_MimeJr_Body
+pokemon_monster,Minun,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Minun_Eye | PM_Monster_Minun_Mouth | PM_Monster_Minun | PM_Monster_Minun_Body_flash | PM_Monster_Minun_Body
+pokemon_monster,Misdreavus,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Misdreavus_Mouth | PM_Monster_Misdreavus_Eye | PM_Monster_Misdreavus | PM_Monster_Misdreavus_Body_flash | PM_Monster_Misdreavus_Body
+pokemon_monster,Mismagius,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Mismagius_Eye | PM_Monster_Mismagius_Mouth | PM_Monster_Mismagius | PM_Monster_Mismagius_Body | PM_Monster_Mismagius_Body_flash
+pokemon_monster,Nincada,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Nincada_Eye | PM_Monster_Nincada_Mouth | PM_Monster_Nincada | PM_Monster_Nincada_Body | PM_Monster_Nincada_Body_flash
+pokemon_monster,Numel,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Numel_Eye | PM_Monster_Numel_Mouth | PM_Monster_Numel | PM_Monster_Numel_Body | PM_Monster_Numel_Body_flash
+pokemon_monster,Nuzleaf,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Nuzleaf_Mouth | PM_Monster_Nuzleaf_Eye | PM_Monster_Nuzleaf_Body | PM_Monster_Nuzleaf_Body_flash | PM_Monster_Nuzleaf
+pokemon_monster,Oshawott,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Oshawott_Mouth | PM_Monster_Oshawott_Eye | PM_Monster_Oshawott | PM_Monster_Oshawott_Body | PM_Monster_Oshawott_Body_flash
+pokemon_monster,Pachirisu,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Pachirisu_Body | PM_Monster_Pachirisu_Mouth | PM_Monster_Pachirisu_Eye | PM_Monster_Pachirisu_Body_flash | PM_Monster_Pachirisu
+pokemon_monster,Pangoro,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Pangoro_Mouth | PM_Monster_Pangoro_Eye | PM_Monster_Pangoro_Body | PM_Monster_Pangoro_Body_flash | PM_Monster_Pangoro
+pokemon_monster,Panpour,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Panpour_Eye | PM_Monster_Panpour_Mouth | PM_Monster_Panpour_Body | PM_Monster_Panpour_Body_flash | PM_Monster_Panpour
+pokemon_monster,Pansage,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Pansage_Eye | PM_Monster_Pansage_Mouth | PM_Monster_Pansage_Body | PM_Monster_Pansage_Body_flash | PM_Monster_Pansage
+pokemon_monster,Pansear,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Pansear_Mouth | PM_Monster_Pansear_Eye | PM_Monster_Pansear_Body | PM_Monster_Pansear_Body_flash | PM_Monster_Pansear
+pokemon_monster,Phanpy,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Phanpy_Mouth | PM_Monster_Phanpy_Eye | PM_Monster_Phanpy | PM_Monster_Phanpy_Body_flash | PM_Monster_Phanpy_Body
+pokemon_monster,Phantump,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Phantump_Eye | PM_Monster_Phantump_Mouth | PM_Monster_Phantump | PM_Monster_Phantump_Body_flash | PM_Monster_Phantump_Body
+pokemon_monster,Phione,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Phione_Eye | PM_Monster_Phione_Mouth | PM_Monster_Phione | PM_Monster_Phione_Body | PM_Monster_Phione_Body_flash
+pokemon_monster,Piloswine,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Piloswine_Mouth | PM_Monster_Piloswine_Body | PM_Monster_Piloswine_Eye | PM_Monster_Piloswine_Body_flash | PM_Monster_Piloswine
+pokemon_monster,Plusle,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Plusle_Eye | PM_Monster_Plusle_Mouth | PM_Monster_Plusle | PM_Monster_Plusle_Body_flash | PM_Monster_Plusle_Body
+pokemon_monster,Popplio,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Popplio_Eye | PM_Monster_Popplio_Mouth | PM_Monster_Popplio | PM_Monster_Popplio_Body | PM_Monster_Popplio_Body_flash
+pokemon_monster,Pumpkaboo,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Pumpkaboo_Mouth | PM_Monster_Pumpkaboo_Body | PM_Monster_Pumpkaboo_Eye | PM_Monster_Pumpkaboo_Body_flash | PM_Monster_Pumpkaboo
+pokemon_monster,Purugly,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Purugly_Eye | PM_Monster_Purugly_Body | PM_Monster_Purugly_Mouth | PM_Monster_Purugly_Body_flash | PM_Monster_Purugly
+pokemon_monster,Quilava,15,Texture2D:5; Material:5; GameObject:3; Mesh:2,PM_Monster_Quilava_Eye | PM_Monster_Quilava | PM_Monster_Quilava_Body_flash | PM_Monster_Quilava_Body | PM_Monster_Quilava_Body01 | PM_Monster_Quilava_Body01_flash
+pokemon_monster,Quilladin,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Quilladin_Eye | PM_Monster_Quilladin_Mouth | PM_Monster_Quilladin_Body | PM_Monster_Quilladin_Body_flash | PM_Monster_Quilladin
+pokemon_monster,Ralts,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Ralts_Eye | PM_Monster_Ralts_Mouth | PM_Monster_Ralts | PM_Monster_Ralts_Body_flash | PM_Monster_Ralts_Body
+pokemon_monster,Reshiram,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Reshiram_Eye | PM_Monster_Reshiram | PM_Monster_Reshiram_Body_flash | PM_Monster_Reshiram_Body | PM_Monster_Reshiram_Eye_flash | PM_Monster_Reshiram_Mega1_Body_flash
+pokemon_monster,Riolu,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Riolu_Mouth | PM_Monster_Riolu_Eye | PM_Monster_Riolu | PM_Monster_Riolu_Body | PM_Monster_Riolu_Body_flash
+pokemon_monster,Roselia,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Roselia_Mouth | PM_Monster_Roselia_Eye | PM_Monster_Roselia | PM_Monster_Roselia_Body_flash | PM_Monster_Roselia_Body
+pokemon_monster,Roserade,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Roserade_Body | PM_Monster_Roserade_Mouth | PM_Monster_Roserade_Eye | PM_Monster_Roserade_Body_flash | PM_Monster_Roserade
+pokemon_monster,Scatterbug,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Scatterbug_Mouth | PM_Monster_Scatterbug_Eye | PM_Monster_Scatterbug | PM_Monster_Scatterbug_Body | PM_Monster_Scatterbug_Body_flash
+pokemon_monster,Scrafty,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Scrafty_Mouth | PM_Monster_Scrafty_Eye | PM_Monster_Scrafty | PM_Monster_Scrafty_Body | PM_Monster_Scrafty_Body_flash
+pokemon_monster,Scraggy,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Scraggy_Mouth | PM_Monster_Scraggy_Eye | PM_Monster_Scraggy | PM_Monster_Scraggy_Body_flash | PM_Monster_Scraggy_Body
+pokemon_monster,Sentret,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Sentret_Mouth | PM_Monster_Sentret_Eye | PM_Monster_Sentret | PM_Monster_Sentret_Body_flash | PM_Monster_Sentret_Body
+pokemon_monster,Shinx,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Shinx_Eye | PM_Monster_Shinx_Mouth | PM_Monster_Shinx_Body | PM_Monster_Shinx_Body_flash | PM_Monster_Shinx
+pokemon_monster,Shroomish,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Shroomish_Eye | PM_Monster_Shroomish_Mouth | PM_Monster_Shroomish | PM_Monster_Shroomish_Body_flash | PM_Monster_Shroomish_Body
+pokemon_monster,Shuckle,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Shuckle_Eye | PM_Monster_Shuckle_Mouth | PM_Monster_Shuckle_Body | PM_Monster_Shuckle_Body_flash | PM_Monster_Shuckle
+pokemon_monster,Shuppet,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Shuppet_Eye | PM_Monster_Shuppet_Mouth | PM_Monster_Shuppet | PM_Monster_Shuppet_Body | PM_Monster_Shuppet_Body_flash
+pokemon_monster,Skiddo,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Skiddo_Mouth | PM_Monster_Skiddo_Body | PM_Monster_Skiddo_Eye | PM_Monster_Skiddo_Body_flash | PM_Monster_Skiddo
+pokemon_monster,Skiploom,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Skiploom_Mouth | PM_Monster_Skiploom_Eye | PM_Monster_Skiploom | PM_Monster_Skiploom_Body_flash | PM_Monster_Skiploom_Body
+pokemon_monster,Skitty,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Skitty_Mouth | PM_Monster_Skitty_Eye | PM_Monster_Skitty | PM_Monster_Skitty_Body | PM_Monster_Skitty_Body_flash
+pokemon_monster,Skrelp,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Skrelp_Eye | PM_Monster_Skrelp_Wing | PM_Monster_Skrelp_Body | PM_Monster_Skrelp_Body_flash | PM_Monster_Skrelp
+pokemon_monster,Slakoth,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Slakoth_Eye | PM_Monster_Slakoth_Mouth | PM_Monster_Slakoth | PM_Monster_Slakoth_Body_flash | PM_Monster_Slakoth_Body
+pokemon_monster,Slowking,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Slowking_Eye_01 | PM_Monster_Slowking_Eye_02 | PM_Monster_Slowking | PM_Monster_Slowking_Body | PM_Monster_Slowking_Body_flash
+pokemon_monster,Slurpuff,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Slurpuff_Eye | PM_Monster_Slurpuff_Mouth | PM_Monster_Slurpuff_Body | PM_Monster_Slurpuff_Body_flash | PM_Monster_Slurpuff
+pokemon_monster,Smeargle,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Smeargle_Eye | PM_Monster_Smeargle_Mouth | PM_Monster_Smeargle | PM_Monster_Smeargle_Body_flash | PM_Monster_Smeargle_Body
+pokemon_monster,Sneasel,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Sneasel_Mouth | PM_Monster_Sneasel_Eye | PM_Monster_Sneasel | PM_Monster_Sneasel_Body | PM_Monster_Sneasel_Body_flash
+pokemon_monster,Snivy,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Snivy_Body | PM_Monster_Snivy_Mouth | PM_Monster_Snivy_Eye | PM_Monster_Snivy_Body_flash | PM_Monster_Snivy
+pokemon_monster,Snorunt,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Snorunt_Mouth | PM_Monster_Snorunt_Eye | PM_Monster_Snorunt | PM_Monster_Snorunt_Body_flash | PM_Monster_Snorunt_Body
+pokemon_monster,Solosis,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Solosis_Wing | PM_Monster_Solosis_Body | PM_Monster_Solosis_Eye | PM_Monster_Solosis_Body_flash | PM_Monster_Solosis
+pokemon_monster,Spiritomb,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Spiritomb_Wing | PM_Monster_Spiritomb_Body | PM_Monster_Spiritomb_Mouth | PM_Monster_Spiritomb_Body_flash | PM_Monster_Spiritomb
+pokemon_monster,Sudowoodo,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Sudowoodo_Eye | PM_Monster_Sudowoodo_Mouth | PM_Monster_Sudowoodo | PM_Monster_Sudowoodo_Body_flash | PM_Monster_Sudowoodo_Body
+pokemon_monster,Sunflora,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Sunflora_Eye | PM_Monster_Sunflora_Mouth | PM_Monster_Sunflora | PM_Monster_Sunflora_Body | PM_Monster_Sunflora_Body_flash
+pokemon_monster,Sunkern,15,GameObject:4; Texture2D:4; Material:4; Mesh:3,PM_Monster_Sunkern | PM_Monster_Sunkern_Mouth | PM_Monster_Sunkern_Eye | PM_Monster_Sunkern_flash
+pokemon_monster,Swinub,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Swinub_Mouth | PM_Monster_Swinub_Eye | PM_Monster_Swinub | PM_Monster_Swinub_Body_flash | PM_Monster_Swinub_Body
+pokemon_monster,Swirlix,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Swirlix_Body | PM_Monster_Swirlix_Eye | PM_Monster_Swirlix_Mouth | PM_Monster_Swirlix_Body_flash | PM_Monster_Swirlix
+pokemon_monster,Teddiursa,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Teddiursa_Eye | PM_Monster_Teddiursa_Mouth | PM_Monster_Teddiursa | PM_Monster_Teddiursa_Body | PM_Monster_Teddiursa_Body_flash
+pokemon_monster,Tepig,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Tepig_Eye | PM_Monster_Tepig_Mouth | PM_Monster_Tepig | PM_Monster_Tepig_Body_flash | PM_Monster_Tepig_Body
+pokemon_monster,Timburr,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Timburr_Mouth | PM_Monster_Timburr_Eye | PM_Monster_Timburr | PM_Monster_Timburr_Body | PM_Monster_Timburr_Body_flash
+pokemon_monster,Togetic,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Togetic_Mouth | PM_Monster_Togetic_Eye | PM_Monster_Togetic | PM_Monster_Togetic_Body_flash | PM_Monster_Togetic_Body
+pokemon_monster,Torracat,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Torracat_Mouth | PM_Monster_Torracat_Eye | PM_Monster_Torracat | PM_Monster_Torracat_Body_flash | PM_Monster_Torracat_Body
+pokemon_monster,Tympole,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Tympole_Eye | PM_Monster_Tympole_Body | PM_Monster_Tympole_Mouth | PM_Monster_Tympole_Body_flash | PM_Monster_Tympole
+pokemon_monster,Tynamo,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Tynamo_Body | PM_Monster_Tynamo_Mouth | PM_Monster_Tynamo_Eye | PM_Monster_Tynamo_Body_flash | PM_Monster_Tynamo
+pokemon_monster,Tyrogue,15,Material:4; GameObject:4; Texture2D:4; Mesh:3,PM_Monster_Tyrogue_Mouth | PM_Monster_Tyrogue_Eye | PM_Monster_Tyrogue | PM_Monster_Tyrogue_Body | PM_Monster_Tyrogue_Body_flash
+pokemon_monster,Umbreon,15,Texture2D:4; GameObject:4; Material:4; Mesh:3,PM_Monster_Umbreon_Eye | PM_Monster_Umbreon_Mouth | PM_Monster_Umbreon | PM_Monster_Umbreon_Body_flash | PM_Monster_Umbreon_Body
+pokemon_monster,Uxie,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Uxie_Mouth | PM_Monster_Uxie_Eye | PM_Monster_Uxie | PM_Monster_Uxie_Body | PM_Monster_Uxie_Body_flash
+pokemon_monster,Vibrava,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Vibrava_Eye | PM_Monster_Vibrava_Mouth | PM_Monster_Vibrava | PM_Monster_Vibrava_Body | PM_Monster_Vibrava_Body_flash
+pokemon_monster,Victini,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Victini_Eye | PM_Monster_Victini_Mouth | PM_Monster_Victini | PM_Monster_Victini_Body_flash | PM_Monster_Victini_Body
+pokemon_monster,Vileplume,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Vileplume_Mouth | PM_Monster_Vileplume_Eye | PM_Monster_Vileplume | PM_Monster_Vileplume_Body_flash | PM_Monster_Vileplume_Body
+pokemon_monster,Vivillon,15,GameObject:4; Material:4; Texture2D:4; Mesh:3,PM_Monster_Vivillon_Mouth | PM_Monster_Vivillon_Eye | PM_Monster_Vivillon | PM_Monster_Vivillon_Body_flash | PM_Monster_Vivillon_Body
+pokemon_monster,Volbeat,15,GameObject:4; Texture2D:4; Material:4; Mesh:3,PM_Monster_Volbeat_Eye | PM_Monster_Volbeat_Mouth | PM_Monster_Volbeat | PM_Monster_Volbeat_Body | PM_Monster_Volbeat_Body_flash
+pokemon_monster,Volcanion,15,Texture2D:5; Material:5; GameObject:3; Mesh:2,PM_Monster_Volcanion_Body | PM_Monster_Volcanion_Eye | PM_Monster_Volcanion_Eye_flash | PM_Monster_Volcanion_Body_flash | PM_Monster_Volcanion_mega1_Body_Flash | PM_Monster_Volcanion
+pokemon_monster,Wooper,15,Texture2D:4; Material:4; GameObject:4; Mesh:3,PM_Monster_Wooper_Eye | PM_Monster_Wooper_Mouth | PM_Monster_Wooper | PM_Monster_Wooper_Body | PM_Monster_Wooper_Body_flash
+pokemon_monster,Yamask,15,Material:4; Texture2D:4; GameObject:4; Mesh:3,PM_Monster_Yamask_Body | PM_Monster_Yamask_Eye | PM_Monster_Yamask_Mouth | PM_Monster_Yamask_Body_flash | PM_Monster_Yamask
+pokemon_monster,Zangoose,15,GameObject:4; Texture2D:4; Material:4; Mesh:3,PM_Monster_Zangoose_Eye | PM_Monster_Zangoose_Mouth | PM_Monster_Zangoose | PM_Monster_Zangoose_Body_flash | PM_Monster_Zangoose_Body
+pokemon_monster,Zapdos,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Zapdos_Eye | PM_Monster_Zapdos | PM_Monster_Zapdos_Body | PM_Monster_Zapdos_Mega_Body_flash | PM_Monster_Zapdos_Mega1_Body_flash | PM_Monster_Zapdos_Body_flash
+pokemon_monster,Zekrom,15,Material:5; Texture2D:5; GameObject:3; Mesh:2,PM_Monster_Zekrom_Eye | PM_Monster_Zekrom | PM_Monster_Zekrom_Eye_flash | PM_Monster_Zekrom_Mega1_Body_flash | PM_Monster_Zekrom_Body_flash | PM_Monster_Zekrom_Body
+pokemon_monster,Zoroark,15,Texture2D:5; Material:5; GameObject:3; Mesh:2,PM_Monster_Zoroark_Eye | PM_Monster_Zoroark | PM_Monster_Zoroark_Eye_flash | PM_Monster_Zoroark_Body | PM_Monster_Zoroark_Mega1_Body_flash | PM_Monster_Zoroark_Body_flash
+pokemon_monster,Altaria,14,Material:4; GameObject:4; Mesh:3; Texture2D:3,PM_Monster_Altaria_Eye | PM_Monster_Altaria_Body | PM_Monster_Altaria_Eye_0 | PM_Monster_Altaria_Body_flash | PM_Monster_Altaria
+pokemon_monster,Kartana,14,GameObject:4; Material:4; Texture2D:4; Mesh:2,PM_Monster_Kartana_Body | PM_Monster_Kartana_Mega1 | PM_Monster_Kartana_Body_Mega1 | PM_Monster_Kartana_Body_Mega1_flash | PM_Monster_Kartana_Body_flash | PM_Monster_Kartana
+pokemon_monster,Kecleon,14,GameObject:4; Material:4; Texture2D:3; Mesh:3,PM_Monster_Kecleon_Eye | PM_Monster_Kecleon | PM_Monster_Kecleon_Body | PM_Monster_Kecleon_Body_flash | PM_Monster_Kecleon_Eye_0
+pokemon_monster,Stakataka,14,Material:4; Texture2D:4; GameObject:4; Mesh:2,PM_Monster_Stakataka_Body | PM_Monster_Stakataka_Body_Mega1 | PM_Monster_Stakataka_Body_Mega1_flash | PM_Monster_Stakataka_Body_flash | PM_Monster_Stakataka | PM_Monster_Stakataka_Mega1
+pokemon_monster,TapuBulu,14,Texture2D:5; Material:5; GameObject:2; Mesh:2,PM_Monster_TapuBulu_Eye | PM_Monster_TapuBulu_Mega1_Body_flash | PM_Monster_TapuBulu_Eye_flash | PM_Monster_TapuBulu_Body_flash | PM_Monster_TapuBulu | PM_Monster_TapuBulu_Body
+pokemon_monster,Aegislash,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Aegislash_Eye | PM_Monster_Aegislash_Body | PM_Monster_Aegislash_Body_flash | PM_Monster_Aegislash_Eye_flash | PM_Monster_Aegislash
+pokemon_monster,Arcanine,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Arcanine_Eye | PM_Monster_Arcanine | PM_Monster_Arcanine_Body | PM_Monster_Arcanine_Mega1_Body_Flash | PM_Monster_Arcanine_Body_flash
+pokemon_monster,Arceus,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Arceus_Eye | PM_Monster_Arceus | PM_Monster_Arceus_Mega1_Body_flash | PM_Monster_Arceus_Body_flash | PM_Monster_Arceus_Body
+pokemon_monster,Aromatisse,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Aromatisse_Body | PM_Monster_Aromatisse_Eye | PM_Monster_Aromatisse_Eye_flash | PM_Monster_Aromatisse_Body_flash | PM_Monster_Aromatisse
+pokemon_monster,Articuno,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Articuno_Eye | PM_Monster_Articuno | PM_Monster_Articuno_Mega1_Body_flash | PM_Monster_Articuno_Body | PM_Monster_Articuno_Body_flash
+pokemon_monster,Avalugg,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Avalugg_Body | PM_Monster_Avalugg_Eye | PM_Monster_Avalugg_Body_flash | PM_Monster_Avalugg_Eye_flash | PM_Monster_Avalugg
+pokemon_monster,Beedrill,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Beedrill | PM_Monster_Beedrill_flash | PM_Monster_Beedrill_Mega1 | PM_Monster_Beedrill_Mega1_Body | PM_Monster_Beedrill_Mega1_Body_flash
+pokemon_monster,Bergmite,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Bergmite_Eye | PM_Monster_Bergmite_Body | PM_Monster_Bergmite_Eye_flash | PM_Monster_Bergmite_Body_flash | PM_Monster_Bergmite
+pokemon_monster,Buzzwole,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Buzzwole_Body | PM_Monster_Buzzwole_Mega1_Body | PM_Monster_Buzzwole_Body_flash | PM_Monster_Buzzwole_Mega1_Body_flash | PM_Monster_Buzzwole
+pokemon_monster,Clauncher,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Clauncher_Eye | PM_Monster_Clauncher_Body | PM_Monster_Clauncher_Body_flash | PM_Monster_Clauncher_Eye_flash | PM_Monster_Clauncher
+pokemon_monster,Clawitzer,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Clawitzer_Eye | PM_Monster_Clawitzer_Body | PM_Monster_Clawitzer_Body_flash | PM_Monster_Clawitzer_Eye_flash | PM_Monster_Clawitzer
+pokemon_monster,Cyndaquil,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Cyndaquil_Eye | PM_Monster_Cyndaquil | PM_Monster_Cyndaquil_Body_flash | PM_Monster_Cyndaquil_Body01 | PM_Monster_Cyndaquil_Body
+pokemon_monster,Darkrai,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Darkrai_Eye | PM_Monster_Darkrai | PM_Monster_Darkrai_Body | PM_Monster_Darkrai_Mega1_Body_flash | PM_Monster_Darkrai_Body_flash
+pokemon_monster,Dialga,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Dialga_Eye | PM_Monster_Dialga | PM_Monster_Dialga_Body_flash | PM_Monster_Dialga_Mega1_Body_flash | PM_Monster_Dialga_Body
+pokemon_monster,Doduo,13,GameObject:4; Material:3; Texture2D:3; Mesh:3,PM_Monster_Doduo | PM_Monster_Doduo_Body | PM_Monster_Doduo_Eye01 | PM_Monster_Doduo_Eye02 | PM_Monster_Doduo_Body_flash | PM_Monster_Doduo_Eye
+pokemon_monster,Doublade,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Doublade_Body | PM_Monster_Doublade_Eye | PM_Monster_Doublade_Body_flash | PM_Monster_Doublade_Eye_flash | PM_Monster_Doublade
+pokemon_monster,Dragonite,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Dragonite_Eye | PM_Monster_Dragonite_Body | PM_Monster_Dragonite_Body_flash | PM_Monster_Dragonite_Mega1_Body_Flash | PM_Monster_Dragonite
+pokemon_monster,Entei,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Entei_Eye | PM_Monster_Entei | PM_Monster_Entei_Body | PM_Monster_Entei_Mega1_Body_flash | PM_Monster_Entei_Body_flash
+pokemon_monster,Flabebe,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Flabebe_Body | PM_Monster_Flabebe_Eye | PM_Monster_Flabebe_Eye_flash | PM_Monster_Flabebe_Body_flash | PM_Monster_Flabebe
+pokemon_monster,Frogadier,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Frogadier_Eye | PM_Monster_Frogadier | PM_Monster_Frogadier_Body_flash | PM_Monster_Frogadier_Body | PM_Monster_Frogadier_Eye_flash
+pokemon_monster,Hariyama,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Hariyama_Body | PM_Monster_Hariyama_Eye | PM_Monster_Hariyama_Body_flash | PM_Monster_Hariyama_mega1_Body_flash | PM_Monster_Hariyama
+pokemon_monster,Haxorus,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Haxorus_Eye | PM_Monster_Haxorus | PM_Monster_Haxorus_Body_flash | PM_Monster_Haxorus_Body | PM_Monster_Haxorus_Mega1_Body_flash
+pokemon_monster,Honedge,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Honedge_Eye | PM_Monster_Honedge_Body | PM_Monster_Honedge_Eye_flash | PM_Monster_Honedge_Body_flash | PM_Monster_Honedge
+pokemon_monster,Hydreigon,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Hydreigon_Body | PM_Monster_Hydreigon_Eye | PM_Monster_Hydreigon_Body_flash | PM_Monster_Hydreigon_Mega1_Body_flash | PM_Monster_Hydreigon
+pokemon_monster,Incineroar,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Incineroar_Eye | PM_Monster_Incineroar | PM_Monster_Incineroar_Body_flash | PM_Monster_Incineroar_Body | PM_Monster_Incineroar_Mega1_Body_flash
+pokemon_monster,Jolteon,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Jolteon_Eye | PM_Monster_Jolteon | PM_Monster_Jolteon_Mega1_Body_flash | PM_Monster_Jolteon_Body_flash | PM_Monster_Jolteon_Body
+pokemon_monster,Keldeo,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Keldeo_Eye | PM_Monster_Keldeo | PM_Monster_Keldeo_Body_flash | PM_Monster_Keldeo_Body | PM_Monster_Keldeo_Mega1_Body_flash
+pokemon_monster,Ludicolo,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Ludicolo_Eye | PM_Monster_Ludicolo | PM_Monster_Ludicolo_Mega1_Body_flash | PM_Monster_Ludicolo_Body_flash | PM_Monster_Ludicolo_Body
+pokemon_monster,Magnezone,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Magnezone_Eye | PM_Monster_Magnezone | PM_Monster_Magnezone_Body_flash | PM_Monster_Magnezone_mega1_Body_flash | PM_Monster_Magnezone_Body
+pokemon_monster,Mandibuzz,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Mandibuzz_Body | PM_Monster_Mandibuzz_Eye | PM_Monster_Mandibuzz_Eye_flash | PM_Monster_Mandibuzz_Body_flash | PM_Monster_Mandibuzz
+pokemon_monster,Munna,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Munna_Body | PM_Monster_Munna_Eye | PM_Monster_Munna_Body_flash | PM_Monster_Munna_Eye_flash | PM_Monster_Munna
+pokemon_monster,Musharna,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Musharna_Eye | PM_Monster_Musharna_Body | PM_Monster_Musharna_Body_flash | PM_Monster_Musharna_Eye_flash | PM_Monster_Musharna
+pokemon_monster,Noivern,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Noivern_Eye | PM_Monster_Noivern_Body | PM_Monster_Noivern_Eye_flash | PM_Monster_Noivern_Body_flash | PM_Monster_Noivern
+pokemon_monster,Palpitoad,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Palpitoad_Eye | PM_Monster_Palpitoad_Body | PM_Monster_Palpitoad_Eye_flash | PM_Monster_Palpitoad_Body_flash | PM_Monster_Palpitoad
+pokemon_monster,Patrat,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Patrat_Body | PM_Monster_Patrat_Eye | PM_Monster_Patrat_Body_flash | PM_Monster_Patrat_Eye_flash | PM_Monster_Patrat
+pokemon_monster,Petilil,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Petilil_Eye | PM_Monster_Petilil_Body | PM_Monster_Petilil_Body_flash | PM_Monster_Petilil_Eye_flash | PM_Monster_Petilil
+pokemon_monster,Pidove,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Pidove_Body | PM_Monster_Pidove_Eye | PM_Monster_Pidove_Body_flash | PM_Monster_Pidove_Eye_flash | PM_Monster_Pidove
+pokemon_monster,Raikou,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Raikou_Eye | PM_Monster_Raikou | PM_Monster_Raikou_Body | PM_Monster_Raikou_Mega1_Body_flash | PM_Monster_Raikou_Body_flash
+pokemon_monster,Rotom,13,GameObject:4; Texture2D:3; Material:3; Mesh:3,PM_Monster_Rotom_Mouth | PM_Monster_Rotom | PM_Monster_Rotom_Body_flash | PM_Monster_Rotom_Body | PM_Monster_Rotom_Body2
+pokemon_monster,Sandslash,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Sandslash_Eye | PM_Monster_Sandslash | PM_Monster_Sandslash_Mega1_Body_flash | PM_Monster_Sandslash_Body_flash | PM_Monster_Sandslash_Body
+pokemon_monster,Scolipede,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Scolipede_Body | PM_Monster_Scolipede_Eye | PM_Monster_Scolipede_Body_flash | PM_Monster_Scolipede_Eye_flash | PM_Monster_Scolipede
+pokemon_monster,Seismitoad,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Seismitoad_Body | PM_Monster_Seismitoad_Eye | PM_Monster_Seismitoad_Body_flash | PM_Monster_Seismitoad_Eye_flash | PM_Monster_Seismitoad
+pokemon_monster,Serperior,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Serperior_Eye | PM_Monster_Serperior_Body | PM_Monster_Serperior_Body_flash | PM_Monster_Serperior_Eye_flash | PM_Monster_Serperior
+pokemon_monster,Sigilyph,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Sigilyph_Body | PM_Monster_Sigilyph_Eye | PM_Monster_Sigilyph_Eye_flash | PM_Monster_Sigilyph_Body_flash | PM_Monster_Sigilyph
+pokemon_monster,Slaking,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Slaking_Eye | PM_Monster_Slaking | PM_Monster_Slaking_Mega1_Body_flash | PM_Monster_Slaking_Body_flash | PM_Monster_Slaking_Body
+pokemon_monster,Spritzee,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Spritzee_Eye | PM_Monster_Spritzee_Body | PM_Monster_Spritzee_Eye_flash | PM_Monster_Spritzee_Body_flash | PM_Monster_Spritzee
+pokemon_monster,Suicune,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Suicune_Eye | PM_Monster_Suicune | PM_Monster_Suicune_Mega1_Body_flash | PM_Monster_Suicune_Body | PM_Monster_Suicune_Body_flash
+pokemon_monster,Talonflame,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Talonflame_Eye | PM_Monster_Talonflame_Body | PM_Monster_Talonflame_Body_flash | PM_Monster_Talonflame_Eye_flash | PM_Monster_Talonflame
+pokemon_monster,Throh,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Throh_Eye | PM_Monster_Throh_Body | PM_Monster_Throh_Eye_flash | PM_Monster_Throh_Body_flash | PM_Monster_Throh
+pokemon_monster,Tirtouga,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Tirtouga_Eye | PM_Monster_Tirtouga_Body | PM_Monster_Tirtouga_Eye_flash | PM_Monster_Tirtouga_Body_flash | PM_Monster_Tirtouga
+pokemon_monster,Tranquill,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Tranquill_Eye | PM_Monster_Tranquill_Body | PM_Monster_Tranquill_Eye_flash | PM_Monster_Tranquill_Body_flash | PM_Monster_Tranquill
+pokemon_monster,Trevenant,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Trevenant_Eye | PM_Monster_Trevenant | PM_Monster_Trevenant_Body_flash | PM_Monster_Trevenant_Eye_flash | PM_Monster_Trevenant_Body
+pokemon_monster,Trubbish,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Trubbish_Body | PM_Monster_Trubbish_Eye | PM_Monster_Trubbish_Body_flash | PM_Monster_Trubbish_Eye_flash | PM_Monster_Trubbish
+pokemon_monster,Tyrunt,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Tyrunt_Eye | PM_Monster_Tyrunt | PM_Monster_Tyrunt_Eye_flash | PM_Monster_Tyrunt_Body | PM_Monster_Tyrunt_Body_flash
+pokemon_monster,Unfezant,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Unfezant_Eye | PM_Monster_Unfezant_Body | PM_Monster_Unfezant_Eye_flash | PM_Monster_Unfezant_Body_flash | PM_Monster_Unfezant
+pokemon_monster,Volcarona,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Volcarona_Eye | PM_Monster_Volcarona | PM_Monster_Volcarona_Body_flash | PM_Monster_Volcarona_Body | PM_Monster_Volcarona_Eye_flash
+pokemon_monster,Vullaby,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Vullaby_Body | PM_Monster_Vullaby_Eye | PM_Monster_Vullaby_Body_flash | PM_Monster_Vullaby_Eye_flash | PM_Monster_Vullaby
+pokemon_monster,Watchog,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Watchog_Body | PM_Monster_Watchog_Eye | PM_Monster_Watchog_Eye_flash | PM_Monster_Watchog_Body_flash | PM_Monster_Watchog
+pokemon_monster,Weavile,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Weavile_Eye | PM_Monster_Weavile | PM_Monster_Weavile_Body | PM_Monster_Weavile_Mega1_Body_flash | PM_Monster_Weavile_Body_flash
+pokemon_monster,Whirlipede,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Whirlipede_Eye | PM_Monster_Whirlipede_Body | PM_Monster_Whirlipede_Body_flash | PM_Monster_Whirlipede_Eye_flash | PM_Monster_Whirlipede
+pokemon_monster,Wigglytuff,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Wigglytuff_Eye | PM_Monster_Wigglytuff_Mouth | PM_Monster_Wigglytuff_Body_flash | PM_Monster_Wigglytuff_Body | PM_Monster_Wigglytuff
+pokemon_monster,Xerneas,13,Texture2D:4; Material:4; GameObject:3; Mesh:2,PM_Monster_Xerneas_Eye | PM_Monster_Xerneas_Eye_flash | PM_Monster_Xerneas_Mega2 | PM_Monster_Xerneas_Mega2_Eye | PM_Monster_Xerneas_Body | PM_Monster_Xerneas_Body_flash | PM_Monster_Xerneas
+pokemon_monster,Yveltal,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Yveltal_Eye | PM_Monster_Yveltal_Body | PM_Monster_Yveltal_Body_flash | PM_Monster_Yveltal_Mega1_Body_flash | PM_Monster_Yveltal
+pokemon_monster,Zebstrika,13,Material:4; Texture2D:4; GameObject:3; Mesh:2,PM_Monster_Zebstrika_Eye | PM_Monster_Zebstrika | PM_Monster_Zebstrika_Eye_flash | PM_Monster_Zebstrika_Body_flash | PM_Monster_Zebstrika_Body
+pokemon_monster,Bulbasaur,12,GameObject:4; Texture2D:3; Material:3; Mesh:2,PM_Monster_Bulbasaur_Eye | PM_Monster_Bulbasaur_Body | PM_Monster_Bulbasaur_Body_flash | PM_Monster_Bulbasaur | PM_Monster_Bulbasaur_Body 1
+pokemon_monster,TapuFini,12,Texture2D:4; Material:4; GameObject:2; Mesh:2,PM_Monster_TapuFini_Eye | PM_Monster_TapuFini_Body | PM_Monster_TapuFini_Mega1_Body_flash | PM_Monster_TapuFini_Body_flash
+pokemon_monster,TapuKoko,12,Material:4; Texture2D:4; Mesh:2; GameObject:2,PM_Monster_TapuKoko_Eye | PM_Monster_TapuKoko_Body | PM_Monster_TapuKoko | PM_Monster_TapuKoko_Body_flash | PM_Monster_TapuKoko_Mega1_Body_flash
+pokemon_monster,Xurkitree,12,GameObject:4; Texture2D:3; Material:3; Mesh:2,PM_Monster_Xurkitree_Mega1_Body | PM_Monster_Xurkitree_Body | PM_Monster_Xurkitree_Body_flash | PM_Monster_Xurkitree_Mega1 | PM_Monster_Xurkitree
+pokemon_monster,Accelgor,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Accelgor_Body | PM_Monster_Accelgor_Eye | PM_Monster_Accelgor_Body_flash | PM_Monster_Accelgor
+pokemon_monster,Alomomola,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Alomomola_Eye | PM_Monster_Alomomola | PM_Monster_Alomomola_Body | PM_Monster_Alomomola_Body_flash
+pokemon_monster,Amoonguss,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Amoonguss_Body | PM_Monster_Amoonguss_Eye | PM_Monster_Amoonguss_Body_flash | PM_Monster_Amoonguss
+pokemon_monster,Anorith,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Anorith_Eye | PM_Monster_Anorith | PM_Monster_Anorith_Body | PM_Monster_Anorith_Body_flash
+pokemon_monster,Archen,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Archen_Eye | PM_Monster_Archen_Body | PM_Monster_Archen_Body_flash | PM_Monster_Archen
+pokemon_monster,Archeops,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Archeops_Body | PM_Monster_Archeops_Eye | PM_Monster_Archeops_Body_flash | PM_Monster_Archeops
+pokemon_monster,Ariados,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Ariados_Eye | PM_Monster_Ariados | PM_Monster_Ariados_Body_flash | PM_Monster_Ariados_Body
+pokemon_monster,Armaldo,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Armaldo_Eye | PM_Monster_Armaldo | PM_Monster_Armaldo_Body | PM_Monster_Armaldo_Body_flash
+pokemon_monster,Axew,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Axew_Eye | PM_Monster_Axew_Body | PM_Monster_Axew_Body_flash | PM_Monster_Axew
+pokemon_monster,Bagon,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Bagon_Eye | PM_Monster_Bagon | PM_Monster_Bagon_Body_flash | PM_Monster_Bagon_Body
+pokemon_monster,Baltoy,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Baltoy_Eye | PM_Monster_Baltoy | PM_Monster_Baltoy_Body | PM_Monster_Baltoy_Body_flash
+pokemon_monster,Banette,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Banette_Eye | PM_Monster_Banette_Body | PM_Monster_Banette_Body_flash | PM_Monster_Banette
+pokemon_monster,Basculin,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Basculin_Eye | PM_Monster_Basculin | PM_Monster_Basculin_Body | PM_Monster_Basculin_Body_flash
+pokemon_monster,Bastiodon,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Bastiodon_Eye | PM_Monster_Bastiodon | PM_Monster_Bastiodon_Body_flash | PM_Monster_Bastiodon_Body
+pokemon_monster,Beartic,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Beartic_Eye | PM_Monster_Beartic_Body | PM_Monster_Beartic_Body_flash | PM_Monster_Beartic
+pokemon_monster,Beheeyem,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Beheeyem_Body | PM_Monster_Beheeyem_Eye | PM_Monster_Beheeyem_Body_flash | PM_Monster_Beheeyem
+pokemon_monster,Beldum,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Beldum_Eye | PM_Monster_Beldum | PM_Monster_Beldum_Body_flash | PM_Monster_Beldum_Body
+pokemon_monster,Bellsprout,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Bellsprout_Eye | PM_Monster_Bellsprout | PM_Monster_Bellsprout_Body_flash | PM_Monster_Bellsprout_Body
+pokemon_monster,Bibarel,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Bibarel_Body | PM_Monster_Bibarel_Eye | PM_Monster_Bibarel_Body_flash | PM_Monster_Bibarel
+pokemon_monster,Bidoof,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Bidoof_Eye | PM_Monster_Bidoof_Body | PM_Monster_Bidoof_Body_flash | PM_Monster_Bidoof
+pokemon_monster,Bisharp,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Bisharp_Body | PM_Monster_Bisharp_Eye | PM_Monster_Bisharp_Body_flash | PM_Monster_Bisharp
+pokemon_monster,Blitzle,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Blitzle_Eye | PM_Monster_Blitzle | PM_Monster_Blitzle_Body_flash | PM_Monster_Blitzle_Body
+pokemon_monster,Bouffalant,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Bouffalant_Eye | PM_Monster_Bouffalant | PM_Monster_Bouffalant_Body | PM_Monster_Bouffalant_Body_flash
+pokemon_monster,Braviary,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Braviary_Body | PM_Monster_Braviary_Eye | PM_Monster_Braviary_Body_flash | PM_Monster_Braviary
+pokemon_monster,Breloom,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Breloom_Eye | PM_Monster_Breloom | PM_Monster_Breloom_Body_flash | PM_Monster_Breloom_Body
+pokemon_monster,Bronzor,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Bronzor_Eye | PM_Monster_Bronzor_Body | PM_Monster_Bronzor_Body_flash | PM_Monster_Bronzor
+pokemon_monster,Burmy,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Burmy_Eye | PM_Monster_Burmy_Body | PM_Monster_Burmy_Body_flash | PM_Monster_Burmy
+pokemon_monster,Cacnea,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Cacnea_Eye | PM_Monster_Cacnea | PM_Monster_Cacnea_Body_flash | PM_Monster_Cacnea_Body
+pokemon_monster,Cacturne,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Cacturne_Eye | PM_Monster_Cacturne | PM_Monster_Cacturne_Body_flash | PM_Monster_Cacturne_Body
+pokemon_monster,Camerupt,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Camerupt_Eye | PM_Monster_Camerupt | PM_Monster_Camerupt_Body_flash | PM_Monster_Camerupt_Body
+pokemon_monster,Carbink,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Carbink_Body | PM_Monster_Carbink_Eye | PM_Monster_Carbink_Body_flash | PM_Monster_Carbink
+pokemon_monster,Carnivine,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Carnivine_Eye | PM_Monster_Carnivine_Body | PM_Monster_Carnivine_Body_flash | PM_Monster_Carnivine
+pokemon_monster,Carracosta,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Carracosta_Eye | PM_Monster_Carracosta_Body | PM_Monster_Carracosta_Body_flash | PM_Monster_Carracosta
+pokemon_monster,Carvanha,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Carvanha_Eye | PM_Monster_Carvanha | PM_Monster_Carvanha_Body_flash | PM_Monster_Carvanha_Body
+pokemon_monster,Cascoon,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Cascoon_Eye | PM_Monster_Cascoon | PM_Monster_Cascoon_Body | PM_Monster_Cascoon_Body_flash
+pokemon_monster,Chandelure,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Chandelure_Body | PM_Monster_Chandelure_Eye | PM_Monster_Chandelure_Body_flash | PM_Monster_Chandelure
+pokemon_monster,Charmander,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Charmander_Eye | PM_Monster_Charmander | PM_Monster_Charmander_Body_flash | PM_Monster_Charmander_Body
+pokemon_monster,Charmeleon,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Charmeleon | PM_Monster_Charmeleon_Eye001 | PM_Monster_Charmeleon_Body_flash | PM_Monster_Charmeleon_Body | PM_Monster_Charmeleon_Eye
+pokemon_monster,Chatot,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Chatot_Eye | PM_Monster_Chatot_Body | PM_Monster_Chatot_Body_flash | PM_Monster_Chatot
+pokemon_monster,Cherrim,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Cherrim_Body | PM_Monster_Cherrim_Eye | PM_Monster_Cherrim_Body_flash | PM_Monster_Cherrim
+pokemon_monster,Chesnaught,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Chesnaught_Eye | PM_Monster_Chesnaught_Body | PM_Monster_Chesnaught_Body_flash | PM_Monster_Chesnaught
+pokemon_monster,Chimecho,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Chimecho_Eye | PM_Monster_Chimecho | PM_Monster_Chimecho_Body | PM_Monster_Chimecho_Body_flash
+pokemon_monster,Chinchou,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Chinchou_Mouth | PM_Monster_Chinchou | PM_Monster_Chinchou_Body_flash | PM_Monster_Chinchou_Body
+pokemon_monster,Chingling,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Chingling_Body | PM_Monster_Chingling_Eye | PM_Monster_Chingling_Body_flash | PM_Monster_Chingling
+pokemon_monster,Clamperl,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Clamperl_Mouth | PM_Monster_Clamperl | PM_Monster_Clamperl_Body | PM_Monster_Clamperl_Body_flash
+pokemon_monster,Claydol,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Claydol_Eye | PM_Monster_Claydol | PM_Monster_Claydol_Body | PM_Monster_Claydol_Body_flash
+pokemon_monster,Cofagrigus,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Cofagrigus_Body | PM_Monster_Cofagrigus_Eye | PM_Monster_Cofagrigus_Body_flash | PM_Monster_Cofagrigus
+pokemon_monster,Combusken,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Combusken_Eye | PM_Monster_Combusken | PM_Monster_Combusken_Body_flash | PM_Monster_Combusken_Body
+pokemon_monster,Corphish,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Corphish_Body | PM_Monster_Corphish_Eye | PM_Monster_Corphish_Body_flash | PM_Monster_Corphish
+pokemon_monster,Cosmoem,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Cosmoem_Body_1 | PM_Monster_Cosmoem_Body | PM_Monster_Cosmoem_Body_1_flash | PM_Monster_Cosmoem
+pokemon_monster,Cottonee,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Cottonee_Body | PM_Monster_Cottonee_Eye | PM_Monster_Cottonee_Body_flash | PM_Monster_Cottonee
+pokemon_monster,Cradily,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Cradily_Eye | PM_Monster_Cradily | PM_Monster_Cradily_Body | PM_Monster_Cradily_Body_flash
+pokemon_monster,Cranidos,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Cranidos_Eye | PM_Monster_Cranidos_Body | PM_Monster_Cranidos_Body_flash | PM_Monster_Cranidos
+pokemon_monster,Crawdaunt,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Crawdaunt_Eye | PM_Monster_Crawdaunt | PM_Monster_Crawdaunt_Body_flash | PM_Monster_Crawdaunt_Body
+pokemon_monster,Croagunk,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Croagunk_Body | PM_Monster_Croagunk_Eye | PM_Monster_Croagunk_Body_flash | PM_Monster_Croagunk
+pokemon_monster,Crobat,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Crobat_Eye | PM_Monster_Crobat | PM_Monster_Crobat_Body | PM_Monster_Crobat_Body_flash
+pokemon_monster,Croconaw,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Croconaw_Eye | PM_Monster_Croconaw | PM_Monster_Croconaw_Body_flash | PM_Monster_Croconaw_Body
+pokemon_monster,Crustle,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Crustle_Eye | PM_Monster_Crustle_Body | PM_Monster_Crustle | PM_Monster_Crustle_Body_flash | PM_Monster_Crustle_flash
+pokemon_monster,Cryogonal,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Cryogonal_Body | PM_Monster_Cryogonal_Eye | PM_Monster_Cryogonal_Body_flash | PM_Monster_Cryogonal
+pokemon_monster,Dartrix,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Dartrix_Eye | PM_Monster_Dartrix | PM_Monster_Dartrix_Body | PM_Monster_Dartrix_Body_flash
+pokemon_monster,Delphox,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Delphox_Body | PM_Monster_Delphox_Eye | PM_Monster_Delphox_Body_flash | PM_Monster_Delphox
+pokemon_monster,Dewgong,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Dewgong_Eye | PM_Monster_Dewgong | PM_Monster_Dewgong_Body_flash | PM_Monster_Dewgong_Body
+pokemon_monster,Diglett,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Diglett_Eye | PM_Monster_Diglett | PM_Monster_Diglett_Body | PM_Monster_Diglett_Body_flash
+pokemon_monster,Donphan,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Donphan_Eye | PM_Monster_Donphan | PM_Monster_Donphan_Body_flash | PM_Monster_Donphan_Body
+pokemon_monster,Dragalge,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Dragalge_Body | PM_Monster_Dragalge_Eye | PM_Monster_Dragalge_Body_flash | PM_Monster_Dragalge
+pokemon_monster,Drapion,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Drapion_Eye | PM_Monster_Drapion | PM_Monster_Drapion_Body_flash | PM_Monster_Drapion_Body
+pokemon_monster,Drilbur,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Drilbur_Body | PM_Monster_Drilbur_Eye | PM_Monster_Drilbur_Body_flash | PM_Monster_Drilbur
+pokemon_monster,Drowzee,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Drowzee_Eye | PM_Monster_Drowzee | PM_Monster_Drowzee_Body | PM_Monster_Drowzee_Body_flash
+pokemon_monster,Druddigon,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Druddigon_Body | PM_Monster_Druddigon_Eye | PM_Monster_Druddigon_Body_flash | PM_Monster_Druddigon
+pokemon_monster,Ducklett,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Ducklett_Body | PM_Monster_Ducklett_Eye | PM_Monster_Ducklett_Body_flash | PM_Monster_Ducklett
+pokemon_monster,Dugtrio,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Dugtrio_Eye | PM_Monster_Dugtrio | PM_Monster_Dugtrio_Body | PM_Monster_Dugtrio_Body_flash
+pokemon_monster,Durant,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Durant_Body | PM_Monster_Durant_Eye | PM_Monster_Durant_Body_flash | PM_Monster_Durant
+pokemon_monster,Dusclops,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Dusclops_Eye | PM_Monster_Dusclops | PM_Monster_Dusclops_Body | PM_Monster_Dusclops_Body_flash
+pokemon_monster,Dusknoir,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Dusknoir_Eye | PM_Monster_Dusknoir | PM_Monster_Dusknoir_Body_flash | PM_Monster_Dusknoir_Body
+pokemon_monster,Duskull,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Duskull_Body | PM_Monster_Duskull_Eye | PM_Monster_Duskull_Body_flash | PM_Monster_Duskull
+pokemon_monster,Dustox,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Dustox_Mouth | PM_Monster_Dustox | PM_Monster_Dustox_Body | PM_Monster_Dustox_Body_flash
+pokemon_monster,Eelektrik,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Eelektrik_Eye | PM_Monster_Eelektrik_Body | PM_Monster_Eelektrik_Body_flash | PM_Monster_Eelektrik
+pokemon_monster,Eelektross,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Eelektross_Eye | PM_Monster_Eelektross_Body | PM_Monster_Eelektross_Body_flash | PM_Monster_Eelektross
+pokemon_monster,Ekans,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Ekans_Eye | PM_Monster_Ekans | PM_Monster_Ekans_Body | PM_Monster_Ekans_Body_flash
+pokemon_monster,Electabuzz,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Electabuzz_Eye | PM_Monster_Electabuzz | PM_Monster_Electabuzz_Body_flash | PM_Monster_Electabuzz_Body
+pokemon_monster,Electivire,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Electivire_Eye | PM_Monster_Electivire | PM_Monster_Electivire_Body_flash | PM_Monster_Electivire_Body
+pokemon_monster,Elgyem,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Elgyem_Eye | PM_Monster_Elgyem_Body | PM_Monster_Elgyem_Body_flash | PM_Monster_Elgyem
+pokemon_monster,Emboar,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Emboar_Eye | PM_Monster_Emboar | PM_Monster_Emboar_Body | PM_Monster_Emboar_Body_flash
+pokemon_monster,Empoleon,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Empoleon_Eye | PM_Monster_Empoleon | PM_Monster_Empoleon_Body | PM_Monster_Empoleon_Body_flash
+pokemon_monster,Escavalier,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Escavalier_Body | PM_Monster_Escavalier_Eye | PM_Monster_Escavalier_Body_flash | PM_Monster_Escavalier
+pokemon_monster,Excadrill,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Excadrill_Body | PM_Monster_Excadrill_Eye | PM_Monster_Excadrill_Body_flash | PM_Monster_Excadrill
+pokemon_monster,Exploud,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Exploud_Eye | PM_Monster_Exploud | PM_Monster_Exploud_Body | PM_Monster_Exploud_Body_flash
+pokemon_monster,Farfetchd,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Farfetchd_Eye | PM_Monster_Farfetchd | PM_Monster_Farfetchd_Body_flash | PM_Monster_Farfetchd_Body
+pokemon_monster,Fearow,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Fearow_Eye | PM_Monster_Fearow | PM_Monster_Fearow_Body | PM_Monster_Fearow_Body_flash
+pokemon_monster,Feebas,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Feebas_Eye | PM_Monster_Feebas | PM_Monster_Feebas_Body_flash | PM_Monster_Feebas_Body
+pokemon_monster,Ferroseed,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Ferroseed_Eye | PM_Monster_Ferroseed_Body | PM_Monster_Ferroseed_Body_flash | PM_Monster_Ferroseed
+pokemon_monster,Ferrothorn,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Ferrothorn_Eye | PM_Monster_Ferrothorn_Body | PM_Monster_Ferrothorn_Body_flash | PM_Monster_Ferrothorn
+pokemon_monster,Fletchinder,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Fletchinder_Body | PM_Monster_Fletchinder_Eye | PM_Monster_Fletchinder_Body_flash | PM_Monster_Fletchinder
+pokemon_monster,Fletchling,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Fletchling_Eye | PM_Monster_Fletchling_Body | PM_Monster_Fletchling_Body_flash | PM_Monster_Fletchling
+pokemon_monster,Floatzel,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Floatzel_Body | PM_Monster_Floatzel_Eye | PM_Monster_Floatzel_Body_flash | PM_Monster_Floatzel
+pokemon_monster,Foongus,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Foongus_Eye | PM_Monster_Foongus_Body | PM_Monster_Foongus_Body_flash | PM_Monster_Foongus
+pokemon_monster,Fraxure,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Fraxure_Eye | PM_Monster_Fraxure | PM_Monster_Fraxure_Body | PM_Monster_Fraxure_Body_flash
+pokemon_monster,Gabite,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Gabite_Eye | PM_Monster_Gabite | PM_Monster_Gabite_Body | PM_Monster_Gabite_Body_flash
+pokemon_monster,Galvantula,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Galvantula_Eye | PM_Monster_Galvantula_Body | PM_Monster_Galvantula_Body_flash | PM_Monster_Galvantula
+pokemon_monster,Garbodor,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Garbodor_Eye | PM_Monster_Garbodor_Body | PM_Monster_Garbodor_Body_flash | PM_Monster_Garbodor
+pokemon_monster,Gastly,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Gastly_Eye | PM_Monster_Gastly | PM_Monster_Gastly_Body_flash | PM_Monster_Gastly_Body
+pokemon_monster,Geodude,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Geodude_Eye | PM_Monster_Geodude_Body | PM_Monster_Geodude_Body_flash | PM_Monster_Geodude
+pokemon_monster,Gible,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Gible_Eye | PM_Monster_Gible | PM_Monster_Gible_Body_flash | PM_Monster_Gible_Body
+pokemon_monster,Gigalith,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Gigalith_Body | PM_Monster_Gigalith_Eye | PM_Monster_Gigalith_Body_flash | PM_Monster_Gigalith
+pokemon_monster,Girafarig,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Girafarig_Eye | PM_Monster_Girafarig | PM_Monster_Girafarig_Body | PM_Monster_Girafarig_Body_flash
+pokemon_monster,Gligar,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Gligar_Eye | PM_Monster_Gligar | PM_Monster_Gligar_Body_flash | PM_Monster_Gligar_Body
+pokemon_monster,Gliscor,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Gliscor_Eye | PM_Monster_Gliscor | PM_Monster_Gliscor_Body | PM_Monster_Gliscor_Body_flash
+pokemon_monster,Gloom,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Gloom_Eye | PM_Monster_Gloom | PM_Monster_Gloom_Body_flash | PM_Monster_Gloom_Body
+pokemon_monster,Golbat,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Golbat_Eye | PM_Monster_Golbat | PM_Monster_Golbat_Body_flash | PM_Monster_Golbat_Body
+pokemon_monster,Goldeen,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Goldeen_Eye | PM_Monster_Goldeen | PM_Monster_Goldeen_Body | PM_Monster_Goldeen_Body_flash
+pokemon_monster,Golduck,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Golduck_Eye | PM_Monster_Golduck | PM_Monster_Golduck_Body | PM_Monster_Golduck_Body_flash
+pokemon_monster,Golem,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Golem_Eye | PM_Monster_Golem | PM_Monster_Golem_Body | PM_Monster_Golem_Body_flash
+pokemon_monster,Goomy,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Goomy_Body | PM_Monster_Goomy_Eye | PM_Monster_Goomy_Body_flash | PM_Monster_Goomy
+pokemon_monster,Gorebyss,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Gorebyss_Eye | PM_Monster_Gorebyss | PM_Monster_Gorebyss_Body_flash | PM_Monster_Gorebyss_Body
+pokemon_monster,Gothita,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Gothita_Eye | PM_Monster_Gothita_Body | PM_Monster_Gothita_Body_flash | PM_Monster_Gothita
+pokemon_monster,Gothitelle,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Gothitelle_Body | PM_Monster_Gothitelle_Eye | PM_Monster_Gothitelle_Body_flash | PM_Monster_Gothitelle
+pokemon_monster,Gothorita,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Gothorita_Eye | PM_Monster_Gothorita_Body | PM_Monster_Gothorita_Body_flash | PM_Monster_Gothorita
+pokemon_monster,Granbull,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Granbull_Eye | PM_Monster_Granbull | PM_Monster_Granbull_Body_flash | PM_Monster_Granbull_Body
+pokemon_monster,Graveler,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Graveler_Eye | PM_Monster_Graveler | PM_Monster_Graveler_Body | PM_Monster_Graveler_Body_flash
+pokemon_monster,Grovyle,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Grovyle_Eye | PM_Monster_Grovyle | PM_Monster_Grovyle_Body_flash | PM_Monster_Grovyle_Body
+pokemon_monster,Growlithe,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Growlithe_Eye | PM_Monster_Growlithe | PM_Monster_Growlithe_Body | PM_Monster_Growlithe_Body_flash
+pokemon_monster,Gulpin,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Gulpin_Eye | PM_Monster_Gulpin | PM_Monster_Gulpin_Body | PM_Monster_Gulpin_Body_flash
+pokemon_monster,Haunter,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Haunter_Eye | PM_Monster_Haunter | PM_Monster_Haunter_Body_flash | PM_Monster_Haunter_Body
+pokemon_monster,Heatmor,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Heatmor_Body | PM_Monster_Heatmor_Eye | PM_Monster_Heatmor_Body_flash | PM_Monster_Heatmor
+pokemon_monster,Heliolisk,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Heliolisk_Eye | PM_Monster_Heliolisk_Body | PM_Monster_Heliolisk_Body_flash | PM_Monster_Heliolisk
+pokemon_monster,Herdier,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Herdier_Eye | PM_Monster_Herdier_Body | PM_Monster_Herdier_Body_flash | PM_Monster_Herdier
+pokemon_monster,Hippopotas,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Hippopotas_Eye | PM_Monster_Hippopotas | PM_Monster_Hippopotas_Body_flash | PM_Monster_Hippopotas_Body
+pokemon_monster,Hippowdon,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Hippowdon_Eye | PM_Monster_Hippowdon | PM_Monster_Hippowdon_Body | PM_Monster_Hippowdon_Body_flash
+pokemon_monster,Hitmonchan,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Hitmonchan_Eye | PM_Monster_Hitmonchan | PM_Monster_Hitmonchan_Body_flash | PM_Monster_Hitmonchan_Body
+pokemon_monster,Hitmonlee,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Hitmonlee_Eye | PM_Monster_Hitmonlee | PM_Monster_Hitmonlee_Body_flash | PM_Monster_Hitmonlee_Body
+pokemon_monster,Honchkrow,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Honchkrow_Eye | PM_Monster_Honchkrow | PM_Monster_Honchkrow_Body_flash | PM_Monster_Honchkrow_Body
+pokemon_monster,Hoothoot,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Hoothoot_Eye | PM_Monster_Hoothoot | PM_Monster_Hoothoot_Body_flash | PM_Monster_Hoothoot_Body
+pokemon_monster,Horsea,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Horsea_Eye | PM_Monster_Horsea | PM_Monster_Horsea_Body | PM_Monster_Horsea_Body_flash
+pokemon_monster,Houndour,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Houndour_Eye | PM_Monster_Houndour | PM_Monster_Houndour_Body | PM_Monster_Houndour_Body_flash
+pokemon_monster,Huntail,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Huntail_Eye | PM_Monster_Huntail | PM_Monster_Huntail_Body_flash | PM_Monster_Huntail_Body
+pokemon_monster,Hypno,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Hypno_Eye | PM_Monster_Hypno | PM_Monster_Hypno_Body | PM_Monster_Hypno_Body_flash
+pokemon_monster,Infernape,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Infernape_Eye | PM_Monster_Infernape | PM_Monster_Infernape_Body | PM_Monster_Infernape_Body_flash
+pokemon_monster,Jellicent,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Jellicent_Eye | PM_Monster_Jellicent | PM_Monster_Jellicent_Body_flash | PM_Monster_Jellicent_Body
+pokemon_monster,Joltik,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Joltik_Body | PM_Monster_Joltik_Eye | PM_Monster_Joltik_Body_flash | PM_Monster_Joltik
+pokemon_monster,Jynx,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Jynx_Eye | PM_Monster_Jynx | PM_Monster_Jynx_Body_flash | PM_Monster_Jynx_Body
+pokemon_monster,Kabuto,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Kabuto_Body02 | PM_Monster_Kabuto | PM_Monster_Kabuto_Body01_flash | PM_Monster_Kabuto_Body01
+pokemon_monster,Kabutops,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Kabutops_Eye | PM_Monster_Kabutops | PM_Monster_Kabutops_Body | PM_Monster_Kabutops_Body_flash
+pokemon_monster,Kadabra,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Kadabra_Eye | PM_Monster_Kadabra_Body | PM_Monster_Kadabra_Body_flash | PM_Monster_Kadabra
+pokemon_monster,Kakuna,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Kakuna_Eye | PM_Monster_Kakuna | PM_Monster_Kakuna_body | PM_Monster_Kakuna_body_flash
+pokemon_monster,Kingdra,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Kingdra_Eye | PM_Monster_Kingdra | PM_Monster_Kingdra_Body_flash | PM_Monster_Kingdra_Body
+pokemon_monster,Krabby,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Krabby_Eye | PM_Monster_Krabby | PM_Monster_Krabby_Body | PM_Monster_Krabby_Body_flash
+pokemon_monster,Kricketot,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Kricketot_Body | PM_Monster_Kricketot_Eye | PM_Monster_Kricketot_Body_flash | PM_Monster_Kricketot
+pokemon_monster,Kricketune,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Kricketune_Body | PM_Monster_Kricketune_Eye | PM_Monster_Kricketune_Body_flash | PM_Monster_Kricketune
+pokemon_monster,Krokorok,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Krokorok_Eye | PM_Monster_Krokorok | PM_Monster_Krokorok_Body | PM_Monster_Krokorok_Body_flash
+pokemon_monster,Krookodile,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Krookodile_Eye | PM_Monster_Krookodile | PM_Monster_Krookodile_Body | PM_Monster_Krookodile_Body_flash
+pokemon_monster,Lairon,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Lairon_Eye | PM_Monster_Lairon | PM_Monster_Lairon_Body | PM_Monster_Lairon_Body_flash
+pokemon_monster,Lampent,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Lampent_Body | PM_Monster_Lampent_Eye | PM_Monster_Lampent_Body_flash | PM_Monster_Lampent
+pokemon_monster,Larvesta,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Larvesta_Eye | PM_Monster_Larvesta | PM_Monster_Larvesta_Body_flash | PM_Monster_Larvesta_Body
+pokemon_monster,Leavanny,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Leavanny_Body | PM_Monster_Leavanny_Eye | PM_Monster_Leavanny_Body_flash | PM_Monster_Leavanny
+pokemon_monster,Ledian,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Ledian_Mouth | PM_Monster_Ledian | PM_Monster_Ledian_Body_flash | PM_Monster_Ledian_Body
+pokemon_monster,Ledyba,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Ledyba_Eye | PM_Monster_Ledyba | PM_Monster_Ledyba_Body_flash | PM_Monster_Ledyba_Body
+pokemon_monster,Lickilicky,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Lickilicky_Body | PM_Monster_Lickilicky_Eye | PM_Monster_Lickilicky_Body_flash | PM_Monster_Lickilicky
+pokemon_monster,Lickitung,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Lickitung_Eye | PM_Monster_Lickitung | PM_Monster_Lickitung_Body_flash | PM_Monster_Lickitung_Body
+pokemon_monster,Liepard,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Liepard_Eye | PM_Monster_Liepard_Body | PM_Monster_Liepard_Body_flash | PM_Monster_Liepard
+pokemon_monster,Lileep,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Lileep_Eye | PM_Monster_Lileep | PM_Monster_Lileep_Body_flash | PM_Monster_Lileep_Body
+pokemon_monster,Lilligant,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Lilligant_Body | PM_Monster_Lilligant_Eye | PM_Monster_Lilligant_Body_flash | PM_Monster_Lilligant
+pokemon_monster,Linoone,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Linoone_Eye | PM_Monster_Linoone | PM_Monster_Linoone_Body | PM_Monster_Linoone_Body_flash
+pokemon_monster,Lombre,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Lombre_Eye | PM_Monster_Lombre | PM_Monster_Lombre_Body_flash | PM_Monster_Lombre_Body
+pokemon_monster,Loudred,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Loudred_Eye | PM_Monster_Loudred | PM_Monster_Loudred_Body | PM_Monster_Loudred_Body_flash
+pokemon_monster,Lunatone,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Lunatone_Eye | PM_Monster_Lunatone | PM_Monster_Lunatone_Body_flash | PM_Monster_Lunatone_Body
+pokemon_monster,Luvdisc,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Luvdisc_Eye | PM_Monster_Luvdisc | PM_Monster_Luvdisc_Body_flash | PM_Monster_Luvdisc_Body
+pokemon_monster,Luxray,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Luxray_Body | PM_Monster_Luxray_Eye | PM_Monster_Luxray_Body_flash | PM_Monster_Luxray
+pokemon_monster,Machop,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Machop_Eye | PM_Monster_Machop | PM_Monster_Machop_Body | PM_Monster_Machop_Body_flash
+pokemon_monster,Magby,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Magby_Eye | PM_Monster_Magby | PM_Monster_Magby_Body | PM_Monster_Magby_Body_flash
+pokemon_monster,Magearna,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Magearna_Body | PM_Monster_Magearna_Eye | PM_Monster_Magearna_Body_flash | PM_Monster_Magearna
+pokemon_monster,Magikarp,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Magikarp_Eye | PM_Monster_Magikarp | PM_Monster_Magikarp_Body_flash | PM_Monster_Magikarp_Body
+pokemon_monster,Magmar,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Magmar_Eye | PM_Monster_Magmar | PM_Monster_Magmar_Body | PM_Monster_Magmar_Body_flash
+pokemon_monster,Magmortar,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Magmortar_Eye | PM_Monster_Magmortar | PM_Monster_Magmortar_Body_flash | PM_Monster_Magmortar_Body
+pokemon_monster,Magnemite,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Magnemite_Eye | PM_Monster_Magnemite | PM_Monster_Magnemite_Body_flash | PM_Monster_Magnemite_Body
+pokemon_monster,Magneton,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Magneton_Eye | PM_Monster_Magneton | PM_Monster_Magneton_Body | PM_Monster_Magneton_Body_flash
+pokemon_monster,Marshtomp,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Marshtomp_Eye | PM_Monster_Marshtomp_Body | PM_Monster_Marshtomp_Body_flash | PM_Monster_Marshtomp
+pokemon_monster,Masquerain,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Masquerain_Eye | PM_Monster_Masquerain | PM_Monster_Masquerain_Body | PM_Monster_Masquerain_Body_flash
+pokemon_monster,Medicham,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Medicham_Eye | PM_Monster_Medicham | PM_Monster_Medicham_Body | PM_Monster_Medicham_Body_flash
+pokemon_monster,Meganium,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Meganium_Eye | PM_Monster_Meganium | PM_Monster_Meganium_Body_flash | PM_Monster_Meganium_Body
+pokemon_monster,Meowth,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Meowth_Eye | PM_Monster_Meowth | PM_Monster_Meowth_Body | PM_Monster_Meowth_Body_flash
+pokemon_monster,Metang,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Metang_Eye | PM_Monster_Metang | PM_Monster_Metang_Body_flash | PM_Monster_Metang_Body
+pokemon_monster,Metapod,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Metapod_Eye | PM_Monster_Metapod | PM_Monster_Metapod_Body | PM_Monster_Metapod_Body_flash
+pokemon_monster,Mightyena,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Mightyena_Eye | PM_Monster_Mightyena | PM_Monster_Mightyena_Body | PM_Monster_Mightyena_Body_flash
+pokemon_monster,Miltank,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Miltank_Eye | PM_Monster_Miltank | PM_Monster_Miltank_Body_flash | PM_Monster_Miltank_Body
+pokemon_monster,Monferno,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Monferno_Eye | PM_Monster_Monferno | PM_Monster_Monferno_Body | PM_Monster_Monferno_Body_flash
+pokemon_monster,Mothim,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Mothim_Body | PM_Monster_Mothim_Eye | PM_Monster_Mothim_Body_flash | PM_Monster_Mothim
+pokemon_monster,MrMime,11,Texture2D:4; Material:4; GameObject:2; Mesh:1,PM_Monster_MrMime | PM_Monster_MrMime_Body_flash | PM_Monster_MrMime_Eye | PM_Monster_MrMime_Body | PM_Monster_MrMime_Mouth
+pokemon_monster,Mudkip,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Mudkip_Eye | PM_Monster_Mudkip_Body | PM_Monster_Mudkip_Body_flash | PM_Monster_Mudkip
+pokemon_monster,Muk,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Muk_Eye | PM_Monster_Muk | PM_Monster_Muk_Body | PM_Monster_Muk_Body_flash
+pokemon_monster,Munchlax,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Munchlax_Body | PM_Monster_Munchlax_Eye | PM_Monster_Munchlax_Body_flash | PM_Monster_Munchlax
+pokemon_monster,Murkrow,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Murkrow_Eye | PM_Monster_Murkrow | PM_Monster_Murkrow_Body | PM_Monster_Murkrow_Body_flash
+pokemon_monster,Natu,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Natu_Eye | PM_Monster_Natu | PM_Monster_Natu_Body_flash | PM_Monster_Natu_Body
+pokemon_monster,Nidoqueen,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Nidoqueen_Eye | PM_Monster_Nidoqueen | PM_Monster_Nidoqueen_Body | PM_Monster_Nidoqueen_Body_flash
+pokemon_monster,Nidorina,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Nidorina_Eye | PM_Monster_Nidorina | PM_Monster_Nidorina_Body | PM_Monster_Nidorina_Body_flash
+pokemon_monster,Nidorino,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Nidorino_Eye | PM_Monster_Nidorino | PM_Monster_Nidorino_Body_flash | PM_Monster_Nidorino_Body
+pokemon_monster,Ninetales,11,Material:4; Texture2D:4; GameObject:2; Mesh:1,PM_Monster_Ninetales_Body | PM_Monster_Ninetales_Eye | PM_Monster_Ninetales_Body_flash | PM_Monster_Ninetales_Mega1_Body_Flash | PM_Monster_Ninetales
+pokemon_monster,Noctowl,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Noctowl_Eye | PM_Monster_Noctowl | PM_Monster_Noctowl_Body_flash | PM_Monster_Noctowl_Body
+pokemon_monster,Noibat,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Noibat_Eye | PM_Monster_Noibat_Body | PM_Monster_Noibat_Body_flash | PM_Monster_Noibat
+pokemon_monster,Nosepass,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Nosepass_Eye | PM_Monster_Nosepass | PM_Monster_Nosepass_Body_flash | PM_Monster_Nosepass_Body
+pokemon_monster,Octillery,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Octillery_Eye | PM_Monster_Octillery | PM_Monster_Octillery_Body_flash | PM_Monster_Octillery_Body
+pokemon_monster,Omanyte,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Omanyte_Eye | PM_Monster_Omanyte | PM_Monster_Omanyte_Body_flash | PM_Monster_Omanyte_Body
+pokemon_monster,Omastar,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Omastar_Eye | PM_Monster_Omastar | PM_Monster_Omastar_Body_flash | PM_Monster_Omastar_Body
+pokemon_monster,Pawniard,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Pawniard_Eye | PM_Monster_Pawniard_Body | PM_Monster_Pawniard_Body_flash | PM_Monster_Pawniard
+pokemon_monster,Pelipper,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Pelipper_Eye | PM_Monster_Pelipper | PM_Monster_Pelipper_Body_flash | PM_Monster_Pelipper_Body
+pokemon_monster,Persian,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Persian_Eye | PM_Monster_Persian | PM_Monster_Persian_Body | PM_Monster_Persian_Body_flash
+pokemon_monster,Pidgeotto,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Pidgeotto_Body | PM_Monster_Pidgeotto_Eye | PM_Monster_Pidgeotto_Body_flash | PM_Monster_Pidgeotto
+pokemon_monster,Pidgey,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Pidgey_Eye | PM_Monster_Pidgey | PM_Monster_Pidgey_Body | PM_Monster_Pidgey_Body_flash
+pokemon_monster,Pignite,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Pignite_Eye | PM_Monster_Pignite | PM_Monster_Pignite_Body_flash | PM_Monster_Pignite_Body
+pokemon_monster,Pineco,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Pineco_Eye | PM_Monster_Pineco | PM_Monster_Pineco_Body_flash | PM_Monster_Pineco_Body
+pokemon_monster,Piplup,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Piplup_Eye | PM_Monster_Piplup | PM_Monster_Piplup_Body | PM_Monster_Piplup_Body_flash
+pokemon_monster,Politoed,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Politoed_Eye | PM_Monster_Politoed | PM_Monster_Politoed_Body_flash | PM_Monster_Politoed_Body
+pokemon_monster,Poliwag,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Poliwag_Eye | PM_Monster_Poliwag | PM_Monster_Poliwag_Body_flash | PM_Monster_Poliwag_Body
+pokemon_monster,Poliwhirl,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Poliwhirl_Eye | PM_Monster_Poliwhirl | PM_Monster_Poliwhirl_Body_flash | PM_Monster_Poliwhirl_Body
+pokemon_monster,Poliwrath,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Poliwrath_Eye | PM_Monster_Poliwrath | PM_Monster_Poliwrath_Body | PM_Monster_Poliwrath_Body_flash
+pokemon_monster,Poochyena,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Poochyena_Eye | PM_Monster_Poochyena | PM_Monster_Poochyena_Body | PM_Monster_Poochyena_Body_flash
+pokemon_monster,Porygon,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Porygon_Eye | PM_Monster_Porygon | PM_Monster_Porygon_Body | PM_Monster_Porygon_Body_flash
+pokemon_monster,Porygon2,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Porygon2_Eye | PM_Monster_Porygon2 | PM_Monster_Porygon2_Body | PM_Monster_Porygon2_Body_flash
+pokemon_monster,PorygonZ,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_PorygonZ_Eye | PM_Monster_PorygonZ | PM_Monster_PorygonZ_Body_flash | PM_Monster_PorygonZ_Body
+pokemon_monster,Prinplup,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Prinplup_Eye | PM_Monster_Prinplup | PM_Monster_Prinplup_Body_flash | PM_Monster_Prinplup_Body
+pokemon_monster,Probopass,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Probopass_Body | PM_Monster_Probopass_Eye | PM_Monster_Probopass_Body_flash | PM_Monster_Probopass
+pokemon_monster,Psyduck,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Psyduck_Body | PM_Monster_Psyduck_Eye | PM_Monster_Psyduck_Body_flash | PM_Monster_Psyduck
+pokemon_monster,Pupitar,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Pupitar_Eye | PM_Monster_Pupitar | PM_Monster_Pupitar_Body | PM_Monster_Pupitar_Body_flash
+pokemon_monster,Purrloin,11,Texture2D:4; Material:4; GameObject:2; Mesh:1,PM_Monster_Purrloin_Eye | PM_Monster_Purrloin_Body_flash | PM_Monster_Purrloin_Body | PM_Monster_Purrloin_Eye_flash | PM_Monster_Purrloin
+pokemon_monster,Pyroar,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Pyroar_Eye | PM_Monster_Pyroar_Body | PM_Monster_Pyroar_Body_flash | PM_Monster_Pyroar
+pokemon_monster,Quagsire,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Quagsire_Eye | PM_Monster_Quagsire | PM_Monster_Quagsire_Body | PM_Monster_Quagsire_Body_flash
+pokemon_monster,Qwilfish,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Qwilfish_Eye | PM_Monster_Qwilfish | PM_Monster_Qwilfish_Body | PM_Monster_Qwilfish_Body_flash
+pokemon_monster,Rampardos,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Rampardos_Eye | PM_Monster_Rampardos_Body | PM_Monster_Rampardos_Body_flash | PM_Monster_Rampardos
+pokemon_monster,Raticate,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Raticate_Eye | PM_Monster_Raticate | PM_Monster_Raticate_Body | PM_Monster_Raticate_Body_flash
+pokemon_monster,Rattata,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Rattata_Eye | PM_Monster_Rattata | PM_Monster_Rattata_Body_flash | PM_Monster_Rattata_Body
+pokemon_monster,Remoraid,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Remoraid_Eye | PM_Monster_Remoraid | PM_Monster_Remoraid_Body | PM_Monster_Remoraid_Body_flash
+pokemon_monster,Rhyhorn,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Rhyhorn_Eye | PM_Monster_Rhyhorn | PM_Monster_Rhyhorn_Body | PM_Monster_Rhyhorn_Body_flash
+pokemon_monster,Rhyperior,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Rhyperior_Eye | PM_Monster_Rhyperior | PM_Monster_Rhyperior_Body_flash | PM_Monster_Rhyperior_Body
+pokemon_monster,Rowlet,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Rowlet_Eye | PM_Monster_Rowlet | PM_Monster_Rowlet_Body_flash | PM_Monster_Rowlet_Body
+pokemon_monster,Rufflet,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Rufflet_Body | PM_Monster_Rufflet_Eye | PM_Monster_Rufflet_Body_flash | PM_Monster_Rufflet
+pokemon_monster,Samurott,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Samurott_Eye | PM_Monster_Samurott | PM_Monster_Samurott_Body_flash | PM_Monster_Samurott_Body
+pokemon_monster,Sandile,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Sandile_Eye | PM_Monster_Sandile | PM_Monster_Sandile_Body_flash | PM_Monster_Sandile_Body
+pokemon_monster,Sawk,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Sawk_Body | PM_Monster_Sawk_Eye | PM_Monster_Sawk_Body_flash | PM_Monster_Sawk
+pokemon_monster,Sawsbuck,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Sawsbuck_Eye | PM_Monster_Sawsbuck | PM_Monster_Sawsbuck_Body | PM_Monster_Sawsbuck_Body_flash
+pokemon_monster,Scyther,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Scyther_Eye | PM_Monster_Scyther | PM_Monster_Scyther_Body_flash | PM_Monster_Scyther_Body
+pokemon_monster,Seadra,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Seadra_Eye | PM_Monster_Seadra | PM_Monster_Seadra_Body_flash | PM_Monster_Seadra_Body
+pokemon_monster,Seaking,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Seaking_Eye | PM_Monster_Seaking | PM_Monster_Seaking_Body_flash | PM_Monster_Seaking_Body
+pokemon_monster,Sealeo,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Sealeo_Eye | PM_Monster_Sealeo | PM_Monster_Sealeo_Body_flash | PM_Monster_Sealeo_Body
+pokemon_monster,Seedot,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Seedot_Eye | PM_Monster_Seedot | PM_Monster_Seedot_Body_flash | PM_Monster_Seedot_Body
+pokemon_monster,Seel,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Seel_Eye | PM_Monster_Seel | PM_Monster_Seel_Body | PM_Monster_Seel_Body_flash
+pokemon_monster,Seviper,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Seviper_Eye | PM_Monster_Seviper | PM_Monster_Seviper_Body_flash | PM_Monster_Seviper_Body
+pokemon_monster,Sewaddle,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Sewaddle_Body | PM_Monster_Sewaddle_Eye | PM_Monster_Sewaddle_Body_flash | PM_Monster_Sewaddle
+pokemon_monster,Sharpedo,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Sharpedo_Eye | PM_Monster_Sharpedo | PM_Monster_Sharpedo_Body_flash | PM_Monster_Sharpedo_Body
+pokemon_monster,Shelgon,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Shelgon_Eye | PM_Monster_Shelgon | PM_Monster_Shelgon_Body_flash | PM_Monster_Shelgon_Body
+pokemon_monster,Shellder,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Shellder_Eye | PM_Monster_Shellder_Body | PM_Monster_Shellder_Body_flash | PM_Monster_Shellder
+pokemon_monster,Shellos,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Shellos_Body | PM_Monster_Shellos_Eye | PM_Monster_Shellos_Body_flash | PM_Monster_Shellos
+pokemon_monster,Shelmet,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Shelmet_Body | PM_Monster_Shelmet_Eye | PM_Monster_Shelmet_Body_flash | PM_Monster_Shelmet
+pokemon_monster,Shieldon,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Shieldon_Eye | PM_Monster_Shieldon | PM_Monster_Shieldon_Body | PM_Monster_Shieldon_Body_flash
+pokemon_monster,Shiftry,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Shiftry_Eye | PM_Monster_Shiftry | PM_Monster_Shiftry_Body | PM_Monster_Shiftry_Body_flash
+pokemon_monster,Silcoon,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Silcoon_Eye | PM_Monster_Silcoon | PM_Monster_Silcoon_Body | PM_Monster_Silcoon_Body_flash
+pokemon_monster,Simipour,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Simipour_Body | PM_Monster_Simipour_Eye | PM_Monster_Simipour_Body_flash | PM_Monster_Simipour
+pokemon_monster,Simisage,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Simisage_Body | PM_Monster_Simisage_Eye | PM_Monster_Simisage_Body_flash | PM_Monster_Simisage
+pokemon_monster,Simisear,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Simisear_Eye | PM_Monster_Simisear_Body | PM_Monster_Simisear_Body_flash | PM_Monster_Simisear
+pokemon_monster,Skarmory,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Skarmory_Eye | PM_Monster_Skarmory | PM_Monster_Skarmory_Body | PM_Monster_Skarmory_Body_flash
+pokemon_monster,Skorupi,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Skorupi_Eye | PM_Monster_Skorupi | PM_Monster_Skorupi_Body | PM_Monster_Skorupi_Body_flash
+pokemon_monster,Skuntank,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Skuntank_Eye | PM_Monster_Skuntank | PM_Monster_Skuntank_Body_flash | PM_Monster_Skuntank_Body
+pokemon_monster,Slowpoke,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Slowpoke_Eye | PM_Monster_Slowpoke | PM_Monster_Slowpoke_Body | PM_Monster_Slowpoke_Body_flash
+pokemon_monster,Slugma,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Slugma_Eye | PM_Monster_Slugma | PM_Monster_Slugma_Body_flash | PM_Monster_Slugma_Body
+pokemon_monster,Smoochum,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Smoochum_Eye | PM_Monster_Smoochum | PM_Monster_Smoochum_Body | PM_Monster_Smoochum_Body_flash
+pokemon_monster,Snover,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Snover_Body | PM_Monster_Snover_Eye | PM_Monster_Snover_Body_flash | PM_Monster_Snover
+pokemon_monster,Snubbull,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Snubbull_Eye | PM_Monster_Snubbull | PM_Monster_Snubbull_Body | PM_Monster_Snubbull_Body_flash
+pokemon_monster,Solrock,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Solrock_Eye | PM_Monster_Solrock | PM_Monster_Solrock_Body | PM_Monster_Solrock_Body_flash
+pokemon_monster,Spearow,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Spearow_Eye | PM_Monster_Spearow_Body | PM_Monster_Spearow_Body_flash | PM_Monster_Spearow
+pokemon_monster,Spewpa,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Spewpa_Eye | PM_Monster_Spewpa | PM_Monster_Spewpa_Body_flash | PM_Monster_Spewpa_Body
+pokemon_monster,Spheal,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Spheal_Eye | PM_Monster_Spheal | PM_Monster_Spheal_Body | PM_Monster_Spheal_Body_flash
+pokemon_monster,Spinarak,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Spinarak_Eye | PM_Monster_Spinarak | PM_Monster_Spinarak_Body | PM_Monster_Spinarak_Body_flash
+pokemon_monster,Spinda,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Spinda_Mouth | PM_Monster_Spinda | PM_Monster_Spinda_Body | PM_Monster_Spinda_Body_flash
+pokemon_monster,Spoink,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Spoink_Eye | PM_Monster_Spoink | PM_Monster_Spoink_Body_flash | PM_Monster_Spoink_Body
+pokemon_monster,Squirtle,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Squirtle_Eye | PM_Monster_Squirtle_Body | PM_Monster_Squirtle_Body_flash | PM_Monster_Squirtle
+pokemon_monster,Stantler,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Stantler_Eye | PM_Monster_Stantler | PM_Monster_Stantler_Body_flash | PM_Monster_Stantler_Body
+pokemon_monster,Staraptor,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Staraptor_Body | PM_Monster_Staraptor_Eye | PM_Monster_Staraptor_Body_flash | PM_Monster_Staraptor
+pokemon_monster,Staravia,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Staravia_Body | PM_Monster_Staravia_Eye | PM_Monster_Staravia_Body_flash | PM_Monster_Staravia
+pokemon_monster,Starly,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Starly_Eye | PM_Monster_Starly_Body | PM_Monster_Starly_Body_flash | PM_Monster_Starly
+pokemon_monster,Stoutland,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Stoutland_Eye | PM_Monster_Stoutland_Body | PM_Monster_Stoutland_Body_flash | PM_Monster_Stoutland
+pokemon_monster,Stunfisk,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Stunfisk_Body | PM_Monster_Stunfisk_Eye | PM_Monster_Stunfisk_Body_flash | PM_Monster_Stunfisk
+pokemon_monster,Stunky,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Stunky_Eye | PM_Monster_Stunky | PM_Monster_Stunky_Body_flash | PM_Monster_Stunky_Body
+pokemon_monster,Surskit,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Surskit_Eye | PM_Monster_Surskit | PM_Monster_Surskit_Body_flash | PM_Monster_Surskit_Body
+pokemon_monster,Swablu,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Swablu_Eye | PM_Monster_Swablu | PM_Monster_Swablu_Body | PM_Monster_Swablu_Body_flash
+pokemon_monster,Swalot,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Swalot_Eye | PM_Monster_Swalot | PM_Monster_Swalot_Body | PM_Monster_Swalot_Body_flash
+pokemon_monster,Swanna,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Swanna_Body | PM_Monster_Swanna_Eye | PM_Monster_Swanna_Body_flash | PM_Monster_Swanna
+pokemon_monster,Swellow,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Swellow_Eye | PM_Monster_Swellow | PM_Monster_Swellow_Body_flash | PM_Monster_Swellow_Body
+pokemon_monster,Swoobat,11,Texture2D:4; Material:4; GameObject:2; Mesh:1,PM_Monster_Swoobat_Body | PM_Monster_Swoobat_Eye | PM_Monster_Swoobat_Body_flash | PM_Monster_Swoobat_Eye_flash | PM_Monster_Swoobat
+pokemon_monster,Taillow,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Taillow_Eye | PM_Monster_Taillow | PM_Monster_Taillow_Body_flash | PM_Monster_Taillow_Body
+pokemon_monster,Tangela,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Tangela_Eye | PM_Monster_Tangela | PM_Monster_Tangela_Body | PM_Monster_Tangela_Body_flash
+pokemon_monster,Tangrowth,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Tangrowth_Body | PM_Monster_Tangrowth_Eye | PM_Monster_Tangrowth_Body_flash | PM_Monster_Tangrowth
+pokemon_monster,Tauros,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Tauros_Eye | PM_Monster_Tauros | PM_Monster_Tauros_Body_flash | PM_Monster_Tauros_Body
+pokemon_monster,Tentacool,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Tentacool_Eye | PM_Monster_Tentacool | PM_Monster_Tentacool_Body | PM_Monster_Tentacool_Body_flash
+pokemon_monster,Tentacruel,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Tentacruel_Eye | PM_Monster_Tentacruel | PM_Monster_Tentacruel_Body | PM_Monster_Tentacruel_Body_flash
+pokemon_monster,Torchic,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Torchic_Eye | PM_Monster_Torchic | PM_Monster_Torchic_Body | PM_Monster_Torchic_Body_flash
+pokemon_monster,Torkoal,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Torkoal_Eye | PM_Monster_Torkoal | PM_Monster_Torkoal_Body_flash | PM_Monster_Torkoal_Body
+pokemon_monster,Torterra,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Torterra_Eye | PM_Monster_Torterra_Body | PM_Monster_Torterra_Body_flash | PM_Monster_Torterra
+pokemon_monster,Totodile,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Totodile_Eye | PM_Monster_Totodile | PM_Monster_Totodile_Body_flash | PM_Monster_Totodile_Body
+pokemon_monster,Toxicroak,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Toxicroak_Body | PM_Monster_Toxicroak_Eye | PM_Monster_Toxicroak_Body_flash | PM_Monster_Toxicroak
+pokemon_monster,Trapinch,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Trapinch_Eye | PM_Monster_Trapinch | PM_Monster_Trapinch_Body | PM_Monster_Trapinch_Body_flash
+pokemon_monster,Treecko,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Treecko_Eye | PM_Monster_Treecko | PM_Monster_Treecko_Body_flash | PM_Monster_Treecko_Body
+pokemon_monster,Tropius,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Tropius_Body | PM_Monster_Tropius_Eye | PM_Monster_Tropius_Body_flash | PM_Monster_Tropius
+pokemon_monster,Turtwig,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Turtwig_Eye | PM_Monster_Turtwig | PM_Monster_Turtwig_Body_flash | PM_Monster_Turtwig_Body
+pokemon_monster,Tyrantrum,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Tyrantrum_Eye | PM_Monster_Tyrantrum | PM_Monster_Tyrantrum_Body_flash | PM_Monster_Tyrantrum_Body
+pokemon_monster,Ursaring,11,Material:3; GameObject:3; Texture2D:3; Mesh:2,PM_Monster_Ursaring_Eye | PM_Monster_Ursaring | PM_Monster_Ursaring_Body_flash | PM_Monster_Ursaring_Body
+pokemon_monster,Venipede,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Venipede_Body | PM_Monster_Venipede_Eye | PM_Monster_Venipede_Body_flash | PM_Monster_Venipede
+pokemon_monster,Venomoth,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Venomoth_Eye | PM_Monster_Venomoth | PM_Monster_Venomoth_Body_flash | PM_Monster_Venomoth_Body
+pokemon_monster,Vespiquen,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Vespiquen_Body | PM_Monster_Vespiquen_Eye | PM_Monster_Vespiquen_Body_flash | PM_Monster_Vespiquen
+pokemon_monster,Victreebel,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Victreebel_Eye | PM_Monster_Victreebel | PM_Monster_Victreebel_Body_flash | PM_Monster_Victreebel_Body
+pokemon_monster,Vigoroth,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Vigoroth_Eye | PM_Monster_Vigoroth_Body | PM_Monster_Vigoroth_Body_flash | PM_Monster_Vigoroth
+pokemon_monster,Wailmer,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Wailmer_Eye | PM_Monster_Wailmer | PM_Monster_Wailmer_Body | PM_Monster_Wailmer_Body_flash
+pokemon_monster,Wailord,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Wailord_Eye | PM_Monster_Wailord | PM_Monster_Wailord_Body_flash | PM_Monster_Wailord_Body
+pokemon_monster,Walrein,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Walrein_Eye | PM_Monster_Walrein | PM_Monster_Walrein_Body | PM_Monster_Walrein_Body_flash
+pokemon_monster,Wartortle,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Wartortle_Eye | PM_Monster_Wartortle | PM_Monster_Wartortle_Body_flash | PM_Monster_Wartortle_Body
+pokemon_monster,Weedle,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Weedle_Eye | PM_Monster_Weedle | PM_Monster_Weedle_Body_flash | PM_Monster_Weedle_Body
+pokemon_monster,Weepinbell,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Weepinbell_Eye | PM_Monster_Weepinbell | PM_Monster_Weepinbell_Body | PM_Monster_Weepinbell_Body_flash
+pokemon_monster,Weezing,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Weezing_Eye | PM_Monster_Weezing | PM_Monster_Weezing_Body | PM_Monster_Weezing_Body_flash
+pokemon_monster,Whiscash,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Whiscash_Eye | PM_Monster_Whiscash | PM_Monster_Whiscash_Body | PM_Monster_Whiscash_Body_flash
+pokemon_monster,Whismur,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Whismur_Mouth | PM_Monster_Whismur | PM_Monster_Whismur_Body | PM_Monster_Whismur_Body_flash
+pokemon_monster,Wingull,11,Texture2D:3; Material:3; GameObject:3; Mesh:2,PM_Monster_Wingull_Eye | PM_Monster_Wingull | PM_Monster_Wingull_Body_flash | PM_Monster_Wingull_Body
+pokemon_monster,Wobbuffet,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Wobbuffet_Eye | PM_Monster_Wobbuffet_Body | PM_Monster_Wobbuffet_Body_flash | PM_Monster_Wobbuffet
+pokemon_monster,Wormadam,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Wormadam_Body | PM_Monster_Wormadam_Eye | PM_Monster_Wormadam_Body_flash | PM_Monster_Wormadam
+pokemon_monster,Wurmple,11,GameObject:3; Texture2D:3; Material:3; Mesh:2,PM_Monster_Wurmple_Eye | PM_Monster_Wurmple | PM_Monster_Wurmple_Body_flash | PM_Monster_Wurmple_Body
+pokemon_monster,Wynaut,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Wynaut_Eye | PM_Monster_Wynaut | PM_Monster_Wynaut_Body_flash | PM_Monster_Wynaut_Body
+pokemon_monster,Xatu,11,Texture2D:3; GameObject:3; Material:3; Mesh:2,PM_Monster_Xatu_Eye | PM_Monster_Xatu | PM_Monster_Xatu_Body_flash | PM_Monster_Xatu_Body
+pokemon_monster,Yanma,11,Material:3; Texture2D:3; GameObject:3; Mesh:2,PM_Monster_Yanma_Eye | PM_Monster_Yanma | PM_Monster_Yanma_Body | PM_Monster_Yanma_Body_flash
+pokemon_monster,Zigzagoon,11,GameObject:3; Material:3; Texture2D:3; Mesh:2,PM_Monster_Zigzagoon_Eye | PM_Monster_Zigzagoon | PM_Monster_Zigzagoon_Body_flash | PM_Monster_Zigzagoon_Body
+pokemon_monster,Ponyt,10,Texture2D:3; Material:3; Mesh:2; GameObject:2,PM_Monster_Ponyt_Eye | PM_Monster_Ponyt_Body | PM_Monster_Ponyt_Body_flash | PM_Monster_Ponyt
+pokemon_monster,TapuLele,10,Material:3; Texture2D:3; Mesh:2; GameObject:2,PM_Monster_TapuLele_Eye | PM_Monster_TapuLele_Body | PM_Monster_TapuLele_Body_flash
+pokemon_monster,Abomasnow,9,GameObject:3; Texture2D:2; Material:2; Mesh:2,PM_Monster_Abomasnow_Eye | PM_Monster_Abomasnow | PM_Monster_Abomasnow_Body
+pokemon_monster,Clefairy,9,Material:4; Texture2D:4; GameObject:1,PM_Monster_Clefairy_Body | PM_Monster_Clefairy_Eye | PM_Monster_Clefairy_Mouth | PM_Monster_Clefairy_Body_flash | PM_Monster_Clefairy
+pokemon_monster,Cosmog,9,Material:3; Texture2D:3; GameObject:2; Mesh:1,PM_Monster_Cosmog | PM_Monster_Cosmog_Eye | PM_Monster_Cosmog_Body | PM_Monster_Cosmog_Body_flash
+pokemon_monster,Feraligatr,9,Material:3; Texture2D:3; GameObject:2; Mesh:1,PM_Monster_Feraligatr | PM_Monster_Feraligatr_Body | PM_Monster_Feraligatr_Body_flash | PM_Monster_Feraligatr_Eye
+pokemon_monster,Heatran,9,Material:3; Texture2D:3; GameObject:2; Mesh:1,PM_Monster_Heatran_Body | PM_Monster_Heatran_Mega1_Body_flash | PM_Monster_Heatran_Body_flash | PM_Monster_Heatran
+pokemon_monster,Mankey,9,Material:3; Texture2D:3; GameObject:2; Mesh:1,PM_Monster_Mankey | PM_Monster_Mankey_Body | PM_Monster_Mankey_Body_flash | PM_Monster_Mankey_Eye
+pokemon_monster,Necrozma,9,Texture2D:3; Material:3; GameObject:2; Mesh:1,PM_Monster_Necrozma_Body | PM_Monster_Necrozma_Mega1_Body_flash | PM_Monster_Necrozma_Body_flash | PM_Monster_Necrozma
+pokemon_monster,Primeape,9,Texture2D:3; Material:3; GameObject:2; Mesh:1,PM_Monster_Primeape | PM_Monster_Primeape_Eye | PM_Monster_Primeape_Body_flash | PM_Monster_Primeape_Body
+pokemon_monster,Sandshrew,9,Texture2D:3; Material:3; GameObject:2; Mesh:1,PM_Monster_Sandshrew | PM_Monster_Sandshrew_Eye | PM_Monster_Sandshrew_flash
+pokemon_monster,Zeraora,9,GameObject:3; Material:2; Texture2D:2; Mesh:2,PM_Monster_Zeraora_Body | PM_Monster_Zeraora_Eye | PM_Monster_Zeraora
+pokemon_monster,PiChu,8,Texture2D:4; Material:4,PM_Monster_PiChu_Body_flash | PM_Monster_PiChu_Mouth | PM_Monster_PiChu_Body | PM_Monster_PiChu_Eye
+pokemon_monster,Abra,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Abra | PM_Monster_Abra_flash
+pokemon_monster,Beautifly,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Beautifly | PM_Monster_Beautifly_Body | PM_Monster_Beautifly_Body_flash
+pokemon_monster,Boldore,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Boldore_Body | PM_Monster_Boldore_Body_flash | PM_Monster_Boldore
+pokemon_monster,Bronzong,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Bronzong_Body | PM_Monster_Bronzong_Body_flash | PM_Monster_Bronzong
+pokemon_monster,Caterpie,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Caterpie | PM_Monster_Caterpie_Body | PM_Monster_Caterpie_Body_flash
+pokemon_monster,Deino,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Deino_Body | PM_Monster_Deino_Body_flash | PM_Monster_Deino
+pokemon_monster,Dunsparce,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Dunsparce | PM_Monster_Dunsparce_Body | PM_Monster_Dunsparce_Body_flash
+pokemon_monster,Gastrodon,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Gastrodon_Body | PM_Monster_Gastrodon_Body_flash | PM_Monster_Gastrodon
+pokemon_monster,Golett,7,GameObject:2; Texture2D:2; Material:2; Mesh:1,PM_Monster_Golett_Body | PM_Monster_Golett_Body_flash | PM_Monster_Golett
+pokemon_monster,Golurk,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Golurk_Body | PM_Monster_Golurk_Body_flash | PM_Monster_Golurk
+pokemon_monster,Klang,7,GameObject:2; Material:2; Texture2D:2; Mesh:1,PM_Monster_Klang | PM_Monster_Klang_Body | PM_Monster_Klang_Body_flash
+pokemon_monster,Klink,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Klink | PM_Monster_Klink_Body_flash | PM_Monster_Klink_Body
+pokemon_monster,Klinklang,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Klinklang | PM_Monster_Klinklang_Body | PM_Monster_Klinklang_Body_flash
+pokemon_monster,Manectric,7,Material:3; Texture2D:3; GameObject:1,PM_Monster_Manectric_Eye | PM_Monster_Manectric_Body | PM_Monster_Manectric_Body_flash | PM_Monster_Manectric
+pokemon_monster,Maractus,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Maractus_Body | PM_Monster_Maractus_flash | PM_Monster_Maractus | PM_Monster_Maractus_Body_flash
+pokemon_monster,Ninjask,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Ninjask | PM_Monster_Ninjask_Body | PM_Monster_Ninjask_Body_flash
+pokemon_monster,Paras,7,GameObject:2; Material:2; Texture2D:2; Mesh:1,PM_Monster_Paras | PM_Monster_Paras_flash
+pokemon_monster,Parasect,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Parasect | PM_Monster_Parasect_flash
+pokemon_monster,Pichu,7,GameObject:4; Mesh:3,PM_Monster_Pichu | PM_Monster_Pichu_Mouth | PM_Monster_Pichu_Eye
+pokemon_monster,Regice,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Regice_Body | PM_Monster_Regice_Body_flash | PM_Monster_Regice
+pokemon_monster,Regigigas,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Regigigas | PM_Monster_Regigigas_Body_flash | PM_Monster_Regigigas_Body
+pokemon_monster,Registeel,7,GameObject:2; Texture2D:2; Material:2; Mesh:1,PM_Monster_Registeel | PM_Monster_Registeel_Body | PM_Monster_Registeel_Body_flash
+pokemon_monster,Relicanth,7,Texture2D:2; GameObject:2; Material:2; Mesh:1,PM_Monster_Relicanth | PM_Monster_Relicanth_Body | PM_Monster_Relicanth_Body_flash
+pokemon_monster,Rhydon,7,Texture2D:3; Material:3; GameObject:1,PM_Monster_Rhydon_Body | PM_Monster_Rhydon_Eye | PM_Monster_Rhydon_Body_flash | PM_Monster_Rhydon
+pokemon_monster,Roggenrola,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Roggenrola_Body | PM_Monster_Roggenrola_Body_flash | PM_Monster_Roggenrola
+pokemon_monster,Shedinja,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Shedinja | PM_Monster_Shedinja_Body_flash | PM_Monster_Shedinja_Body
+pokemon_monster,Starmie,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Starmie | PM_Monster_Starmie_Body | PM_Monster_Starmie_Body_flash
+pokemon_monster,Staryu,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Staryu | PM_Monster_Staryu_Body | PM_Monster_Staryu_Body_flash
+pokemon_monster,Unown,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Unown | PM_Monster_Unown_Body_flash | PM_Monster_Unown_Body
+pokemon_monster,Venonat,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Venonat | PM_Monster_Venonat_Body_flash | PM_Monster_Venonat_Body
+pokemon_monster,Woobat,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Woobat_Body | PM_Monster_Woobat_Body_flash | PM_Monster_Woobat
+pokemon_monster,Yanmega,7,Material:2; GameObject:2; Texture2D:2; Mesh:1,PM_Monster_Yanmega | PM_Monster_Yanmega_Body_flash | PM_Monster_Yanmega_Body
+pokemon_monster,Zubat,7,Material:2; Texture2D:2; GameObject:2; Mesh:1,PM_Monster_Zubat | PM_Monster_Zubat_Body | PM_Monster_Zubat_Body_flash
+pokemon_monster,Zweilous,7,Texture2D:2; Material:2; GameObject:2; Mesh:1,PM_Monster_Zweilous | PM_Monster_Zweilous_Body_flash | PM_Monster_Zweilous_Body
+pokemon_monster,Meltan,6,Material:3; Texture2D:3,PM_Monster_Meltan_Mega2_Body_flash | PM_Monster_Meltan_Mega1_Body_flash | PM_Monster_Meltan_Body_flash
+pokemon_monster,voltorb,6,Texture2D:3; Material:3,PM_Monster_voltorb_Body | PM_Monster_voltorb_Body_flash | PM_Monster_voltorb_Eye
+pokemon_monster,juedou,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,PM_Monster_juedou_shenhe
+pokemon_monster,Voltorb,5,GameObject:3; Mesh:2,PM_Monster_Voltorb | PM_Monster_Voltorb_Eye
+pokemon_monster,Ballred,3,GameObject:3,PM_Monster_Ballred
+pokemon_monster,Chinchou01,2,Mesh:1; GameObject:1,PM_Monster_Chinchou01
+pokemon_monster,Lanturn01,2,GameObject:1; Mesh:1,PM_Monster_Lanturn01
+pokemon_monster,Mega1,2,Material:1; Texture2D:1,PM_Monster_Mega1_Body_flash
+pokemon_monster,Absol-mega,1,GameObject:1,PM_Monster_Absol-mega
+pokemon_monster,Aerodactyl-mega,1,GameObject:1,PM_Monster_Aerodactyl-mega
+pokemon_monster,Aggron-mega,1,GameObject:1,PM_Monster_Aggron-mega
+pokemon_monster,Alakazam-mega,1,GameObject:1,PM_Monster_Alakazam-mega
+pokemon_monster,Ampharos-mega,1,GameObject:1,PM_Monster_Ampharos-mega
+pokemon_monster,Beedrill-mega,1,GameObject:1,PM_Monster_Beedrill-mega
+pokemon_monster,Blastoise-mega,1,GameObject:1,PM_Monster_Blastoise-mega
+pokemon_monster,Blaziken-mega,1,GameObject:1,PM_Monster_Blaziken-mega
+pokemon_monster,Buzzwole-mega,1,GameObject:1,PM_Monster_Buzzwole-mega
+pokemon_monster,Charizard-mega-x,1,GameObject:1,PM_Monster_Charizard-mega-x
+pokemon_monster,Charizard-mega-y,1,GameObject:1,PM_Monster_Charizard-mega-y
+pokemon_monster,Deoxys-attack,1,GameObject:1,PM_Monster_Deoxys-attack
+pokemon_monster,Exeggutor-alola,1,GameObject:1,PM_Monster_Exeggutor-alola
+pokemon_monster,Exeggutor-mega,1,GameObject:1,PM_Monster_Exeggutor-mega
+pokemon_monster,fireBall,1,GameObject:1,PM_Monster_fireBall
+pokemon_monster,Garchomp-mega,1,GameObject:1,PM_Monster_Garchomp-mega
+pokemon_monster,Gardevoir-mega,1,GameObject:1,PM_Monster_Gardevoir-mega
+pokemon_monster,Gengar-mega,1,GameObject:1,PM_Monster_Gengar-mega
+pokemon_monster,Glalie-mega,1,GameObject:1,PM_Monster_Glalie-mega
+pokemon_monster,greenBall,1,GameObject:1,PM_Monster_greenBall
+pokemon_monster,Greninja-ash,1,GameObject:1,PM_Monster_Greninja-ash
+pokemon_monster,Groudon-primal,1,GameObject:1,PM_Monster_Groudon-primal
+pokemon_monster,Gyarados-mega,1,GameObject:1,PM_Monster_Gyarados-mega
+pokemon_monster,Haxorus+1,1,AnimationClip:1,PM_Monster_Haxorus+1
+pokemon_monster,Heracross-mega,1,GameObject:1,PM_Monster_Heracross-mega
+pokemon_monster,Hoopa-unbound,1,GameObject:1,PM_Monster_Hoopa-unbound
+pokemon_monster,Houndoom-mega,1,GameObject:1,PM_Monster_Houndoom-mega
+pokemon_monster,Kyogre-primal,1,GameObject:1,PM_Monster_Kyogre-primal
+pokemon_monster,Landorus-therian,1,GameObject:1,PM_Monster_Landorus-therian
+pokemon_monster,Lucario-mega,1,GameObject:1,PM_Monster_Lucario-mega
+pokemon_monster,Marowak-alola,1,GameObject:1,PM_Monster_Marowak-alola
+pokemon_monster,Mawile-mega,1,GameObject:1,PM_Monster_Mawile-mega
+pokemon_monster,Metagross-mega,1,GameObject:1,PM_Monster_Metagross-mega
+pokemon_monster,Mewtwo-mega-x,1,GameObject:1,PM_Monster_Mewtwo-mega-x
+pokemon_monster,Mewtwo-mega-y,1,GameObject:1,PM_Monster_Mewtwo-mega-y
+pokemon_monster,Milotic-mega,1,GameObject:1,PM_Monster_Milotic-mega
+pokemon_monster,Pidgeot-mega,1,GameObject:1,PM_Monster_Pidgeot-mega
+pokemon_monster,Pinsir-mega,1,GameObject:1,PM_Monster_Pinsir-mega
+pokemon_monster,Ponyta,1,GameObject:1,PM_Monster_Ponyta
+pokemon_monster,Rayquaza-mega,1,GameObject:1,PM_Monster_Rayquaza-mega
+pokemon_monster,Sableye-mega,1,GameObject:1,PM_Monster_Sableye-mega
+pokemon_monster,Salamence-mega,1,GameObject:1,PM_Monster_Salamence-mega
+pokemon_monster,Sceptile-mega,1,GameObject:1,PM_Monster_Sceptile-mega
+pokemon_monster,Scizor-mega,1,GameObject:1,PM_Monster_Scizor-mega
+pokemon_monster,Slowbro-mega,1,GameObject:1,PM_Monster_Slowbro-mega
+pokemon_monster,Steelix-mega,1,GameObject:1,PM_Monster_Steelix-mega
+pokemon_monster,Swampert-mega,1,GameObject:1,PM_Monster_Swampert-mega
+pokemon_monster,Tapu-Bulu,1,GameObject:1,PM_Monster_Tapu-Bulu
+pokemon_monster,Tapu-Fini,1,GameObject:1,PM_Monster_Tapu-Fini
+pokemon_monster,Tapu-Koko,1,GameObject:1,PM_Monster_Tapu-Koko
+pokemon_monster,Tapu-Lele,1,GameObject:1,PM_Monster_Tapu-Lele
+pokemon_monster,Thundurus-therian,1,GameObject:1,PM_Monster_Thundurus-therian
+pokemon_monster,Togepi+dz1,1,AnimationClip:1,PM_Monster_Togepi+dz1
+pokemon_monster,Tornadus-therian,1,GameObject:1,PM_Monster_Tornadus-therian
+pokemon_monster,Tyranitar-mega,1,GameObject:1,PM_Monster_Tyranitar-mega
+pokemon_monster,Venusaur-mega,1,GameObject:1,PM_Monster_Venusaur-mega
+pokemon_monster,waterBall,1,GameObject:1,PM_Monster_waterBall
+pokemon_monster,Weavile@skin,1,AnimationClip:1,PM_Monster_Weavile@skin_01
+pokemon_monster,Zacian,1,GameObject:1,PM_Monster_Zacian
+pokemon_monster,Zamazanta,1,GameObject:1,PM_Monster_Zamazanta
+pokemon_monster,Zygarde-10,1,GameObject:1,PM_Monster_Zygarde-10
+pokemon_monster,Zygarde-50,1,GameObject:1,PM_Monster_Zygarde-50
+human_npc,pmg_npc_professoroak,16,GameObject:6; Material:3; Texture2D:3; Mesh:3; AnimationClip:1,pmg_npc_professoroak_body | pmg_npc_professoroak | pmg_npc_professoroak@Anim03
+human_npc,pmg_npc_camper,9,GameObject:6; Texture2D:1; Mesh:1; Material:1,pmg_npc_camper_body | pmg_npc_camper
+human_npc,pmg_npc_lass,9,GameObject:6; Mesh:1; Texture2D:1; Material:1,pmg_npc_lass_body | pmg_npc_lass
+human_npc,pmg_hero_chase,8,GameObject:4; Mesh:2; Material:1; Texture2D:1,pmg_hero_chase_body | pmg_hero_chase | pmg_hero_chase_bones
+human_npc,pmg_npc_bugcather,7,GameObject:4; Material:1; Mesh:1; Texture2D:1,pmg_npc_bugcather_body | pmg_npc_bugcather
+human_npc,pmg_npc_hiker,7,GameObject:4; Mesh:1; Material:1; Texture2D:1,pmg_npc_hiker_body | pmg_npc_hiker
+human_npc,pmg_hero_brock,5,GameObject:2; Mesh:1; Texture2D:1; Material:1,pmg_hero_brock_body | pmg_hero_brock_bones
+human_npc,pmg_hero_elaine,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_hero_elaine_body | pmg_hero_elaine_bones
+human_npc,pmg_hero_james,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_hero_james_body | pmg_hero_james_bones
+human_npc,pmg_hero_jessie,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_hero_jessie_body | pmg_hero_jessie_bones
+human_npc,pmg_hero_misty,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_hero_misty_body | pmg_hero_misty_bones
+human_npc,pmg_hero_red,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_hero_red_body | pmg_hero_red_bones
+human_npc,pmg_npc_archer,5,GameObject:2; Mesh:1; Texture2D:1; Material:1,pmg_npc_archer_body | pmg_npc_archer
+human_npc,pmg_npc_beauty,5,GameObject:2; Mesh:1; Material:1; Texture2D:1,pmg_npc_beauty_body | pmg_npc_beauty
+human_npc,pmg_npc_blaine,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_npc_blaine_body | pmg_npc_blaine
+human_npc,pmg_npc_blue,5,GameObject:2; Mesh:1; Material:1; Texture2D:1,pmg_npc_blue_body | pmg_npc_blue
+human_npc,pmg_npc_brock,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_npc_brock_body | pmg_npc_brock
+human_npc,pmg_npc_bruno,5,GameObject:2; Mesh:1; Texture2D:1; Material:1,pmg_npc_bruno_body | pmg_npc_bruno
+human_npc,pmg_npc_erika,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_npc_erika_body | pmg_npc_erika
+human_npc,pmg_npc_gentleman,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_gentleman_body | pmg_npc_gentleman
+human_npc,pmg_npc_giovanni,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_npc_giovanni_body | pmg_npc_giovanni
+human_npc,pmg_npc_green,5,GameObject:2; Mesh:1; Material:1; Texture2D:1,pmg_npc_green_body | pmg_npc_green
+human_npc,pmg_npc_gymguide,5,GameObject:2; Material:1; Mesh:1; Texture2D:1,pmg_npc_gymguide_body | pmg_npc_gymguide
+human_npc,pmg_npc_james,5,GameObject:2; Mesh:1; Texture2D:1; Material:1,pmg_npc_james_body | pmg_npc_james
+human_npc,pmg_npc_jessie,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_npc_jessie_body | pmg_npc_jessie
+human_npc,pmg_npc_koga,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_koga_body | pmg_npc_koga
+human_npc,pmg_npc_lance,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_lance_body | pmg_npc_lance
+human_npc,pmg_npc_lorelei,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_lorelei_body | pmg_npc_lorelei
+human_npc,pmg_npc_ltsurge,5,GameObject:2; Texture2D:1; Material:1; Mesh:1,pmg_npc_ltsurge_body | pmg_npc_ltsurge
+human_npc,pmg_npc_mina,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_npc_mina_body | pmg_npc_mina
+human_npc,pmg_npc_nursejoy,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_nursejoy_body | pmg_npc_nursejoy
+human_npc,pmg_npc_picnicker,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_npc_picnicker_body | pmg_npc_picnicker
+human_npc,pmg_npc_president,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_npc_president_body | pmg_npc_president
+human_npc,pmg_npc_punkguy,5,GameObject:2; Material:1; Mesh:1; Texture2D:1,pmg_npc_punkguy_body | pmg_npc_punkguy
+human_npc,pmg_npc_red,5,GameObject:2; Material:1; Mesh:1; Texture2D:1,pmg_npc_red_body | pmg_npc_red
+human_npc,pmg_npc_sabrina,5,GameObject:2; Material:1; Mesh:1; Texture2D:1,pmg_npc_sabrina_body | pmg_npc_sabrina
+human_npc,pmg_npc_ssannecaptain,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_ssannecaptain_body | pmg_npc_ssannecaptain
+human_npc,pmg_npc_teamrocketgruntf,5,GameObject:2; Material:1; Texture2D:1; Mesh:1,pmg_npc_teamrocketgruntf_body | pmg_npc_teamrocketgruntf
+human_npc,pmg_npc_warden,5,GameObject:2; Texture2D:1; Mesh:1; Material:1,pmg_npc_warden_body | pmg_npc_warden
+human_npc,pmg_npc_misty,4,GameObject:2; Mesh:1; Texture2D:1,pmg_npc_misty_body | pmg_npc_misty
+human_npc,pmg_npc_officerjenny,4,GameObject:2; Texture2D:1; Mesh:1,pmg_npc_officerjenny_body | pmg_npc_officerjenny
+human_npc,pmg_npc_trace,4,GameObject:2; Texture2D:1; Mesh:1,pmg_npc_trace_body | pmg_npc_trace
+human_npc,pmg_npc_Misty,1,Material:1,pmg_npc_Misty_body
+human_npc,pmg_npc_OfficerJenny,1,Material:1,pmg_npc_OfficerJenny_body
+human_npc,pmg_npc_Trace,1,Material:1,pmg_npc_Trace_body

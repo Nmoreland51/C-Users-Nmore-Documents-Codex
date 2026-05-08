@@ -1,0 +1,22 @@
+# Generated workspace/cache data
+**/chrome-apply-profile*/
+**/Library/
+**/Temp/
+**/Cache/
+**/cache/
+**/node_modules/
+**/dist/
+**/build/
+**/bin/
+**/obj/
+
+# Downloaded installers and disposable binaries
+**/downloads/
+*.exe
+*.msi
+*.apk
+
+# Local/editor noise
+.DS_Store
+Thumbs.db
+*.log

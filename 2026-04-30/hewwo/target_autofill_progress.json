@@ -1,0 +1,143 @@
+{
+  "employer": "Target",
+  "role": "GM/Fulfillment/Inbound 7200 Dodge",
+  "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7200-Dodge-St-OmahaNE-68114-3673/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2125-_R0000413560/apply/autofillWithResume",
+  "actions": [
+    "resume upload failed: locator.setInputFiles: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[type=file]').first()\u001b[22m\n"
+  ],
+  "status": "attempted resume autofill - account/password gate - assessment/questionnaire visible - application form visible",
+  "excerpt": "Skip to main content English Sign In Search for Jobs Back to Job Posting GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage , Food Service, Starbucks) (T2125) current step 1 of 8 Create Account/Sign In step 2 of 8 Autofill with Resume step 3 of 8 My Information step 4 of 8 My Experience step 5 of 8 Application Questions step 6 of 8 Voluntary Disclosures step 7 of 8 Take Assessment step 8 of 8 Review Create Account Let’s Get You Set Up! Here’s how to create your Target Careers account: Use your personal email address as your username. Choose an email you regularly check—avoid school or work emails. Password Requirements: A minimum of 8 characters A special character An uppercase character A lowercase character A numeric character An alphabetic character Email Address* Password* Verify New Password* Double-check that your email address is accurate & typo-free as you’ll need access to this inbox for important updates like interview invites & password resets. Already a Target TM? Search & apply via the internal career site after partnering with your leader/ HR partner—no need to create an account here. Target’s Career Privacy Notice. By continuing, you agree to the above Career Privacy Notice Create Account Already have an account? Sign In Forgot your password? Enter website. This input is for robots only, do not enter if you're human. © 2026 Workday, Inc. All rights reserved.",
+  "fields": [
+    {
+      "i": 0,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "English"
+    },
+    {
+      "i": 1,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "Sign In"
+    },
+    {
+      "i": 2,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "Search for Jobs"
+    },
+    {
+      "i": 3,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "aria": "main menu",
+      "placeholder": null,
+      "value": "",
+      "text": ""
+    },
+    {
+      "i": 4,
+      "tag": "BUTTON",
+      "type": "button",
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "Back to Job Posting"
+    },
+    {
+      "i": 5,
+      "tag": "INPUT",
+      "type": "text",
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": ""
+    },
+    {
+      "i": 6,
+      "tag": "INPUT",
+      "type": "password",
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": ""
+    },
+    {
+      "i": 7,
+      "tag": "INPUT",
+      "type": "password",
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": ""
+    },
+    {
+      "i": 8,
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "on",
+      "text": ""
+    },
+    {
+      "i": 9,
+      "tag": "BUTTON",
+      "type": "submit",
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "Create Account"
+    },
+    {
+      "i": 10,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "Sign In"
+    },
+    {
+      "i": 11,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": "Forgot your password?"
+    },
+    {
+      "i": 12,
+      "tag": "INPUT",
+      "type": "text",
+      "name": "website",
+      "aria": null,
+      "placeholder": null,
+      "value": "",
+      "text": ""
+    }
+  ],
+  "screenshot": "C:\\Users\\Nmore\\Documents\\Codex\\2026-04-30\\hewwo\\target_autofill_after_upload.png"
+}

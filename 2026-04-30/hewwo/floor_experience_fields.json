@@ -1,0 +1,164 @@
+[
+  {
+    "i": 1,
+    "id": "experienceData[0].title",
+    "type": "text",
+    "value": "Crew Member",
+    "required": true,
+    "aria": "Job title",
+    "opts": ""
+  },
+  {
+    "i": 2,
+    "id": "experienceData[0].companyName",
+    "type": "text",
+    "value": "Wendy's",
+    "required": true,
+    "aria": "Company",
+    "opts": ""
+  },
+  {
+    "i": 3,
+    "id": "experienceData[0].location",
+    "type": "text",
+    "value": "Omaha, NE, ",
+    "required": false,
+    "aria": "Location",
+    "opts": ""
+  },
+  {
+    "i": 4,
+    "id": "experienceData[0].fromTo.startDate",
+    "type": "text",
+    "value": "11/2023",
+    "required": false,
+    "aria": null,
+    "opts": ""
+  },
+  {
+    "i": 5,
+    "id": "experienceData[0].fromTo.endDate",
+    "type": "text",
+    "value": "01/2026",
+    "required": false,
+    "aria": null,
+    "opts": ""
+  },
+  {
+    "i": 6,
+    "id": "experienceData[0].fromTo.currentlyWorkHere",
+    "type": "checkbox",
+    "value": "false",
+    "required": false,
+    "aria": "I currently work here",
+    "opts": ""
+  },
+  {
+    "i": 7,
+    "id": "experienceData[0].description",
+    "type": "textarea",
+    "value": " Maintained clean, organized work areas while following safety, sanitation, and shift procedures.\n Worked quickly during high-volume periods while staying accurate, calm, and team-focused.\n Supported inventory, restocking, and product rotation so workstations stayed supplied and ready.\n Operated POS and computer systems accurately while handling customer needs and resolving concerns.\n Trained in multiple roles and earned Crew Leader and Shift Supervisor certifications.",
+    "required": true,
+    "aria": null,
+    "opts": ""
+  },
+  {
+    "i": 8,
+    "id": "experienceData[1].title",
+    "type": "text",
+    "value": "Carhop",
+    "required": true,
+    "aria": "Job title",
+    "opts": ""
+  },
+  {
+    "i": 9,
+    "id": "experienceData[1].companyName",
+    "type": "text",
+    "value": "Sonic Drive-In",
+    "required": true,
+    "aria": "Company",
+    "opts": ""
+  },
+  {
+    "i": 10,
+    "id": "experienceData[1].location",
+    "type": "text",
+    "value": "Omaha, NE, ",
+    "required": false,
+    "aria": "Location",
+    "opts": ""
+  },
+  {
+    "i": 11,
+    "id": "experienceData[1].fromTo.startDate",
+    "type": "text",
+    "value": "01/2022",
+    "required": false,
+    "aria": null,
+    "opts": ""
+  },
+  {
+    "i": 12,
+    "id": "experienceData[1].fromTo.endDate",
+    "type": "text",
+    "value": "04/2024",
+    "required": false,
+    "aria": null,
+    "opts": ""
+  },
+  {
+    "i": 13,
+    "id": "experienceData[1].fromTo.currentlyWorkHere",
+    "type": "checkbox",
+    "value": "false",
+    "required": false,
+    "aria": "I currently work here",
+    "opts": ""
+  },
+  {
+    "i": 14,
+    "id": "experienceData[1].description",
+    "type": "textarea",
+    "value": " Handled fast-paced outdoor work while staying organized, reliable, and attentive to safety.\n Carried items, restocked supplies, cleaned assigned areas, and supported teammates during rush periods.\n Used POS systems, smartphones, and tablets to process orders and payments accurately.\n Communicated clearly with team members to keep operations moving and customer issues resolved.",
+    "required": true,
+    "aria": null,
+    "opts": ""
+  },
+  {
+    "i": 15,
+    "id": "educationData[0].schoolName",
+    "type": "text",
+    "value": "Bryan High School",
+    "required": true,
+    "aria": "School or University",
+    "opts": ""
+  },
+  {
+    "i": 16,
+    "id": "educationData[0].degree",
+    "type": "select-one",
+    "value": "",
+    "required": true,
+    "aria": null,
+    "opts": ":Please Select|A.A.:A.A.|B.A.:B.A.|B.S.:B.S.|DCS:DCS|GED:GED|HS Diploma:HS Diploma|JD:JD|M.A.:M.A.|M.B.A.:M.B.A.|M.S.:M.S.|PhD:PhD"
+  },
+  {
+    "i": 17,
+    "id": "educationData[0].fieldOfStudy",
+    "type": "select-one",
+    "value": "",
+    "required": true,
+    "aria": null,
+    "opts": ":Please Select|Accounting:Accounting|Actuarial Science:Actuarial Science|Advertising:Advertising|Aerospace Engineering:Aerospace Engineering|African Languages, Literatures, and Linguistics:African Languages, Literatures, and Linguistics|African Studies:African Studies|African-American Studies:African-American Studies|Agricultural Business and Management:Agricultural Business and Management|Agricultural Economics:Agricultural Economics|Agricultural Education:Agricultural Education|Agricultural Journalism:Agricultural Journalism|Agricultural Mechanization:Agricultural Mechanization|Agricultural Technology Management:Agricultural Technology Management|Agricultural/Biological Engineering and Bioengineering:Agricultural/Biological Engineering and Bioengineering|Agriculture:Agriculture|Agronomy and Crop Science:Agronomy and Crop Science|Air Traffic Control:Air Traffic Control|American History:American History|American Literature:American Literature|American Sign Language:American Sign Language|American Studies:American Studies|Anatomy:Anatomy|Ancient Studies:Ancient Studies|Animal Behavior and Ethology:Animal Behavior and Ethology|Animal Science:Animal Science|Animation and Special Effects:Animation and Special Effects|Anthropology:Anthropology|Applied Mathematics:Applied Mathematics|Applied Physics:Applied Physics|Aquaculture:Aquaculture|Aquatic Biology:Aquatic Biology|Arabic:Arabic|Archeology:Archeology|Architectural Engineering:Architectural Engineering|Architectural History:Architectural History|Architecture:Architecture|Art:Art|Art Education:Art Education|Art History:Art History|Art Therapy:Art Therapy|Artificial Intelligence and Robotics:Artificial Intelligence and Robotics|Asian-American Studies:Asian-American Studies|Astronomy:Astronomy|Astrophysics:Astrophysics|Athletic Training:Athletic Training|Atmospheric Science:Atmospheric Science|Automotive Engineering:Automotive Engineering|Aviation:Aviation|Bakery Science:Bakery Science|Biblical Studies:Biblical Studies|Biochemistry:Biochemistry|Bioethics:Bioethics|Biology:Biology|Biomedical Engineering:Biomedical Engineering|Biomedical Science:Biomedical Science|Biopsychology:Biopsychology|Biotechnology:Biotechnology|Botany/Plant Biology:Botany/Plant Biology|Business Administration:Business Administration"
+  },
+  {
+    "i": 18,
+    "id": "skillObject.skills",
+    "type": "text",
+    "value": "Product Rotation, Restocking, Inventory, Sanitation, POS Systems, POS, Teamwork, Computer Systems, Safety, Smartphones, Communication, Shift Procedures, Tablets, Stocking & Replenishment, Donation Sorting, Inventory Support, General Labor, Safety & Cleanliness, Customer Assistance, POS Systems, Crew Leader, Payments, Shift Supervisor, Team Members, Customer Issues",
+    "required": false,
+    "aria": "Separate each skill with a comma.",
+    "opts": ""
+  }
+]

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90cd73e3c045bc42ab130c04902a7d3, type: 3}
+  m_Name: TitanForm
+  m_EditorClassIdentifier: Assembly-CSharp::TransformationPrototype.Forms.FormData
+  FormName: Titan Form
+  FormColor: {r: 0.95, g: 0.83, b: 0.18, a: 1}
+  MaxHealth: 175
+  MoveSpeedMultiplier: 0.85
+  EnergyDrainPerSecond: 4
+  HandVfxPrefab: {fileID: 1277262060527159785, guid: 4b60a32f099fe8644b371753392e7605, type: 3}
+  AbilityPrefab: {fileID: 4292465636267594047, guid: ff611ac482ba14e43982055409ac2156, type: 3}
+  TransformSound: {fileID: 0}

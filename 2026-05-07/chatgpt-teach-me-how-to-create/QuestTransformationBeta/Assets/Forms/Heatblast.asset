@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90cd73e3c045bc42ab130c04902a7d3, type: 3}
+  m_Name: Heatblast
+  m_EditorClassIdentifier: Assembly-CSharp::TransformationPrototype.Forms.FormData
+  FormName: Heatblast
+  FormColor: {r: 1, g: 0.22, b: 0.04, a: 1}
+  MaxHealth: 110
+  MoveSpeedMultiplier: 1
+  EnergyDrainPerSecond: 5
+  BodyVisualPrefab: {fileID: 7660522778969857650, guid: e06d7b4f2b7436d429ba7d5883cd9d6e, type: 3}
+  HandVfxPrefab: {fileID: 7096943185375729149, guid: 3aad0d28697e66440baff7652551728d, type: 3}
+  AbilityPrefab: {fileID: 3524444591750931090, guid: c79b2191b9bebab42830d3789a304f9a, type: 3}
+  TransformSound: {fileID: 0}

@@ -1,0 +1,382 @@
+[
+  {
+    "i": 0,
+    "tag": "INPUT",
+    "type": "file",
+    "name": null,
+    "id": "",
+    "aria": null,
+    "value": "C:\\fakepath\\Nathaniel_Moreland_Stocking_Labor_Resume.pdf",
+    "text": ""
+  },
+  {
+    "i": 1,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "sourceType",
+    "aria": null,
+    "value": "Job Board",
+    "text": ":Please Select|Employee Referral:Employee Referral|Recruitment Agency:Recruitment Agency|Current Employee:Current Employee|College & University Recruiting:College & University Recruiting|Hiring Event:Hiring Event|Floor & Decor Website:Floor & Decor Website|Active Sourcing:Active Sourcing|Job Board:Job Board"
+  },
+  {
+    "i": 2,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "applicantSource",
+    "aria": null,
+    "value": "",
+    "text": ":Please Select|:Please Select"
+  },
+  {
+    "i": 3,
+    "tag": "INPUT",
+    "type": "radio",
+    "name": "previousWorker",
+    "id": "previousWorker.true",
+    "aria": "true",
+    "value": "true",
+    "text": ""
+  },
+  {
+    "i": 4,
+    "tag": "INPUT",
+    "type": "radio",
+    "name": "previousWorker",
+    "id": "previousWorker.false",
+    "aria": "false",
+    "value": "false",
+    "text": ""
+  },
+  {
+    "i": 5,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "country",
+    "aria": null,
+    "value": "USA",
+    "text": ":Please Select|AFG:Afghanistan|ALA:Åland Islands|ALB:Albania|DZA:Algeria|ASM:American Samoa|AND:Andorra|AGO:Angola|AIA:Anguilla|ATG:Antigua and Barbuda|ARG:Argentina|ARM:Armenia|ABW:Aruba|AUS:Australia|AUT:Austria|AZE:Azerbaijan|BHS:Bahamas|BHR:Bahrain|BGD:Bangladesh|BRB:Barbados"
+  },
+  {
+    "i": 6,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "cntryFields.firstName",
+    "aria": "First Name",
+    "value": "Nathaniel",
+    "text": ""
+  },
+  {
+    "i": 7,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "cntryFields.lastName",
+    "aria": "Last Name",
+    "value": "Moreland",
+    "text": ""
+  },
+  {
+    "i": 8,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "cntryFields.preferredName",
+    "aria": null,
+    "value": "No",
+    "text": ":Please Select|Yes:Yes|No:No"
+  },
+  {
+    "i": 9,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "cntryFields.addressLine1",
+    "aria": "Address Line 1",
+    "value": "1310 North 48th Avenue",
+    "text": ""
+  },
+  {
+    "i": 10,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "cntryFields.addressLine2",
+    "aria": "Address Line 2",
+    "value": "",
+    "text": ""
+  },
+  {
+    "i": 11,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "cntryFields.city",
+    "aria": "City",
+    "value": "Omaha",
+    "text": ""
+  },
+  {
+    "i": 12,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "cntryFields.region",
+    "aria": null,
+    "value": "USA-NE",
+    "text": ":Please Select|USA-AL:Alabama|USA-AK:Alaska|USA-AS:American Samoa|USA-AZ:Arizona|USA-AR:Arkansas|USA-AA:Armed Forces Americas|USA-AE:Armed Forces Europe|USA-AP:Armed Forces Pacific|USA-CA:California|USA-CO:Colorado|USA-CT:Connecticut|USA-DE:Delaware|USA-DC:District of Columbia|USA-FL:Florida|USA-GA:Georgia|USA-GU:Guam|USA-HI:Hawaii|USA-ID:Idaho|USA-IL:Illinois"
+  },
+  {
+    "i": 13,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "cntryFields.postalCode",
+    "aria": "Postal Code",
+    "value": "68132",
+    "text": ""
+  },
+  {
+    "i": 14,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "email",
+    "aria": "Email Address",
+    "value": "nmoreland51@gmail.com",
+    "text": ""
+  },
+  {
+    "i": 15,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "deviceType",
+    "aria": null,
+    "value": "Mobile",
+    "text": ":Please Select|Landline:Landline|Mobile:Mobile|Fax:Fax"
+  },
+  {
+    "i": 16,
+    "tag": "SELECT",
+    "type": "select-one",
+    "name": null,
+    "id": "phoneWidget.countryPhoneCode",
+    "aria": null,
+    "value": "USA_1",
+    "text": ":Please Select|AFG_93:Afghanistan (+93)|ALA_358:Åland Islands (+358)|ALB_355:Albania (+355)|DZA_213:Algeria (+213)|ASM_1:American Samoa (+1)|AND_376:Andorra (+376)|AGO_244:Angola (+244)|AIA_1:Anguilla (+1)|ATG_1:Antigua and Barbuda (+1)|ARG_54:Argentina (+54)|ARM_374:Armenia (+374)|ABW_297:Aruba (+297)|AUS_61:Australia (+61)|AUT_43:Austria (+43)|AZE_994:Azerbaijan (+994)|BHS_1:Bahamas (+1)|BHR_973:Bahrain (+973)|BGD_880:Bangladesh (+880)|BRB_1:Barbados (+1)"
+  },
+  {
+    "i": 17,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "phoneWidget.phoneNumber",
+    "aria": "Phone number",
+    "value": "4028504532",
+    "text": ""
+  },
+  {
+    "i": 18,
+    "tag": "INPUT",
+    "type": "text",
+    "name": null,
+    "id": "phoneExtension",
+    "aria": "Phone Extension",
+    "value": "",
+    "text": ""
+  },
+  {
+    "i": 19,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "loginType",
+    "aria": null,
+    "value": "apply",
+    "text": ""
+  },
+  {
+    "i": 20,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "username",
+    "aria": null,
+    "value": "nmoreland51@gmail.com",
+    "text": ""
+  },
+  {
+    "i": 21,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobLocation",
+    "aria": null,
+    "value": "Job Posting Site, Apple Valley, MN 55124, United States of America",
+    "text": ""
+  },
+  {
+    "i": 22,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobCategory",
+    "aria": null,
+    "value": "Store Operations / Management",
+    "text": ""
+  },
+  {
+    "i": 23,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobPostingSiteId",
+    "aria": null,
+    "value": "",
+    "text": ""
+  },
+  {
+    "i": 24,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "resumePath",
+    "aria": null,
+    "value": "",
+    "text": ""
+  },
+  {
+    "i": 25,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "resumeName",
+    "aria": null,
+    "value": "Nathaniel_Moreland_Stocking_Labor_Resume.pdf",
+    "text": ""
+  },
+  {
+    "i": 26,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "resumeFileSize",
+    "aria": null,
+    "value": "",
+    "text": ""
+  },
+  {
+    "i": 27,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobCountry",
+    "aria": null,
+    "value": "United States of America",
+    "text": ""
+  },
+  {
+    "i": 28,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "stepNum",
+    "aria": null,
+    "value": "1",
+    "text": ""
+  },
+  {
+    "i": 29,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "flowNumber",
+    "aria": null,
+    "value": "1",
+    "text": ""
+  },
+  {
+    "i": 30,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobId",
+    "aria": null,
+    "value": "R048533",
+    "text": ""
+  },
+  {
+    "i": 31,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobTitle",
+    "aria": null,
+    "value": "Receiving Associate",
+    "text": ""
+  },
+  {
+    "i": 32,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "jobSeqNo",
+    "aria": null,
+    "value": "FADFADUSR048533EXTERNALENUS",
+    "text": ""
+  },
+  {
+    "i": 33,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "applySource",
+    "aria": null,
+    "value": "resumeupload",
+    "text": ""
+  },
+  {
+    "i": 34,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "resumeBucketId",
+    "aria": null,
+    "value": "default-encrypted",
+    "text": ""
+  },
+  {
+    "i": 35,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "resumeRelativePath",
+    "aria": null,
+    "value": "CareerConnectResources/FADFADUS/resume/Nathaniel_Moreland_S_8533m3c9h1m8z7.pdf",
+    "text": ""
+  },
+  {
+    "i": 36,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "apTxnId",
+    "aria": null,
+    "value": "d7af8058-15d3-481b-85c0-137a46e7c17d",
+    "text": ""
+  },
+  {
+    "i": 37,
+    "tag": "INPUT",
+    "type": "hidden",
+    "name": null,
+    "id": "isResume",
+    "aria": null,
+    "value": "true",
+    "text": ""
+  }
+]
